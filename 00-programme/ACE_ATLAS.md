@@ -121,13 +121,13 @@ All rows are bounded ACE selections. Hours include the assigned experiments and 
 | C20 | P7 | AMD AI Academy — selected ecosystem orientation | 5 | Jul 2027 | C09, C13, C17 | ROCm/HIP architecture and supported execution-path map | QUEUED | https://developer.amd.com/ |
 | C21 | P7 | HIP / ROCm programming | 15 | Jul 2027 | C20 | Port the existing reduction, tiled matmul and one additional workload | QUEUED | https://rocm.docs.amd.com/projects/HIP/en/latest/ |
 | C22 | P7 | CUDA-to-HIP comparison and ROCm profiling | 15 | Jul 2027 | C21 | Actual AMD versus NVIDIA evidence; portability effort and unsupported paths | QUEUED | https://rocm.docs.amd.com/ |
-| C23 | P8 | JAX fundamentals and TPU architecture | 15 | Jul 2027 | C17, C02 | Pure array semantics, transformations, lowering and device-specific behaviour | QUEUED | https://docs.jax.dev/en/latest/ |
+| C23 | P8 | JAX fundamentals and TPU architecture | 15 | Jul 2027 | C17, C02 | Pure array semantics, transformations, lowering and device-specific behaviour; H01 workload/support matrix within architecture study | QUEUED | https://docs.jax.dev/en/latest/ |
 | C24 | P8 | JAX on TPU / sharding and scaling | 15 | Jul 2027 | C23 | Actual TPU execution and sharding; distinguish compilation from service time | QUEUED | https://cloud.google.com/tpu/docs |
 | C25 | P10 | NCCL + distributed PyTorch systems | 30 | Aug 2027 | C19, C14, CP2 | Collectives, topology, DDP/FSDP concepts and measured/scoped scaling | QUEUED | https://docs.nvidia.com/deeplearning/nccl/ |
-| C26 | P11 | CS336 — selected language-model systems | 60 | Aug–Sep 2027 | C25, C14, C16 | Small transformer/training/profile; not all university assignments | QUEUED | https://cs336.stanford.edu/ |
+| C26 | P11 | CS336 — selected language-model systems | 60 | Aug–Sep 2027 | C25, C14, C16 | Small transformer/training/profile; not all university assignments; H02 one supported low-bit quality/performance comparison within model profiling | QUEUED | https://cs336.stanford.edu/ |
 | C27 | P11 | Full Stack Deep Learning — selected integration | 20 | Sep 2027 | C26 | Testing, deployment and monitoring of the same small model; reuse platform labs | QUEUED | https://fullstackdeeplearning.com/course/2022/ |
-| C28 | P13 | Hardware–software co-design and platform economics case | 15 | Sep 2027 | C25, C22, C24 | HBM/chiplet/interconnect/power/cooling constraints and a decision-reversal analysis | QUEUED | https://www.coursera.org/specializations/semiconductor-packaging |
-| C29 | P12 | Heterogeneous AI Compute Platform Capstone | 60 | Oct 2027 | C27, C28 | Integrate A/B/C, reproduce, challenge the recommendation and review all gates | QUEUED | — |
+| C28 | P13 | Hardware–software co-design and platform economics case | 15 | Sep 2027 | C25, C22, C24 | HBM/chiplet/interconnect/power/cooling constraints and a decision-reversal analysis; H01/H03/H05/H06/H07 selection, chiplets, facilities, supply-chain and emerging-architecture triage | QUEUED | https://www.coursera.org/specializations/semiconductor-packaging |
+| C29 | P12 | Heterogeneous AI Compute Platform Capstone | 60 | Oct 2027 | C27, C28 | Integrate A/B/C, reproduce, challenge the recommendation and review all gates; H08 claim ledger and hardware/deployment decision reversal | QUEUED | — |
 
 
 **665 core hours.** MIT 6.004, GPU MODE, MLIR conceptual material and selected MIT distributed-systems readings replace reading inside existing rows, not extra hours. The detailed keep/replace/defer decisions for all old and proposed resource families are in the [sequence review](ACE_SEQUENCE_REVIEW.md). C03 replaces standalone CU Efficient Programming; CME295, CS329A and broad agent/MCP courses have no compulsory core allocation.
@@ -212,10 +212,10 @@ The platform work is mandatory and interleaved; its **200 hours** are separate f
 | CP2 | Networking for Accelerated Compute | 25 | Jan–Mar 2027 | TCP/IP, DNS/TLS/MTU, latency/bandwidth and PCIe/NIC/NUMA topology | G6, G10, G13 | QUEUED |
 | CP3 | Containers + NVIDIA GPU Runtime | 15 | Mar–Apr 2027 | Reproducible container, compatibility manifest and induced runtime fault | G13 | QUEUED |
 | CP4 | Kubernetes + GPU Scheduling | 40 | Apr–Jul 2027 | Cluster basics then actual GPU scheduling, admission, queues and resource reconciliation | G14 | QUEUED |
-| CP5 | Observability + SRE for Compute | 25 | Jun–Sep 2027 | Metrics/trace joins, service objectives, induced incident and recovery | G15 | QUEUED |
-| CP6 | Inference Serving Engineering | 30 | Aug–Oct 2027 | Small verified model, batching/KV cache, load tests, request conservation and SLOs | G15 | QUEUED |
+| CP5 | Observability + SRE for Compute | 25 | Jun–Sep 2027 | Metrics/trace joins, service objectives, induced incident and recovery; H04 simulated link interruption using existing incident fixture | G15 | QUEUED |
+| CP6 | Inference Serving Engineering | 30 | Aug–Oct 2027 | Small verified model, batching/KV cache, load tests, request conservation and SLOs; H02 precision candidate reused in service/SLO comparison | G15 | QUEUED |
 | CP7 | Infrastructure Automation + Security | 20 | Apr–Oct 2027 | Container security first; IaC, RBAC/delegation and deployment after platform prerequisites | G13, G14, G15, G16 | QUEUED |
-| CP8 | Compute Capacity Engineering + FinOps | 20 | Dec 2026–Oct 2027 | Progressive cost ledger, FOCUS data, placement, forecast, unit value and sensitivity | G16 | QUEUED |
+| CP8 | Compute Capacity Engineering + FinOps | 20 | Dec 2026–Oct 2027 | Progressive cost ledger, FOCUS data, placement, forecast, unit value and sensitivity; H04 central/modular-site placement scenario within cost sensitivity | G16 | QUEUED |
 
 
 CP1 precedes host fault claims; CP2/CP3 precede operational CP4 work. April CP4 is cluster basics after CP3, with GPU scheduling later. CP5 starts on the existing service/host before its complete SRE case. CP7 starts with container provenance and progresses to RBAC/delegation after cluster competence. CP6 starts after the PyTorch bridge and supported runtime path, then integrates the CS336/FSDL workload. Gate 0 remains mandatory for each actual toolchain/backend. Simulation does not pass a real GPU-cluster or accelerator gate.
@@ -982,3 +982,9 @@ The programme is complete only when the title:
 ## Accelerated Compute Platform & AI Infrastructure Efficiency Engineer
 
 is defensible through reproducible engineering evidence.
+
+## Hardware evolution coverage — 13 November 2026
+
+The user-requested [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md) makes specialized silicon, low-bit inference, chiplets, modular/edge placement, power/cooling, manufacturing dependencies and emerging architectures explicit. H01–H08 use 32 identified hours inside existing C23/C26/C28/C29/CP5/CP6/CP8 allocations; total effort remains 665 core + 200 platform hours. C28's 15 hours are fully apportioned in that specification. These are selected investigations and introductory literacy where stated, not extra full courses or new hardware gates.
+
+July: specialized-backend support mapping. September: one precision candidate, one deployment scenario and one architecture/economics memo with the emerging-technology card. October: claim/decision review. The 2028 continuation includes four 2-hour source/maturity reviews inside the established 5–7 hours/week; deeper work replaces part of the chosen specialization. The source note's predictions and vendor multipliers are not accepted facts.

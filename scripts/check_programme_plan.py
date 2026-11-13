@@ -149,6 +149,36 @@ def main():
         prior_end = right
     check(prior_end == finish, "reporting calendar does not end at completion target")
 
+    evolution = plan["hardware_evolution"]
+    coverage = evolution["coverage"]
+    check([item["id"] for item in coverage] == [f"H{i:02}" for i in range(1, 9)],
+          "hardware-evolution coverage missing or duplicated")
+    embedded = {}
+    spec = read(evolution["specification"])
+    tracking = rows(progress, r"^\| H\d{2} \|")
+    check(len(tracking) == len(coverage), "hardware-evolution tracker count")
+    for item, row in zip(coverage, tracking):
+        check(item["output"] and item["depth"] and item["id"] in spec,
+              f"hardware-evolution scope missing: {item['id']}")
+        allocations = item["embedded_allocations"]
+        display = "; ".join(f"{a['package']} {a['month']}: {a['hours']} h" for a in allocations)
+        check(row[:4] == [item["id"], item["skill"], display, item["status"]],
+              f"hardware-evolution tracker drift: {item['id']}")
+        for allocation in allocations:
+            owner, month, hours = (allocation[k] for k in ("package", "month", "hours"))
+            check(owner in by_id and month in by_id[owner]["allocations"],
+                  f"hardware-evolution owner/window invalid: {item['id']}")
+            check(isinstance(hours, (int, float)) and hours > 0, "invalid embedded hours")
+            embedded[owner, month] = embedded.get((owner, month), 0) + hours
+    for (owner, month), hours in embedded.items():
+        check(hours <= by_id[owner]["allocations"][month],
+              f"hardware-evolution selections overbook {owner} in {month}")
+    check(sum(embedded.values()) == 32, "hardware-evolution embedded budget drift")
+    continuation = evolution["continuation"]
+    check(continuation["review_months"] == ["2028-03", "2028-06", "2028-09", "2028-12"]
+          and continuation["hours_per_review"] == 2, "continuation review allocation drift")
+    print("PASS: H01–H08 coverage and tracker agree; 32 embedded hours fit existing package/month budgets.")
+
     paths = [ROOT / "README.md", ROOT / "01-computer-architecture/CURRENT_SPRINT.md"]
     paths += list((ROOT / "00-programme").rglob("*.md"))
     for path in paths:

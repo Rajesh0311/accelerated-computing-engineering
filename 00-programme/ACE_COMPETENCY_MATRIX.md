@@ -683,3 +683,18 @@ If these can be demonstrated with reproducible evidence, the ACE objective has b
 The specialization is not merely CUDA.
 
 It is the ability to reason across heterogeneous accelerated systems and translate low-level performance into system-level and economic outcomes.
+
+## Hardware evolution capability criteria — 13 November 2026
+
+The [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md) defines the scope below. Current attainment is NOT ASSESSED for every row. Introductory awareness is not implementation competence.
+
+| ID | Capability | Required depth | Evidence criterion |
+|---|---|---|---|
+| H01 | Specialized accelerator selection | Applied comparison | Workload/support matrix and migration-aware GPU/specialized-backend decision |
+| H02 | Low-bit inference and quality/performance | Practical | One supported precision candidate, quality contract and service-level comparison |
+| H03 | Chiplets, HBM, packaging and interconnect | Architectural literacy | System diagram and bandwidth/thermal/yield trade-offs |
+| H04 | Modular/edge inference placement | Scenario analysis | Existing service interruption fixture and central/modular-site placement scenario |
+| H05 | Power, cooling and facility-constrained capacity | Decision-model literacy | Energy boundary and constrained-site capacity/cost case |
+| H06 | Semiconductor supply-chain and manufacturing literacy | Decision-model literacy | Manufacturing dependency map and sourcing/lead-time sensitivity |
+| H07 | Emerging architectures: photonic, analog, neuromorphic, quantum | Introductory awareness | Four-technology maturity/access/measurement card; deeper study in continuation |
+| H08 | Claim adjudication and decision revision | Applied | Source/assumption ledger and a decision-reversal condition |

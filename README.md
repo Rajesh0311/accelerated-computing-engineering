@@ -12,6 +12,7 @@ ACE connects numerical workloads, computer architecture, parallel algorithms, co
 ## Read the programme
 
 - [Detailed sequence review and resource decisions](00-programme/ACE_SEQUENCE_REVIEW.md)
+- [Hardware evolution, specialized silicon and deployment skills](00-programme/ACE_HARDWARE_EVOLUTION.md)
 - [Foundation readiness and admission](00-programme/ACE_FOUNDATION_READINESS.md)
 - [Locked baseline and revision authority](00-programme/ACE_LOCKED_BASELINE.md)
 - [Master Atlas: resources, prerequisites, hours and 16 gates](00-programme/ACE_ATLAS.md)

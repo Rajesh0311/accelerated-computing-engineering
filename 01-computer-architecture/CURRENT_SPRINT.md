@@ -352,3 +352,6 @@ Target:
 Computer Architecture — Level 3
 
 I should finish this sprint able to use processor architecture to explain observed performance rather than merely define architecture terminology.
+# Hardware evolution coverage — future placement
+
+The [hardware-evolution specification](../00-programme/ACE_HARDWARE_EVOLUTION.md) assigns specialized silicon, low-bit inference, physical deployment and emerging-architecture evaluation to July–October 2027 and bounded 2028 continuation. The current priority remains foundation readiness and the unfinished architecture sprint; these future selections do not create an immediate extra course or hardware experiment.

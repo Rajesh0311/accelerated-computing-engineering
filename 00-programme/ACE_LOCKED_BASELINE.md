@@ -277,3 +277,9 @@ Capstone specification develops from prior work and the September co-design case
 **LEARN → BUILD → MEASURE → EXPLAIN → IMPROVE → COMMIT → PROVE**
 
 ACE is complete only when the professional title **Accelerated Compute Platform & AI Infrastructure Efficiency Engineer** is supported by reproducible technical evidence rather than aspiration, course attendance or certificate count.
+
+## Authorized hardware-evolution integration — 13 November 2026
+
+The user's request to cater for skills in the supplied compute-after-the-GPU note authorizes the bounded [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md). It specifies existing study/lab selections in C23/C26/C28/C29 and CP5/CP6/CP8. H01–H08 have explicit embedded hours, outputs and planned status in the schedule and progress tracker. Existing dates, prerequisites, 665/200-hour totals, foundation priority, physical evidence, 16 gates and scientific admission remain in force.
+
+Photonic, analog in-memory, neuromorphic and quantum material enters core as introductory evaluation literacy only. Four 2-hour reviews during 2028 replace trend reading inside the existing continuation budget; full specialization requires a scoped replacement or revised capacity. No forecast, vendor efficiency multiplier, market thesis or corporate event in the source note becomes an ACE assumption.

@@ -410,3 +410,20 @@ At completion I should be able to take an unfamiliar computational workload and:
 That is the operational definition of an:
 
 # Accelerated Computing & AI Infrastructure Efficiency Engineer
+
+## Hardware evolution coverage tracker — planned, not achieved
+
+Details, substitutions and acceptance criteria: [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md). These rows track coverage inside existing packages; they do not add hours or evidence gates.
+
+| ID | Skill | Embedded package/month hours | Status | Evidence |
+|---|---|---|---|---|
+| H01 | Specialized accelerator selection | C23 2027-07: 2 h; C28 2027-09: 3 h | PLANNED; NOT ASSESSED | NOT RECORDED |
+| H02 | Low-bit inference and quality/performance | C26 2027-09: 6 h; CP6 2027-09: 3 h | PLANNED; NOT ASSESSED | NOT RECORDED |
+| H03 | Chiplets, HBM, packaging and interconnect | C28 2027-09: 3 h | PLANNED; NOT ASSESSED | NOT RECORDED |
+| H04 | Modular/edge inference placement | CP5 2027-09: 2 h; CP8 2027-09: 2 h | PLANNED; NOT ASSESSED | NOT RECORDED |
+| H05 | Power, cooling and facility-constrained capacity | C28 2027-09: 4 h | PLANNED; NOT ASSESSED | NOT RECORDED |
+| H06 | Semiconductor supply-chain and manufacturing literacy | C28 2027-09: 3 h | PLANNED; NOT ASSESSED | NOT RECORDED |
+| H07 | Emerging architectures: photonic, analog, neuromorphic, quantum | C28 2027-09: 2 h | PLANNED; NOT ASSESSED | NOT RECORDED |
+| H08 | Claim adjudication and decision revision | C29 2027-10: 2 h | PLANNED; NOT ASSESSED | NOT RECORDED |
+
+Continuation: March, June, September and December 2028; 2 hours per review inside the existing weekly allowance. All four reviews are PLANNED; NOT ASSESSED. Track source changes and WATCH/REUSE/scoped TEST decisions; no automatic competency upgrade. Defer continuation if core closure slips.

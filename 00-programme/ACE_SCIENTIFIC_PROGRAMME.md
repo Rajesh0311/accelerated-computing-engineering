@@ -274,3 +274,9 @@ Use already committed evidence and this protocol update. No new hardware benchma
 - Next experiment: foundation reproduction/build discipline, not an early vLLM/Kueue/Topograph installation.
 
 Planning is not a completed experiment. The weekly programme is locked as a method; experimental admissions and public interpretations remain revisable by evidence.
+
+## 16. Hardware-evolution applications — 13 November 2026
+
+The [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md) reuses SCI-02/04/06/12/13 and the existing incident/admission infrastructure. H02 specifies one supported precision comparison within RB-006; H04 specifies an existing service incident plus an explicitly modelled deployment case. H01/H03/H05/H06/H07 enter the architecture decision memo. H08 consolidates provenance and counterexamples. No new protocol family or gate is created.
+
+Register task quality/tolerances before precision experiments; changing model architecture is not a precision-only intervention. Separate device, host and facility energy boundaries. For modular/edge scenarios distinguish measured service behaviour, injected faults and assumed facility economics. Emerging-technology claims require complete system boundaries and accessible evidence before a TEST proposal; a vendor or research statement is not an independent local reproduction.

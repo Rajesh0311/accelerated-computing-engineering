@@ -138,3 +138,7 @@ The October 2027 identity remains **Accelerated Compute Platform & AI Infrastruc
 ## 8. What remains invariant
 
 All 16 gate identities; Gate 1's historical result; Gate 0 platform feasibility; numerical correctness; C1–C4; preregistration and negative controls; uncertainty and null findings; measured versus estimated versus simulated labels; immutable evidence and public/private boundaries. The weekly calendar is a reporting plan, not automatic evidence admission. No historical result, publication or research decision is rewritten by this review.
+
+## 9. Hardware-evolution integration — 13 November 2026
+
+The subsequent user-requested [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md) extends the same A/B/C evidence lineage. It formalizes specialized silicon and low-bit evaluation, chiplet/facility/supply literacy, modular/edge placement and emerging-architecture awareness. Thirty-two hours of existing allocations are specified; no course, gate, date or total-hour increase is implied. The progress tracker and weekly calendar identify the work. Primary sources are linked in the specification; the supplied note's forecasts and numerical claims remain unadjudicated rather than being copied into the curriculum.

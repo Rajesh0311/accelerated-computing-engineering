@@ -441,7 +441,7 @@
       "gates": [
         8
       ],
-      "scope": "Pure array semantics, transformations, lowering and device-specific behaviour",
+      "scope": "Pure array semantics, transformations, lowering and device-specific behaviour; H01 workload/support matrix within architecture study",
       "url": "https://docs.jax.dev/en/latest/",
       "status": "QUEUED"
     },
@@ -500,7 +500,7 @@
       "gates": [
         11
       ],
-      "scope": "Small transformer/training/profile; not all university assignments",
+      "scope": "Small transformer/training/profile; not all university assignments; H02 one supported low-bit quality/performance comparison within model profiling",
       "url": "https://cs336.stanford.edu/",
       "status": "QUEUED"
     },
@@ -540,7 +540,7 @@
         12,
         16
       ],
-      "scope": "HBM/chiplet/interconnect/power/cooling constraints and a decision-reversal analysis",
+      "scope": "HBM/chiplet/interconnect/power/cooling constraints and a decision-reversal analysis; H01/H03/H05/H06/H07 selection, chiplets, facilities, supply-chain and emerging-architecture triage",
       "url": "https://www.coursera.org/specializations/semiconductor-packaging",
       "status": "QUEUED"
     },
@@ -563,7 +563,7 @@
         15,
         16
       ],
-      "scope": "Integrate A/B/C, reproduce, challenge the recommendation and review all gates",
+      "scope": "Integrate A/B/C, reproduce, challenge the recommendation and review all gates; H08 claim ledger and hardware/deployment decision reversal",
       "url": "—",
       "status": "QUEUED"
     }
@@ -639,7 +639,7 @@
       "gates": [
         15
       ],
-      "scope": "Metrics/trace joins, service objectives, induced incident and recovery"
+      "scope": "Metrics/trace joins, service objectives, induced incident and recovery; H04 simulated link interruption using existing incident fixture"
     },
     {
       "id": "CP6",
@@ -653,7 +653,7 @@
       "gates": [
         15
       ],
-      "scope": "Small verified model, batching/KV cache, load tests, request conservation and SLOs"
+      "scope": "Small verified model, batching/KV cache, load tests, request conservation and SLOs; H02 precision candidate reused in service/SLO comparison"
     },
     {
       "id": "CP7",
@@ -696,7 +696,7 @@
       "gates": [
         16
       ],
-      "scope": "Progressive cost ledger, FOCUS data, placement, forecast, unit value and sensitivity"
+      "scope": "Progressive cost ledger, FOCUS data, placement, forecast, unit value and sensitivity; H04 central/modular-site placement scenario within cost sensitivity"
     }
   ],
   "credential_continuation": [
@@ -1159,7 +1159,7 @@
       "week": 41,
       "window": "2027-07-19–2027-07-25",
       "focus": "JAX semantics, lowering and TPU architecture",
-      "artifact": "C23 reference and compile/runtime split; supported device manifest",
+      "artifact": "C23 reference and compile/runtime split; supported device manifest; H01 workload/operator/support matrix",
       "angle": "Field note: Another model of programmable computation",
       "visual": "Lowering/execution diagram"
     },
@@ -1215,7 +1215,7 @@
       "week": 48,
       "window": "2027-09-06–2027-09-12",
       "focus": "CS336 selected systems closure",
-      "artifact": "G11 evidence review; keep unsupported full-course work out of claims",
+      "artifact": "G11 evidence review; keep unsupported full-course work out of claims; H02 supported low-bit candidate, quality and service-cost evidence (C26/CP6)",
       "angle": "Field note: A bounded model can reveal a real bottleneck",
       "visual": "Profile/error frontier"
     },
@@ -1223,7 +1223,7 @@
       "week": 49,
       "window": "2027-09-13–2027-09-19",
       "focus": "FSDL integration, serving and security",
-      "artifact": "C27 tests/deployment/monitoring; CP5/6/7 service case",
+      "artifact": "C27 tests/deployment/monitoring; CP5/6/7 service case; H04 simulated link-interruption case using the existing CP5 fixture",
       "angle": "Field note: Deployment changes the engineering question",
       "visual": "Service/admissibility diagram"
     },
@@ -1231,7 +1231,7 @@
       "week": 50,
       "window": "2027-09-20–2027-09-26",
       "focus": "Hardware–software co-design and physical constraints",
-      "artifact": "C28 memory/packaging/interconnect/power/cooling scenario with provenance",
+      "artifact": "C28 memory/packaging/interconnect/power/cooling scenario with provenance; H01/H03/H05/H06 selection, chiplets, facility boundary and supply dependency map",
       "angle": "Field note: A chip is part of a system",
       "visual": "Constraint/sensitivity map"
     },
@@ -1239,7 +1239,7 @@
       "week": 51,
       "window": "2027-09-27–2027-10-03",
       "focus": "Architecture economics and capstone specification",
-      "artifact": "C28/CP8 FOCUS/cost ledger; freeze workload and comparison scope",
+      "artifact": "C28/CP8 FOCUS/cost ledger; freeze workload and comparison scope; H04 central/modular-site sensitivity; H07 four-technology awareness card",
       "angle": "Field note: The better machine depends on the workload",
       "visual": "Measured/assumed cost boundary"
     },
@@ -1255,7 +1255,7 @@
       "week": 53,
       "window": "2027-10-11–2027-10-17",
       "focus": "Capstone reliability, authority and economics",
-      "artifact": "C29 with CP6/7/8; G15/16 review and decision-reversal sensitivity",
+      "artifact": "C29 with CP6/7/8; G15/16 review and decision-reversal sensitivity; H08 claim/assumption ledger and hardware/deployment decision reversal",
       "angle": "Field note: The fastest admissible path may not be cheapest",
       "visual": "SLO/cost sensitivity plot"
     },
@@ -1275,5 +1275,150 @@
       "angle": "Field note: What the evidence earns and still owes",
       "visual": "Final gate/continuation map"
     }
-  ]
+  ],
+  "hardware_evolution": {
+    "adopted": "2026-11-13",
+    "specification": "00-programme/ACE_HARDWARE_EVOLUTION.md",
+    "budget_rule": "Embedded selections, not additional hours; retain package outputs, dates and gates.",
+    "coverage": [
+      {
+        "id": "H01",
+        "skill": "Specialized accelerator selection",
+        "depth": "Applied comparison",
+        "embedded_allocations": [
+          {
+            "package": "C23",
+            "month": "2027-07",
+            "hours": 2
+          },
+          {
+            "package": "C28",
+            "month": "2027-09",
+            "hours": 3
+          }
+        ],
+        "output": "Workload/support matrix and migration-aware GPU/specialized-backend decision",
+        "status": "PLANNED; NOT ASSESSED"
+      },
+      {
+        "id": "H02",
+        "skill": "Low-bit inference and quality/performance",
+        "depth": "Practical",
+        "embedded_allocations": [
+          {
+            "package": "C26",
+            "month": "2027-09",
+            "hours": 6
+          },
+          {
+            "package": "CP6",
+            "month": "2027-09",
+            "hours": 3
+          }
+        ],
+        "output": "One supported precision candidate, quality contract and service-level comparison",
+        "status": "PLANNED; NOT ASSESSED"
+      },
+      {
+        "id": "H03",
+        "skill": "Chiplets, HBM, packaging and interconnect",
+        "depth": "Architectural literacy",
+        "embedded_allocations": [
+          {
+            "package": "C28",
+            "month": "2027-09",
+            "hours": 3
+          }
+        ],
+        "output": "System diagram and bandwidth/thermal/yield trade-offs",
+        "status": "PLANNED; NOT ASSESSED"
+      },
+      {
+        "id": "H04",
+        "skill": "Modular/edge inference placement",
+        "depth": "Scenario analysis",
+        "embedded_allocations": [
+          {
+            "package": "CP5",
+            "month": "2027-09",
+            "hours": 2
+          },
+          {
+            "package": "CP8",
+            "month": "2027-09",
+            "hours": 2
+          }
+        ],
+        "output": "Existing service interruption fixture and central/modular-site placement scenario",
+        "status": "PLANNED; NOT ASSESSED"
+      },
+      {
+        "id": "H05",
+        "skill": "Power, cooling and facility-constrained capacity",
+        "depth": "Decision-model literacy",
+        "embedded_allocations": [
+          {
+            "package": "C28",
+            "month": "2027-09",
+            "hours": 4
+          }
+        ],
+        "output": "Energy boundary and constrained-site capacity/cost case",
+        "status": "PLANNED; NOT ASSESSED"
+      },
+      {
+        "id": "H06",
+        "skill": "Semiconductor supply-chain and manufacturing literacy",
+        "depth": "Decision-model literacy",
+        "embedded_allocations": [
+          {
+            "package": "C28",
+            "month": "2027-09",
+            "hours": 3
+          }
+        ],
+        "output": "Manufacturing dependency map and sourcing/lead-time sensitivity",
+        "status": "PLANNED; NOT ASSESSED"
+      },
+      {
+        "id": "H07",
+        "skill": "Emerging architectures: photonic, analog, neuromorphic, quantum",
+        "depth": "Introductory awareness",
+        "embedded_allocations": [
+          {
+            "package": "C28",
+            "month": "2027-09",
+            "hours": 2
+          }
+        ],
+        "output": "Four-technology maturity/access/measurement card; deeper study in continuation",
+        "status": "PLANNED; NOT ASSESSED"
+      },
+      {
+        "id": "H08",
+        "skill": "Claim adjudication and decision revision",
+        "depth": "Applied",
+        "embedded_allocations": [
+          {
+            "package": "C29",
+            "month": "2027-10",
+            "hours": 2
+          }
+        ],
+        "output": "Source/assumption ledger and a decision-reversal condition",
+        "status": "PLANNED; NOT ASSESSED"
+      }
+    ],
+    "continuation": {
+      "review_months": [
+        "2028-03",
+        "2028-06",
+        "2028-09",
+        "2028-12"
+      ],
+      "hours_per_review": 2,
+      "budget_rule": "Inside existing 5–7 hours/week; replaces trend reading; defer if core closure slips.",
+      "status": "PLANNED; NOT ASSESSED"
+    }
+  }
 }

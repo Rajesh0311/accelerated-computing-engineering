@@ -754,3 +754,9 @@ Use the confirmed 15 core + 4–5 platform hours/week. Short weekly evidence pac
 Foundation remains planned for 7 October–30 November 2026; formal core admission is targeted for 1 December subject to readiness; completion target remains 31 October 2027. Gate 1 remains PASSED while the Computer Architecture sprint remains ACTIVE. The weekly calendar does not authorize early Topograph, Kubernetes, serving or MPS installation.
 
 **Operating loop:** QUESTION → PREREGISTER → BUILD → MEASURE → ADJUDICATE → REPRODUCE → EXPLAIN → VISUALISE → COMMIT → PUBLISH → CORRECT.
+
+## Hardware-evolution learning sequence — 13 November 2026
+
+Use the [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md) alongside the existing phases: C23 July introduces H01 specialized-accelerator selection; C26/CP6 September provides H02 low-bit quality/service evidence; CP5/CP8 September integrates H04 edge/modular-site reliability and placement. C28 September apportions its existing 15 hours across accelerator choice, chiplets, facility energy, supply-chain literacy and H07 emerging-architecture triage. C29 October consolidates H08 source/assumption and decision-reversal evidence.
+
+These 32 identified hours are contained in the existing 865-hour plan. The linked specification states substitutions and stop rules. No separate facility deployment, additional ASIC backend or photonic/quantum experiment is required. March/June/September/December 2028 reviews each use 2 hours of the existing continuation allowance; they do not compete with foundation work or automatically add courses.

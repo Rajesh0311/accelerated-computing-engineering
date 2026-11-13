@@ -386,3 +386,12 @@ Foundation first; one active substantial experiment; no execution because a publ
 The [reviewed sequence](ACE_SEQUENCE_REVIEW.md) uses RB-006 and SCI-01–06 for the performance-forensics and miniature-compiler evidence, then SCI-12/13 for the architecture/economics capstone. These are admitted learning experiments in the scheduled rows, not new commercial products or permission to execute every backlog item.
 
 Compiler work is May–June; portability July; distributed/model work August–September; capstone closure October 2027. Existing RB-001/RB-002 specifications, installation deferrals, Gate 0 and C1–C4 remain unchanged. Topology/controller experiments stay optional admitted comparators inside CP4/CP7 capacity; the weekly calendar cannot force them into a full month. Full compiler, distributed-systems and semiconductor courses continue after core when chosen, rather than expanding this backlog into a second syllabus.
+
+## ACE-RB-007 — Emerging hardware and deployment evidence watch
+
+**Status:** WATCH / NO NEW EXPERIMENT ADMITTED  
+**Coverage:** H01/H03/H06/H07 in [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md); H02 precision reuses RB-006 rather than creating a duplicate experiment.
+
+Question: when does a specialized or emerging architecture offer a defensible advantage for a specified workload, including software support, quality, total system cost/energy and operational access? Core September C28 permits one introductory four-technology comparison card. Post-core March/June/September/December 2028 reviews each consume 2 hours inside continuation, replacing general trend reading.
+
+Admission requires a primary source with a reproducible/task-matched baseline, complete measurement boundary, stated maturity and access, and a bounded effort proposal that replaces existing elective work or receives a capacity revision. Distinguish optical interconnect/computation; analog converter/noise/drift costs; event encoding and task fit; quantum data-loading/error-correction/readout/classical costs. No promised production dates or universal superiority. Use WATCH/REUSE/scoped TEST decisions; preserve existing Gate 0 and all backlog deferrals. No installation, hardware booking or full extra course follows from this entry.
