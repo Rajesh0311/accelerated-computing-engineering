@@ -1,4 +1,4 @@
-﻿# Accelerated Computing Engineer Roadmap
+# Accelerated Computing Engineer Roadmap
 
 **Programme:** Accelerated Computing Engineer (ACE)
 **Foundation Sprint 0 (replanned):** 7 October–30 November 2026  
@@ -10,11 +10,28 @@
 
 ## Schedule Basis
 
-The schedule was revised on 23 September 2026 due to unforeseen circumstances. The [locked baseline](ACE_LOCKED_BASELINE.md#schedule-lock) governs the dates. The formal core runs from 1 December 2026 through 31 October 2027, with integrated capstone work and evidence closure in September–October 2027. Course hours, order, prerequisites and evidence requirements remain unchanged. Target windows permit interleaving only after prerequisites pass; unfinished work moves later rather than being compressed.
+The 13 November 2026 curriculum revision integrates the Huang–Buck engineering flow and supersedes older course ordering and allocations. The [sequence review](ACE_SEQUENCE_REVIEW.md) records selection decisions, prerequisite checks, project scope and source verification. The planned core runs **1 December 2026–31 October 2027**, subject to foundation admission and actual evidence. The obsolete July 2027 date in the supplied blueprint is not adopted.
 
-Earlier architecture study and the recorded Gate 1 pass remain credited. ACTIVE identifies the unfinished technical focus, not an assertion that the formal core has begun. Remaining architecture work is scheduled for December 2026; Foundation Sprint 0 takes priority before core entry.
+The confirmed capacity is **15 core + 4–5 platform hours/week**. [Schedule data](ACE_SCHEDULE.json) assigns **665 core + 200 platform hours** across the calendar, including labs, interpretation and short weekly evidence packaging. Full-course and credential completion is not implied by selected study hours. If prerequisites, hardware access or required work exceed capacity, revise the forecast rather than compress the work.
 
-The phase windows below summarize the Atlas course windows. Phase 8 includes preparatory review in April with the TPU/JAX courses in May; Phase 10 spans the full June–July NCCL window; Phase 11 includes FSDL through September. Phase 12 covers August preparation and September–October integration and closure.
+Historical phase/gate IDs remain stable. Execution is P1 → P2/P3 → P4 → P5 → P9 → P6 → P7 → P8 → P10 → P11 → P12, with P3 CPU performance before parallel work, selected numerics, an early P11 PyTorch bridge, CP1–CP8 and P13 economics interleaved. Foundation readiness is assessed separately from the existing Gate 1 PASS.
+
+| Month | Core hours | Platform hours | Core focus | Platform focus | Evidence milestone |
+|---|---:|---:|---|---|---|
+| 2026-12 | 55 | 14 | Architecture and numerical reference | Linux host baseline; start cost ledger | Finish remaining architecture diagnostics; retain G1 PASS |
+| 2027-01 | 60 | 19 | CPU performance, selected numerics and CS149 entry | Linux diagnosis and networking | Serial baseline and initial parallel decomposition |
+| 2027-02 | 48 | 13 | CS149 closure, HPC/OpenMP/MPI and CUDA primer | Networking and cost assumptions | G2/G3 review, then CUDA entry |
+| 2027-03 | 65 | 16 | CUDA kernels, Systems trace and PyTorch entry | Networking and container baseline | G4 review; first end-to-end CPU/GPU comparison |
+| 2027-04 | 60 | 19 | GPU performance, streams/graphs and PyTorch bridge | Container diagnosis; cluster basics and security | Project A case; initial G5 review |
+| 2027-05 | 65 | 18 | Compiler/runtime prototype and Triton | Kubernetes and reproducible deployment | Project B source-to-IR-to-executable evidence |
+| 2027-06 | 62 | 21 | torch.compile, custom extension and advanced HPC | Scheduling, initial observability and automation | G5/G6/G9 review; compare compiler/runtime overhead |
+| 2027-07 | 65 | 21 | AMD/HIP and JAX/TPU portability | GPU platform, observability and access ledger | G7/G8/G14 review on supported real hardware |
+| 2027-08 | 65 | 21 | NCCL/distributed systems and CS336 entry | Serving baseline, SRE and automation | G10 review; small-model workload contract |
+| 2027-09 | 60 | 21 | CS336/FSDL and co-design/economics case | Serving/SRE, FOCUS and cost evidence | G11/G15 review; capstone specification and decision model |
+| 2027-10 | 60 | 17 | Integrated capstone, reproduction and final review | Service reliability, authority and CP8 closure | G12/G13/G16 and all 16 gates reviewed; incomplete stays incomplete |
+| **Total** | **665** | **200** | Selected ACE work | Integrated practice | Gates are evidence decisions, not calendar events |
+
+---
 
 ## Programme Principle
 
@@ -36,7 +53,11 @@ The operating loop is:
 # Phase 1 — Computer Architecture
 
 **Target:** December 2026
-**Expected effort:** ~40 hours
+**Expected effort:** 40 core hours — C01; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+Retain Princeton and Gate 1 credit. Use MIT 6.004 only for diagnosed ISA/logic/virtual-memory gaps inside the 40 hours. Complete the architecture diagnostic and carry the CPU reference into Project A.
 
 ### Core course
 - Princeton — Computer Architecture
@@ -60,8 +81,12 @@ Demonstrate measurable CPU/cache/memory effects through benchmarks and explain t
 
 # Phase 2 — Parallel Computing
 
-**Target:** December 2026–January 2027
-**Expected effort:** ~45 hours
+**Target:** January–February 2027
+**Expected effort:** 45 core hours — C04; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+CS149 remains the primary selected route. CMU 15-418/618 is an alternative within the same block if access or teaching fit fails, not a second mandatory course. Complete the CPU-performance bridge and concurrency prerequisites first.
 
 ### Core course
 - Stanford CS149 — Parallel Computing
@@ -86,12 +111,16 @@ Implement and benchmark a parallel workload and explain scaling efficiency and o
 
 # Phase 3 — High-Performance Computing
 
-**Target:** January 2027
-**Expected effort:** ~40 hours
+**Target:** January–February 2027
+**Expected effort:** 50 core hours — C03/C05/C06; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+C03 uses selected MIT 6.172 before the main parallel investigation; C05/C06 supply HPC/OpenMP/MPI after shared-memory foundations. CU Efficient Programming is reference/credential continuation, replacing duplicate study rather than eliminating optimization competence.
 
 ### Core material
 - CU Boulder — High-Performance and Parallel Computing
-- Efficient Programming
+- MIT 6.172 — selected CPU performance engineering (CU Efficient Programming retained as reference/credential continuation)
 - Parallel Computing with MPI
 
 ### Focus
@@ -113,8 +142,12 @@ Implement both OpenMP and MPI workloads and demonstrate measurable parallel scal
 
 # Phase 4 — CUDA Core
 
-**Target:** January–February 2027
-**Expected effort:** ~53 hours
+**Target:** February–March 2027
+**Expected effort:** 53 core hours — C07–C09; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+Add scan to vector, reduction and matmul exercises. Build CPU and GPU library baselines, numerical/error tests and transfer-inclusive timing before tuning. Toolchain support is a Gate 0 decision, not an assumed installation.
 
 ### Core material
 - NVIDIA CUDA introductory material
@@ -144,8 +177,12 @@ Write correct nontrivial CUDA kernels without depending entirely on framework ab
 
 # Phase 5 — GPU Performance Engineering
 
-**Target:** February–March 2027
-**Expected effort:** ~67 hours
+**Target:** March–April 2027; custom extension in June
+**Expected effort:** 67 core hours — C10–C13/C18; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+Project A connects profiler evidence to roofline, launch/transfer and cost hypotheses. PyTorch C14 must pass before the custom extension in June. GPU MODE is a targeted explanation source inside these hours. Existing G5 scope and admissibility remain intact.
 
 ### Core tools
 - NVIDIA Nsight Systems
@@ -176,10 +213,48 @@ Take an inefficient GPU workload through:
 
 ---
 
+# Phase 9 — Compiler Systems
+
+**Target:** May–June 2027
+**Expected effort:** 85 core hours — C15–C17; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+Project B uses LLVM plus Cornell representation/local-optimization/data-flow lessons (40 hours), Triton (25), and torch.compile (20). Build an expression/IR/reference/one-pass/CPU-codegen/dispatch path; inspect one MLIR lowering example. Full Cornell, full MLIR and a general GPU backend are deferred. Retain the G9 CUDA/Triton/PyTorch comparison.
+
+### Core material
+- LLVM
+- Triton
+- PyTorch compiler stack
+
+### Focus
+- Lexing and parsing concepts
+- AST
+- Intermediate representations
+- LLVM IR
+- Optimization passes
+- Code generation
+- JIT compilation
+- Triton kernels
+- Kernel fusion
+- torch.compile
+- TorchDynamo
+- Inductor
+- Generated GPU kernels
+
+### Evidence gate
+Implement and benchmark a Triton kernel against a CUDA/PyTorch equivalent and explain compiler-generated optimization behaviour.
+
+---
+
 # Phase 6 — Advanced HPC
 
-**Target:** March–April 2027
-**Expected effort:** ~40 hours
+**Target:** June 2027
+**Expected effort:** 30 core hours — C19; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+Select CS267 compute/communication models, one sparse or solver workload, strong/weak scaling and communication overlap. This is an ACE evidence slice, not the full university course. Reuse MPI and the measured kernel baseline.
 
 ### Core course
 - UC Berkeley CS267 — Applications of Parallel Computers
@@ -202,8 +277,12 @@ Explain and demonstrate the relationship between algorithm design, computation, 
 
 # Phase 7 — AMD ROCm / HIP
 
-**Target:** April 2027
-**Expected effort:** ~50 hours
+**Target:** July 2027
+**Expected effort:** 35 core hours — C20–C22; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+Use 5 hours of AMD orientation, 15 for HIP ports and 15 for actual AMD profiling/comparison. Keep the reduction, tiled matmul and third workload. Actual AMD access is required for G7; reuse of existing fixtures saves duplicate study, not physical proof.
 
 ### Core material
 - AMD AI Academy
@@ -235,8 +314,12 @@ Run equivalent workloads on NVIDIA and AMD environments and explain meaningful p
 
 # Phase 8 — TPU / JAX / Compiler-First Accelerators
 
-**Target:** April–May 2027
-**Expected effort:** ~40 hours
+**Target:** July 2027, after HIP comparison
+**Expected effort:** 30 core hours — C23/C24; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+Compiler/JIT reasoning now precedes JAX/TPU. Use 15 hours for JAX/architecture and 15 for TPU/sharding. CPU JAX is preparation only. Admission requires numerical, compiler and backend readiness; G8 stays incomplete without TPU execution.
 
 ### Core material
 - Google TPU architecture
@@ -261,40 +344,14 @@ Execute a real workload on TPU, use JAX compilation/sharding, and explain how th
 
 ---
 
-# Phase 9 — Compiler Systems
-
-**Target:** May–June 2027
-**Expected effort:** ~70 hours
-
-### Core material
-- LLVM
-- Triton
-- PyTorch compiler stack
-
-### Focus
-- Lexing and parsing concepts
-- AST
-- Intermediate representations
-- LLVM IR
-- Optimization passes
-- Code generation
-- JIT compilation
-- Triton kernels
-- Kernel fusion
-- torch.compile
-- TorchDynamo
-- Inductor
-- Generated GPU kernels
-
-### Evidence gate
-Implement and benchmark a Triton kernel against a CUDA/PyTorch equivalent and explain compiler-generated optimization behaviour.
-
----
-
 # Phase 10 — Distributed Accelerators
 
-**Target:** June–July 2027
-**Expected effort:** ~25 hours
+**Target:** August 2027
+**Expected effort:** 30 core hours — C25; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+After MPI/CS267, networking, PyTorch and portability, study collectives and DDP/FSDP with a small supported workload. Selected MIT 6.5840 failure/RPC readings explain reliability; full Raft labs do not replace accelerator evidence. Simulated results cannot establish physical multi-GPU performance.
 
 ### Core material
 - NVIDIA NCCL
@@ -318,13 +375,17 @@ Run or simulate a distributed GPU experiment and produce a scaling analysis.
 
 # Phase 11 — AI Workload Internals
 
-**Target:** July–September 2027
-**Expected effort:** ~110 hours
+**Target:** Bridge March–April; model systems August–September 2027
+**Expected effort:** 100 core hours — C14/C26/C27; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+The 20-hour PyTorch bridge comes first in March–April. The later 60-hour CS336 systems selection assumes Python, mathematics, kernels and collective competence; FSDL contributes 20 hours of testing/deployment integration. Full CS336 assignments, CME295 and agent specializations are continuation, not uncounted obligations.
 
 ### Core material
 - Stanford CS336 — Language Modeling from Scratch
-- Stanford CME 295 — selected modules
-- Full Stack Deep Learning
+- PyTorch/deep-learning systems bridge; CME295 is on-demand reference
+- Full Stack Deep Learning — selected testing/deployment/monitoring
 
 ### Focus
 - Tokenization
@@ -347,10 +408,61 @@ Profile an actual transformer workload and connect model architecture to acceler
 
 ---
 
+# Phase 13 — AI Infrastructure Economics & FinOps Professional Path
+
+**Target:** economics from December 2026; C28 case September 2027; dedicated credentials November 2027–2028 onward  
+**Status:** INTERLEAVED / GATED
+
+### Budget and continuation
+
+C28 contributes 15 core hours for hardware–software co-design; CP8 contributes 20 platform hours across the year. These are already included in the 665/200 totals. FV1–FV5 preparation is separate continuation, not additional October core work.
+
+| ID | Credential continuation | Planning hours | Target window | Status |
+|---|---|---|---|---|
+| FV1 | FinOps Certified Engineer / Practitioner | 20–30 | Nov–Dec 2027 | QUEUED |
+| FV2 | FinOps Certified FOCUS Analyst | 10–15 | Jan 2028 | QUEUED |
+| FV3 | FinOps Certified: AI Value | 10–15 | Feb 2028 | QUEUED |
+| FV4 | FinOps Certified: Technology Value | 20–30 | Mar–Apr 2028 | QUEUED |
+| FV5 | FinOps Certified Professional | Variable | May 2028 onward | ELIGIBILITY-GATED |
+
+### Sequence
+- FinOps Certified Engineer (preferred) or active FinOps Certified Practitioner
+- FinOps Certified FOCUS Analyst
+- FinOps Certified: AI Value
+- FinOps Certified: Technology Value
+- FinOps Certified Professional
+
+### Engineering objective
+Connect low-level compute performance to normalized cost data, unit economics, allocation, forecasting, technology value and capital decisions.
+
+### Required evidence
+- GPU-hour / effective-GPU-hour economics
+- cost/token, cost/request and cost/training-run models
+- FOCUS-normalized cost-and-usage dataset
+- accelerator-placement recommendation
+- cloud/local/on-demand/reserved/spot comparison
+- showback/chargeback model
+- AI value business case
+- technology-value recommendation
+- Professional Contribution when eligible
+
+### Boundary
+Coursera Plus is a preparation source where useful; the official credentials above are awarded by the FinOps Foundation.
+
+### Huang systems decision
+
+Explain how memory capacity/bandwidth, packaging, interconnect, CPU supply, thermal/power limits and availability change the workload recommendation. Separate measured energy from TDP, estimate facility overhead explicitly, and report the assumption that reverses the choice. This complements the programming-model and compiler/runtime depth developed in Project B.
+
+---
+
 # Phase 12 — Cross-Accelerator Capstone
 
-**Target:** August–October 2027
-**Expected effort:** 40+ hours
+**Target:** Specification in September; integration and closure October 2027
+**Expected effort:** 60 core hours — C29; selected scope including evidence
+
+### Revised scope and prerequisite decision
+
+Unify Projects A/B/C with CP1–CP8; reuse existing evidence rather than launch three new products. Reserve 60 core hours for integration, fresh reproduction, counterexamples and the final defence. September C28 provides the specification and physical/economic assumptions; its 15 hours are separate and counted once.
 
 ### Objective
 
@@ -397,37 +509,6 @@ Produce:
 - architecture diagrams
 - performance recommendations
 - cost/performance interpretation
-
----
-
-# Phase 13 — AI Infrastructure Economics & FinOps Professional Path
-
-**Target:** August 2027 onward; Professional credential may extend into 2028 due to formal eligibility requirements  
-**Status:** INTERLEAVED / GATED
-
-### Sequence
-- FinOps Certified Engineer (preferred) or active FinOps Certified Practitioner
-- FinOps Certified FOCUS Analyst
-- FinOps Certified: AI Value
-- FinOps Certified: Technology Value
-- FinOps Certified Professional
-
-### Engineering objective
-Connect low-level compute performance to normalized cost data, unit economics, allocation, forecasting, technology value and capital decisions.
-
-### Required evidence
-- GPU-hour / effective-GPU-hour economics
-- cost/token, cost/request and cost/training-run models
-- FOCUS-normalized cost-and-usage dataset
-- accelerator-placement recommendation
-- cloud/local/on-demand/reserved/spot comparison
-- showback/chargeback model
-- AI value business case
-- technology-value recommendation
-- Professional Contribution when eligible
-
-### Boundary
-Coursera Plus is a preparation source where useful; the official credentials above are awarded by the FinOps Foundation.
 
 ---
 
@@ -651,7 +732,7 @@ No topology-related efficiency claim is admissible when the physical topology, p
 
 **Decision date:** 8 October 2026
 **Classification:** LOCK EXECUTION/PUBLICATION METHOD
-**Course sequence / gate count / schedule impact:** NO CHANGE
+**Original decision impact (8 October 2026):** no sequence/gate/date change; course sequence and allocations subsequently revised on 13 November 2026
 
 The comprehensive focus and protocol authority is [ACE Scientific Programme](ACE_SCIENTIFIC_PROGRAMME.md). The dated output plan is [ACE Weekly Evidence Calendar](ACE_WEEKLY_EVIDENCE_CALENDAR.md), with [a reusable release template](templates/WEEKLY_EVIDENCE_RELEASE.md).
 
@@ -668,8 +749,8 @@ Publication does not require a new experiment every week. Multi-week experiments
 
 Canonical proof stays in GitHub; the NSDM site is the technical dossier; Substack supplies authored interpretation. Preserve all original papers, research statuses, null findings and the site's established visual identity. Human review precedes publication.
 
-The ~15-hour core planning basis remains unchanged. Reuse required lab interpretation and visualisation; record optional editorial effort separately. If a publication displaces a prerequisite, shorten it rather than compressing the curriculum.
+Use the confirmed 15 core + 4–5 platform hours/week. Short weekly evidence packaging is included in the revised allocations; longer editorial work remains optional. If a publication displaces a prerequisite, shorten it rather than compressing the curriculum.
 
-Foundation remains 7 October–30 November 2026; formal core begins 1 December; completion target remains 31 October 2027. Gate 1 remains PASSED while the Computer Architecture sprint remains ACTIVE. The weekly calendar does not authorize early Topograph, Kubernetes, serving or MPS installation.
+Foundation remains planned for 7 October–30 November 2026; formal core admission is targeted for 1 December subject to readiness; completion target remains 31 October 2027. Gate 1 remains PASSED while the Computer Architecture sprint remains ACTIVE. The weekly calendar does not authorize early Topograph, Kubernetes, serving or MPS installation.
 
 **Operating loop:** QUESTION → PREREGISTER → BUILD → MEASURE → ADJUDICATE → REPRODUCE → EXPLAIN → VISUALISE → COMMIT → PUBLISH → CORRECT.

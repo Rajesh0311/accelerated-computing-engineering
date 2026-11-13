@@ -1,6 +1,6 @@
 # ACE Sprint 01 — Computer Architecture
 
-**Phase:** 1 of 12
+**Phase:** P1 of 12 technical phases; P13 FinOps is interleaved
 **Status:** ACTIVE
 **Initial preparatory study (historical):** 18 August 2026
 **Formal ACE core start:** 1 December 2026  
@@ -9,7 +9,9 @@
 **Planned effort:** ~40 focused hours
 **Evidence Gate:** Gate 1 — PASSED
 
-The 23 September 2026 schedule revision defers the formal core due to unforeseen circumstances. Foundation Sprint 0 is replanned for 7 October–30 November 2026; remaining architecture learning and exit requirements are scheduled for December 2026. ACTIVE continues to identify the unfinished sprint. The actual 18 August study start, Gate 1 pass on 16 September and evidence commit remain credited. The full ~40-hour allocation and all exit criteria are retained. The programme completion target is 31 October 2027; see the [locked schedule](../00-programme/ACE_LOCKED_BASELINE.md#schedule-lock).
+The 13 November 2026 [sequence review](../00-programme/ACE_SEQUENCE_REVIEW.md) retains this unfinished sprint and its historical Gate 1 PASS. Foundation readiness comes first: [assess C/C++, Python, Linux/Git, tooling and mathematics](../00-programme/ACE_FOUNDATION_READINESS.md) before core admission. The December work window is conditional on that assessment. No new study completion is asserted.
+
+Use the existing 40-hour allocation to complete Princeton and the final diagnostic. MIT 6.004 is a gap reference (up to 6 hours inside the allocation), not a second architecture course. Explain an instruction/assembly path, memory layout, latency/throughput and a roofline prediction. Reuse the existing locality dataset; the later matrix CPU/GPU comparison belongs to Project A after its CUDA prerequisites. Major programming/logic gaps require a forecast change rather than a compressed sprint.
 
 ---
 
@@ -166,6 +168,8 @@ ace/01-computer-architecture/
 ├── labs/
 ├── benchmarks/
 └── synthesis.md
+```
+
 By sprint completion there must be:
 
 notes/

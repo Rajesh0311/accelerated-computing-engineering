@@ -8,11 +8,14 @@
     ".public-release.json",
     "00-programme/ACE_ATLAS.md",
     "00-programme/ACE_COMPETENCY_MATRIX.md",
+    "00-programme/ACE_FOUNDATION_READINESS.md",
     "00-programme/ACE_LOCKED_BASELINE.md",
     "00-programme/ACE_PROGRESS.md",
     "00-programme/ACE_RESEARCH_BACKLOG.md",
     "00-programme/ACE_ROADMAP.md",
+    "00-programme/ACE_SCHEDULE.json",
     "00-programme/ACE_SCIENTIFIC_PROGRAMME.md",
+    "00-programme/ACE_SEQUENCE_REVIEW.md",
     "00-programme/ACE_WEEKLY_EVIDENCE_CALENDAR.md",
     "00-programme/TODAY.md",
     "00-programme/templates/WEEKLY_EVIDENCE_RELEASE.md",
@@ -44,10 +47,12 @@
     "publications/weekly/2026-10-05/memory-locality.svg",
     "publications/weekly/2026-10-05/plot_memory_locality.py",
     "publications/weekly/2026-10-05/visual-provenance.json",
+    "scripts/check_programme_plan.py",
     "scripts/check_public_release.py"
   ],
   "frozen_private_record_stubs": {
     "00-programme/TODAY.md": "3c60627b4bf06d31cb322701bc13df6aaeb000190d7034f65d42f22ea72780c6",
     "publications/weekly/2026-10-05/NEUROALCHEMIST_FIELD_NOTE.md": "3c60627b4bf06d31cb322701bc13df6aaeb000190d7034f65d42f22ea72780c6"
-  }
+  },
+  "last_curriculum_review": "2026-11-13"
 }

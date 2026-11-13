@@ -1,177 +1,78 @@
-﻿# Accelerated Computing Engineer (ACE)
+# Accelerated Computing Engineer (ACE)
 
-**Foundation Sprint 0 (replanned):** 7 October–30 November 2026  
-**Formal ACE core start:** 1 December 2026  
-**Target completion:** 31 October 2027
+**Programme:** Accelerated Compute Platform & AI Infrastructure Efficiency Engineer  
+**Curriculum revision:** 13 November 2026 — Huang–Buck sequence review  
+**Foundation Sprint 0:** planned 7 October–30 November 2026; admission requires demonstrated competence  
+**Formal core start:** planned 1 December 2026  
+**Target technical evidence closure:** 31 October 2027  
+**Study capacity:** 15 core + 4–5 platform hours/week
 
-This directory is the control centre for the Accelerated Computing Engineer programme.
+ACE connects numerical workloads, computer architecture, parallel algorithms, compilers/runtimes, accelerators, infrastructure and economics. The Huang–Buck flow develops both the ability to make hardware programmable and the judgment to choose a complete system from measured evidence. It is a learning framework, not a promise to reproduce decades of expertise in one year.
 
-The schedule was revised on 23 September 2026 due to unforeseen circumstances. The [locked baseline](./00-programme/ACE_LOCKED_BASELINE.md#schedule-lock) records the date reconciliation: the full core now runs December 2026–October 2027, with capstone integration and evidence closure in September–October 2027. The locked curriculum, hours, prerequisites and evidence gates remain unchanged. Earlier study and completed evidence retain their actual dates and credit.
+## Read the programme
 
-The objective is to develop demonstrable competence across:
+- [Detailed sequence review and resource decisions](00-programme/ACE_SEQUENCE_REVIEW.md)
+- [Foundation readiness and admission](00-programme/ACE_FOUNDATION_READINESS.md)
+- [Locked baseline and revision authority](00-programme/ACE_LOCKED_BASELINE.md)
+- [Master Atlas: resources, prerequisites, hours and 16 gates](00-programme/ACE_ATLAS.md)
+- [Detailed phase roadmap](00-programme/ACE_ROADMAP.md)
+- [Progress and credential pathway](00-programme/ACE_PROGRESS.md)
+- [Competency matrix](00-programme/ACE_COMPETENCY_MATRIX.md)
+- [Monthly schedule data](00-programme/ACE_SCHEDULE.json)
+- [Current architecture learning plan](01-computer-architecture/CURRENT_SPRINT.md)
 
-- Computer architecture
-- Parallel computing
-- High-performance computing
-- CUDA
-- GPU performance engineering
-- NVIDIA accelerated computing
-- AMD ROCm / HIP
-- TPU / JAX
-- Compiler systems
-- Distributed accelerators
-- ML systems
-- AI infrastructure performance economics
-- FinOps engineering, FOCUS, AI Value and Technology Value
-- FinOps Certified Professional pathway
+## Revised sequence
 
----
+| Period | Main emphasis |
+|---|---|
+| Before entry | C/C++, Python, Linux/Git, build/debug, mathematics and readiness evidence |
+| December 2026 | Architecture, numerics and host baseline |
+| January–February 2027 | CPU performance → parallel decomposition → HPC/MPI |
+| March–April 2027 | Correct CUDA → profiling/memory/concurrency; PyTorch bridge |
+| May–June 2027 | Compiler/runtime prototype → Triton/torch.compile → advanced HPC |
+| July 2027 | HIP/ROCm and JAX/TPU comparisons on supported hardware |
+| August–September 2027 | Distributed systems, model internals, serving and architecture/economics |
+| October 2027 | Integrated capstone, reproduction and final evidence review |
+| November 2027 onward | FinOps credentials and one sustained advanced technical specialization |
 
-# Programme Control Files
+The selected plan is **665 core + 200 platform hours**. Labs, interpretation and short weekly reporting are included. Resource choices replace duplicate study and bound advanced material; they do not promise completion of every university course. Foundation delays or unavailable hardware must change the forecast when reserve is insufficient. The October target supersedes the pasted blueprint's obsolete July target.
 
-## Master Atlas
-[00-programme/ACE_ATLAS.md](./00-programme/ACE_ATLAS.md)
+Historical phase/gate IDs stay stable even though compiler work now precedes cross-accelerator study. CP1–CP8 and the P13 FinOps pathway run through the same programme. Dedicated FinOps exam preparation is continuation; it is not hidden in core platform hours.
 
-**Start here.** Single-view programme atlas covering courses, links, sequence, hours, target dates, evidence gates and current status.
+## Three integrated engineering artefacts
 
-## Roadmap
-[ACE_ROADMAP.md](./ACE_ROADMAP.md)
+1. **Performance Forensics Lab:** numerical references, CPU/GPU baselines, profiler explanations and roofline reasoning.
+2. **Miniature Compiler and Runtime:** a restricted expression/IR/optimization/code-generation/dispatch path connected to the same workload.
+3. **Architecture and Economics Study:** measured behaviour, physical constraints, service objectives, cost assumptions and sensitivity-based decisions.
 
-Defines:
-- programme phases
-- sequence
-- expected effort
-- technical focus
-- evidence gates
-- final capstone
+These reuse one evidence corpus and form the heterogeneous platform capstone. They are not three separate product businesses.
 
-## Progress Dashboard
-[ACE_PROGRESS.md](./ACE_PROGRESS.md)
+## Completion standard
 
-Tracks:
-- current phase
-- hours completed
-- target windows
-- evidence-gate status
-- overall programme progress
-- October 2027 completion target
+All **16 evidence gates** must pass with the required real hardware and operational evidence. Keep numerical correctness, C1–C4, reproducibility, uncertainty, null results and measured/estimated/simulated distinctions. A certificate, calendar date or simulated backend cannot replace missing evidence. Gate 1's historical PASS remains credited; the architecture sprint still has unfinished learning and diagnostics.
 
-## Competency Matrix
-[ACE_COMPETENCY_MATRIX.md](./ACE_COMPETENCY_MATRIX.md)
+The target professional identity is earned through evidence. Accelerated Computing Systems Architect is a longer-term direction requiring further depth and external experience.
 
-Defines:
-- Level 0 — Unfamiliar
-- Level 1 — Foundational
-- Level 2 — Working
-- Level 3 — Strong
-- Level 4 — Engineer-Level
-
-Used to distinguish course completion from actual engineering competence.
-
-## Daily Execution
-[TODAY.md](./TODAY.md)
-
-Daily operating loop:
-
-**LEARN → BUILD → MEASURE → EXPLAIN → COMMIT**
-
----
-
-# Programme Phases
-
-1. Computer Architecture
-2. Parallel Computing
-3. High-Performance Computing
-4. CUDA Core
-5. GPU Performance Engineering
-6. Advanced HPC
-7. AMD ROCm / HIP
-8. TPU / JAX
-9. Compiler Systems
-10. Distributed Accelerators
-11. AI Workload Internals
-12. Cross-Accelerator Capstone
-13. AI Infrastructure Economics & FinOps Professional Path
-
----
-
-# Directory Structure
-
-```text
-ace/
-│
-├── README.md
-├── ACE_ROADMAP.md
-├── ACE_PROGRESS.md
-├── ACE_COMPETENCY_MATRIX.md
-├── TODAY.md
-│
-├── 01-computer-architecture/
-├── 02-parallel-computing/
-├── 03-cuda/
-├── 04-profiling/
-├── 05-hpc/
-├── 06-amd-rocm/
-├── 07-tpu-jax/
-├── 08-compilers/
-├── 09-distributed/
-├── 10-ml-systems/
-└── 11-capstone/
-Completion Standard
-
-The programme is not complete because courses are marked DONE.
-
-Completion requires:
-
-all 12 evidence gates passed
-reproducible labs committed
-benchmark evidence recorded
-profiling evidence recorded
-CUDA competence demonstrated
-AMD portability demonstrated
-TPU/JAX competence demonstrated
-compiler/Triton competence demonstrated
-distributed accelerator competence demonstrated
-transformer workload performance analysed
-final cross-accelerator capstone completed
-CP8 infrastructure-economics evidence completed
-FinOps Professional pathway pursued according to official eligibility gates
-North Star
-
-The long-term engineering chain is:
-
-ALGORITHM
-→ MODEL
-→ COMPILER
-→ KERNEL
-→ ACCELERATOR
-→ MEMORY
-→ INTERCONNECT
-→ CLUSTER
-→ ENERGY
-→ COST
-→ UNIT ECONOMICS
-→ TECHNOLOGY VALUE
-→ CAPITAL DECISION
-
-The goal is to understand and optimize the complete chain.
-
-Target Professional Identity
-Accelerated Computing & AI Infrastructure Efficiency Engineer
-
-The programme is complete when this title is defensible through reproducible engineering evidence rather than course completion alone.
-
-## Scientific programme and public evidence
+## Scientific programme and publication
 
 - [Scientific scope and experiment method](00-programme/ACE_SCIENTIFIC_PROGRAMME.md)
-- [Weekly evidence calendar through October 2027](00-programme/ACE_WEEKLY_EVIDENCE_CALENDAR.md)
-- [Reusable release template](00-programme/templates/WEEKLY_EVIDENCE_RELEASE.md)
+- [Weekly evidence calendar](00-programme/ACE_WEEKLY_EVIDENCE_CALENDAR.md)
+- [Release template](00-programme/templates/WEEKLY_EVIDENCE_RELEASE.md)
+- [Research backlog and admission rules](00-programme/ACE_RESEARCH_BACKLOG.md)
 
-GitHub holds technical proof, the NSDM website holds the dossier, and The NeuroAlchemist provides authored interpretation. Weekly publication preserves null findings, unsupported configurations and claim boundaries; it does not expand the locked curriculum.
+GitHub holds technical proof, the NSDM website holds the dossier, and The NeuroAlchemist provides authored interpretation. Weekly publication packages current work; it does not demand a new experiment each week. Human editorial review precedes publication. No website or Substack publication is performed by this curriculum update.
 
-## Public publication boundary
+## Repository structure
 
-This is the public scientific portfolio. Released experiment code, data, methods and learning plans remain inspectable. Commercial implementation, proposals, customer data, daily operations and unapproved editorial drafts belong in the private development repository. See [the publication boundary](PUBLICATION_BOUNDARY.md).
+```text
+00-programme/                 Curriculum, schedule, methods and evidence plans
+01-computer-architecture/     Current sprint and released Gate 1 evidence
+publications/weekly/          Released weekly evidence artefacts
+scripts/                     Programme consistency and public-release checks
+```
 
-Before pushing a public release, run `python scripts/check_public_release.py`. Existing operational/draft pointers are frozen; update the private records instead. This is a current-tree publication check, not a full history/secret audit.
+## Public/private boundary and validation
 
+This is the public scientific portfolio. Released experiment code, data, methods and curated learning plans remain inspectable. Commercial implementation, customer data, daily operations and unapproved editorial drafts belong in the private development repository. [TODAY.md](00-programme/TODAY.md) is a frozen pointer, not a public operational log. See [the publication boundary](PUBLICATION_BOUNDARY.md).
+
+Before publishing programme changes, run `python scripts/check_programme_plan.py` and `python scripts/check_public_release.py`. Review changed contents and inventory new public paths. Existing experiment data, publication records and private-record pointers must remain unchanged unless separately authorized. These checks do not establish that a learner has passed a gate.

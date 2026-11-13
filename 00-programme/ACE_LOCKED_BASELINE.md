@@ -1,8 +1,9 @@
 # ACE Locked Baseline
 
-**Status:** LOCKED  
+**Status:** REVISED AND LOCKED — 13 November 2026  
 **Lock date:** 7 September 2026  
 **Schedule revision:** 23 September 2026 — deferred due to unforeseen circumstances  
+**Curriculum revision:** 13 November 2026 — authorized sequence/selection review and Huang–Buck integration  
 **Programme:** Accelerated Compute Platform & AI Infrastructure Efficiency Engineer  
 **Foundation Sprint 0:** 7 October 2026 – 30 November 2026  
 **Formal ACE core start:** 1 December 2026  
@@ -14,7 +15,7 @@
 
 This file locks the Accelerated Computer Engineer Programme baseline.
 
-The programme is no longer an open-ended course-discovery exercise. The existing `ACE_ATLAS.md`, together with the decisions recorded here, is the approved technical curriculum.
+The user-requested November review supersedes the original course ordering and hour estimates while retaining the competence domains, 16 evidence gates and scientific method. [The sequence review](ACE_SEQUENCE_REVIEW.md) records why each resource is retained, replaced, selected or deferred; [schedule data](ACE_SCHEDULE.json) controls allocations. The programme is no longer an open-ended course-discovery exercise. The existing `ACE_ATLAS.md`, together with the decisions recorded here, is the approved technical curriculum.
 
 The objective is not to accumulate courses or certificates. The objective is defensible engineering competence demonstrated through reproducible evidence.
 
@@ -69,46 +70,31 @@ Modern C++, Bash, GCC/Clang, Make/CMake, GDB and `perf` are competence-driven ra
 
 1 December 2026 is a **competence gate**, not a certificate gate.
 
-Outstanding formal certificates may be completed after Coursera Plus renewal if the required engineering competence has already been demonstrated.
+Use the [foundation readiness assessment](ACE_FOUNDATION_READINESS.md). Foundations are still in progress at this review; no readiness PASS is asserted. Outstanding formal certificates may continue after competence is demonstrated. Subscription access/expiry is verified separately and does not determine admission. If required competence is missing on 30 November, record the delayed actual core-admission date and move dependent work; revise October completion if reserve is insufficient.
 
 ---
 
 # Locked ACE Academic / Engineering Core
 
-The following curriculum is locked as the approved core sequence. The detailed scope, links, hours and evidence requirements remain in `ACE_ATLAS.md`.
+The revised order builds measured implementation skill before abstractions and system comparisons. Stable phase/gate IDs preserve historical references; they are not chronological course numbers. The Atlas contains the 29 selected work packages, prerequisites and 665-hour core budget.
 
-1. Princeton Computer Architecture
-2. Stanford CS205A — selected numerical-computing foundations
-3. Stanford CS149 — Parallel Computing
-4. CU Boulder High-Performance & Parallel Computing
-5. CU Boulder Efficient Programming
-6. CU Boulder Parallel Computing with MPI
-7. NVIDIA CUDA introductory foundation
-8. NVIDIA Modern CUDA C++
-9. CUDA Programming Guide + ACE laboratories
-10. NVIDIA Nsight Systems
-11. NVIDIA Nsight Compute
-12. CUDA Memory Optimization
-13. CUDA Streams / Async / CUDA Graphs
-14. PyTorch Custom CUDA Extension
-15. Berkeley CS267 — Applications of Parallel Computers
-16. AMD AI Academy
-17. AMD HIP / ROCm Programming
-18. CUDA → HIP Port + ROCm Profiling
-19. TPU Architecture + JAX Fundamentals
-20. JAX on TPU / Scaling
-21. LLVM Compiler Fundamentals
-22. Triton Kernel Programming
-23. PyTorch Compiler / `torch.compile`
-24. NCCL + Distributed GPU Systems
-25. Stanford CS336 — Language Modeling from Scratch
-26. Stanford CME295 — selected material
-27. Full Stack Deep Learning
-28. Stanford CS329A — selected self-improving / autonomous performance material
-29. Anthropic evaluation / agent-system material — selected
-30. Heterogeneous AI Compute Platform Capstone
+1. Foundation admission: programming, tools, numerics and basic data structures/concurrency.
+2. P1 Princeton architecture; MIT 6.004 only for assessed gaps; CS205A numerics interleaved.
+3. P3 selected MIT 6.172 CPU performance bridge, then P2 Stanford CS149. CMU 15-418 is an alternative, not an additional full course.
+4. P3 CU HPC/OpenMP/MPI evidence; standalone CU Efficient Programming becomes reference/credential continuation.
+5. P4 NVIDIA CUDA primer, Modern CUDA C++ and Programming Guide with correct vector/reduction/scan/matmul and library comparisons.
+6. P5 Nsight, memory optimization, streams/graphs and Project A. P11 PyTorch basics precede extensions and compiler/ML work.
+7. P9 LLVM plus selected Cornell CS6120, miniature compiler/runtime, Triton and torch.compile. A full MLIR compiler is later specialization.
+8. P5 custom CUDA extension and P6 selected CS267 compute/communication study.
+9. P7 AMD orientation, HIP ports and measured ROCm comparison.
+10. P8 JAX/TPU architecture, actual execution and sharding after compiler foundations.
+11. P10 NCCL/distributed PyTorch, followed by P11 selected CS336 model/systems work and FSDL integration.
+12. P13 hardware–software co-design, capacity/cost/value and physical platform constraints, developed through CP8 and the September case.
+13. P12 heterogeneous platform capstone combines performance forensics, compiler/runtime and economics evidence; final review retains all 16 gates.
 
-The detailed Atlas may contain more granular numbered items because selected agent-system resources are separated individually. This lock file defines the curriculum families and their mandatory/selective status; the Atlas defines implementation detail.
+CME295, CS329A, broad agent/MCP curricula, full MIT 6.172/6.823/6.5840, full Cornell CS6120 and full semiconductor specializations are continuation or on-demand references, not hidden core courses. No claim to provider course completion follows from a selected ACE work package.
+
+**Huang–Buck principle:** explain the machine → build a correct implementation → predict and measure its limits → inspect and improve the programming/compiler/runtime path → compare platforms → defend the system and economic choice. Repeat this reasoning inside existing experiments, not as an extra parallel syllabus.
 
 ---
 
@@ -142,7 +128,7 @@ Certificates support the engineering evidence; they do not replace it.
 
 ## Coursera / university foundation and HPC credentials
 
-Target complete credentials include:
+Preferred credential continuation includes (technical admission is competence-based, and full credential requirements are not included in selected ACE hours):
 
 - Imperial College London — Mathematics for Machine Learning Specialization
 - Dartmouth / Institut Mines-Télécom — C Programming with Linux Specialization
@@ -193,7 +179,7 @@ Coursera Plus may be used for supporting preparation but is not represented as t
 
 ACE's CP8 evidence becomes the bridge into this pathway through GPU economics, workload placement, FOCUS-normalized cost data, showback/chargeback, forecasting, AI value and technology-value analysis.
 
-The core ACE completion date remains **31 October 2027**. If the FinOps Certified Professional eligibility/contribution requirements extend beyond that date, the credential continues as the programme's first gated professional specialization into 2028 without delaying or weakening the ACE core evidence standard.
+Dedicated FinOps credential preparation is planned after core closure: FV1 November–December 2027, FV2 January 2028, FV3 February, FV4 March–April, FV5 May 2028 onward subject to eligibility. CP8 and the C28/C29 evidence remain inside core ACE. The core ACE completion date remains **31 October 2027**. If the FinOps Certified Professional eligibility/contribution requirements extend beyond that date, the credential continues as the programme's first gated professional specialization into 2028 without delaying or weakening the ACE core evidence standard.
 
 ---
 
@@ -252,32 +238,37 @@ Prestige, novelty, social-media enthusiasm, a free certificate or simple availab
 
 # Schedule Lock
 
-## Schedule reconciliation — 23 September 2026
+## Historical date decision — 23 September 2026
 
-Unforeseen circumstances move the formal core start from 1 November to 1 December 2026 and the completion target from 30 September to 31 October 2027. The curriculum lock dated 7 September 2026 remains in force.
+The formal core was moved from 1 November to 1 December 2026; the target completion moved from 30 September to 31 October 2027. Original study began on 18 August and Gate 1 passed on 16 September. Those dates and results remain historical facts.
 
-Some derived documents still used the superseded September 2026–July 2027 core calendar. Those detailed course and platform windows are rebased by three calendar months to December 2026–October 2027, aligning them with the revised locked baseline. This preserves the eleven-month core envelope and the existing course-window durations; it does not squeeze the old sequence into a shorter period.
+## Current sequence and capacity — 13 November 2026
 
-Architecture study began on 18 August 2026 and Gate 1 passed on 16 September 2026. These are historical achievements, not formal core start dates. The remaining architecture work has a December 2026 target, retaining the Atlas's full 40-hour allocation without requiring completed evidence to be repeated. Foundation work already completed is likewise retained.
+The 13 November 2026 curriculum revision integrates the Huang–Buck engineering flow and supersedes older course ordering and allocations. The [sequence review](ACE_SEQUENCE_REVIEW.md) records selection decisions, prerequisite checks, project scope and source verification. The planned core runs **1 December 2026–31 October 2027**, subject to foundation admission and actual evidence. The obsolete July 2027 date in the supplied blueprint is not adopted.
 
-The existing study intensity, hours, curriculum order and prerequisite gates remain unchanged. Overlapping windows allow the existing interleaved study model, not permission to skip prerequisites. Capstone preparation may begin in August 2027; integration and final evidence closure occupy September–October 2027. If availability or prerequisite evidence is insufficient, move dependent work and completion later rather than compressing hours or weakening gates.
+The confirmed capacity is **15 core + 4–5 platform hours/week**. [Schedule data](ACE_SCHEDULE.json) assigns **665 core + 200 platform hours** across the calendar, including labs, interpretation and short weekly evidence packaging. Full-course and credential completion is not implied by selected study hours. If prerequisites, hardware access or required work exceed capacity, revise the forecast rather than compress the work.
 
-## 7 October – 30 November 2026
-Foundation Sprint 0
+Historical phase/gate IDs remain stable. Execution is P1 → P2/P3 → P4 → P5 → P9 → P6 → P7 → P8 → P10 → P11 → P12, with P3 CPU performance before parallel work, selected numerics, an early P11 PyTorch bridge, CP1–CP8 and P13 economics interleaved. Foundation readiness is assessed separately from the existing Gate 1 PASS.
 
-## 1 December 2026
-Formal ACE accelerated-computing core begins
+Foundation is planned for 7 October–30 November; the remaining readiness decision must be based on the assessment. The core calendar contains 335 days, approximately 47.86 weeks: 909–957 hours at 19–20 hours/week. The 865-hour selected plan leaves approximately 44–92 hours of reserve, including any post-November prerequisite remediation. Do not spend this reserve on a new course by default.
 
-## December 2026 – September 2027
-Core accelerated-computing, heterogeneous accelerator, compiler, distributed and ML-systems progression with the compute-platform overlay interleaved
+| Month | Core hours | Platform hours | Core focus | Platform focus | Evidence milestone |
+|---|---:|---:|---|---|---|
+| 2026-12 | 55 | 14 | Architecture and numerical reference | Linux host baseline; start cost ledger | Finish remaining architecture diagnostics; retain G1 PASS |
+| 2027-01 | 60 | 19 | CPU performance, selected numerics and CS149 entry | Linux diagnosis and networking | Serial baseline and initial parallel decomposition |
+| 2027-02 | 48 | 13 | CS149 closure, HPC/OpenMP/MPI and CUDA primer | Networking and cost assumptions | G2/G3 review, then CUDA entry |
+| 2027-03 | 65 | 16 | CUDA kernels, Systems trace and PyTorch entry | Networking and container baseline | G4 review; first end-to-end CPU/GPU comparison |
+| 2027-04 | 60 | 19 | GPU performance, streams/graphs and PyTorch bridge | Container diagnosis; cluster basics and security | Project A case; initial G5 review |
+| 2027-05 | 65 | 18 | Compiler/runtime prototype and Triton | Kubernetes and reproducible deployment | Project B source-to-IR-to-executable evidence |
+| 2027-06 | 62 | 21 | torch.compile, custom extension and advanced HPC | Scheduling, initial observability and automation | G5/G6/G9 review; compare compiler/runtime overhead |
+| 2027-07 | 65 | 21 | AMD/HIP and JAX/TPU portability | GPU platform, observability and access ledger | G7/G8/G14 review on supported real hardware |
+| 2027-08 | 65 | 21 | NCCL/distributed systems and CS336 entry | Serving baseline, SRE and automation | G10 review; small-model workload contract |
+| 2027-09 | 60 | 21 | CS336/FSDL and co-design/economics case | Serving/SRE, FOCUS and cost evidence | G11/G15 review; capstone specification and decision model |
+| 2027-10 | 60 | 17 | Integrated capstone, reproduction and final review | Service reliability, authority and CP8 closure | G12/G13/G16 and all 16 gates reviewed; incomplete stays incomplete |
+| **Total** | **665** | **200** | Selected ACE work | Integrated practice | Gates are evidence decisions, not calendar events |
 
-## September – October 2027
-Integrated platform work, final evidence closure and heterogeneous capstone
 
-## 31 October 2027
-Target programme completion
-
-Depth and evidence take precedence over preserving an obsolete earlier completion date.
+Capstone specification develops from prior work and the September co-design case; October reserves 60 core hours for integration, reproduction and closure. FinOps credentials continue in the same programme after technical core closure. If hardware or competence evidence is missing, record the incomplete gates and reforecast. Depth and evidence take precedence over the date.
 
 ---
 

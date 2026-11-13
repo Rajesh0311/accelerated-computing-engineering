@@ -1,8 +1,9 @@
-﻿# Accelerated Computing Engineer — Competency Matrix
+# Accelerated Computing Engineer — Competency Matrix
 
 **Programme:** Accelerated Computing Engineer (ACE)  
 **Target completion:** 31 October 2027  
 **Purpose:** Define objective competence levels across the ACE programme.
+**Review:** 13 November 2026 — [sequence and Huang–Buck integration](ACE_SEQUENCE_REVIEW.md); no automatic competency upgrades.
 
 ---
 
@@ -582,6 +583,23 @@ Given an AI/HPC workload:
 
 **Current level:** 0  
 **Target:** 3–4
+
+---
+
+# Cross-cutting Huang–Buck evidence requirements
+
+These deepen existing domains and gates; they are not additional numbered gates or a claim of present mastery.
+
+| Capability | October core evidence | Existing gate/domain | Beyond-core depth |
+|---|---|---|---|
+| Explain and predict the machine | CPU/library/GPU baselines, roofline assumptions, transfer/launch costs and a falsifiable mechanism | G1/3/4/5; architecture and performance | Advanced architecture, RTL only if silicon design becomes the objective |
+| Design a bounded programming abstraction | Source expression → IR → one safe pass → executable code → explicit runtime dispatch; reject unsupported cases | G9; compiler systems | Full Cornell/MLIR, GPU backend or upstream compiler contribution |
+| Preserve semantics under optimization | Numerical tolerance plus required discrete states, independent reference, negative controls and uncertainty | Existing scientific C1–C4; G3/4/5/9/11/12 | External replication and broader workload classes |
+| Compare systems rather than product names | Equivalent workload, actual CUDA/HIP/TPU evidence, compilation/runtime and developer-effort boundaries | G7/8/9/10/12 | Multi-node production/residency evidence |
+| Reason about physical constraints | Memory capacity/bandwidth, packaging/interconnect, thermal/power/cooling limits with measured/estimated labels | G12/16; infrastructure economics | Device physics and packaging specialization if justified |
+| Defend an economic decision | Valid-output denominator, complete rate assumptions, FOCUS/allocation, sensitivity and reversal condition | G16; FinOps/economics | Official FinOps credentials and practitioner contribution |
+
+Project A establishes performance forensics, B establishes the bounded compiler/runtime chain, and C integrates the architecture/economic choice. The longer-term architect direction requires further original work and external experience; it is not an automatic title awarded in October 2027. Formal certification status remains distinct from competence.
 
 ---
 

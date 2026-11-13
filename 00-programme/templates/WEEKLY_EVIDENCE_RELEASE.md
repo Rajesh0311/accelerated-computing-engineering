@@ -21,6 +21,16 @@
 - Null/failure/unsupported result:
 - Scope and strongest competing explanation:
 
+## Engineering interpretation — Huang–Buck flow
+
+- Predicted bottleneck or failure mechanism, before observing the result:
+- Which programming abstraction, compiler/runtime choice or hardware boundary explains the evidence:
+- Consequence for the full system, service objective and cost/value decision:
+- Measured inputs versus assumptions; condition that would reverse the recommendation:
+- Project A/B/C and scheduled work-package ID; hours recorded once:
+
+Use the current experiment's evidence; these prompts do not require an extra experiment or a positive speedup.
+
 ## Trend adjudication
 
 - Primary source, event/publication dates and exact version:

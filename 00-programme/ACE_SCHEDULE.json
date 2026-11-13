@@ -1,0 +1,1279 @@
+{
+  "revision": "2026-11-13",
+  "core_start": "2026-12-01",
+  "target_completion": "2027-10-31",
+  "foundation_end": "2026-11-30",
+  "core_hours_per_week": 15,
+  "platform_hours_per_week": [
+    4,
+    5
+  ],
+  "core_budget_hours": 665,
+  "platform_budget_hours": 200,
+  "foundation_status": "IN PROGRESS; admission not yet assessed",
+  "historical_gate_1": "PASSED 2026-09-16",
+  "core": [
+    {
+      "id": "C01",
+      "phase": 1,
+      "name": "Princeton Computer Architecture; MIT 6.004 gap reference",
+      "hours": 40,
+      "allocations": {
+        "2026-12": 40
+      },
+      "prerequisites": [],
+      "gates": [
+        1
+      ],
+      "scope": "CPU mechanisms, ISA/assembly and memory; retain existing evidence and finish diagnostics",
+      "url": "https://www.coursera.org/learn/comparch",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "C02",
+      "phase": 0,
+      "name": "CS205A selected numerical foundations",
+      "hours": 25,
+      "allocations": {
+        "2026-12": 15,
+        "2027-01": 10
+      },
+      "prerequisites": [],
+      "gates": [
+        3,
+        4,
+        5,
+        9,
+        11,
+        12
+      ],
+      "scope": "Floating point, conditioning, LU/QR/SVD and iterative reference; N1–N4",
+      "url": "https://www.youtube.com/playlist?list=PLQ3UicqQtfNvQ_VzflHYKhAqZiTxOkSwi",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C03",
+      "phase": 3,
+      "name": "MIT 6.172 selected CPU performance engineering",
+      "hours": 20,
+      "allocations": {
+        "2027-01": 20
+      },
+      "prerequisites": [
+        "C01"
+      ],
+      "gates": [
+        1,
+        3,
+        5
+      ],
+      "scope": "C baseline, compiler/assembly, cache/layout and roofline; replaces duplicate optimization reading",
+      "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C04",
+      "phase": 2,
+      "name": "Stanford CS149 selected parallel computing",
+      "hours": 45,
+      "allocations": {
+        "2027-01": 30,
+        "2027-02": 15
+      },
+      "prerequisites": [
+        "C01",
+        "C03"
+      ],
+      "gates": [
+        2
+      ],
+      "scope": "Decomposition, SIMD, threads, task scheduling, synchronization and scaling",
+      "url": "https://gfxcourses.stanford.edu/cs149/fall25/courseinfo",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C05",
+      "phase": 3,
+      "name": "CU Boulder HPC foundations — selected",
+      "hours": 20,
+      "allocations": {
+        "2027-02": 20
+      },
+      "prerequisites": [
+        "C04"
+      ],
+      "gates": [
+        3
+      ],
+      "scope": "Performance models, OpenMP and computation/communication reasoning",
+      "url": "https://www.coursera.org/specializations/high-performance-parallel-computing",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C06",
+      "phase": 3,
+      "name": "CU Boulder MPI — selected",
+      "hours": 10,
+      "allocations": {
+        "2027-02": 10
+      },
+      "prerequisites": [
+        "C05"
+      ],
+      "gates": [
+        3
+      ],
+      "scope": "Collectives, nonblocking operations and a controlled MPI scaling experiment",
+      "url": "https://www.coursera.org/learn/advanced-parallel-computing-mpi",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C07",
+      "phase": 4,
+      "name": "NVIDIA CUDA primer",
+      "hours": 3,
+      "allocations": {
+        "2027-02": 3
+      },
+      "prerequisites": [
+        "C04"
+      ],
+      "gates": [
+        4
+      ],
+      "scope": "Threads, blocks, grids and a correctness-first host/device example",
+      "url": "https://developer.nvidia.com/cuda",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C08",
+      "phase": 4,
+      "name": "NVIDIA Modern CUDA C++",
+      "hours": 15,
+      "allocations": {
+        "2027-03": 15
+      },
+      "prerequisites": [
+        "C07"
+      ],
+      "gates": [
+        4
+      ],
+      "scope": "C++ kernel implementation, memory ownership and launch/error handling",
+      "url": "https://learn.nvidia.com/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C09",
+      "phase": 4,
+      "name": "CUDA Programming Guide + ACE kernels",
+      "hours": 35,
+      "allocations": {
+        "2027-03": 35
+      },
+      "prerequisites": [
+        "C08",
+        "C02"
+      ],
+      "gates": [
+        4
+      ],
+      "scope": "Vector, reduction, scan, naive/tiled matmul; library baselines and numerical checks",
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C10",
+      "phase": 5,
+      "name": "Nsight Systems",
+      "hours": 10,
+      "allocations": {
+        "2027-03": 10
+      },
+      "prerequisites": [
+        "C09"
+      ],
+      "gates": [
+        5
+      ],
+      "scope": "Host/device timelines, transfer, launch overhead and instrumentation cost",
+      "url": "https://docs.nvidia.com/nsight-systems/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C11",
+      "phase": 5,
+      "name": "Nsight Compute",
+      "hours": 15,
+      "allocations": {
+        "2027-04": 15
+      },
+      "prerequisites": [
+        "C10"
+      ],
+      "gates": [
+        5
+      ],
+      "scope": "Counters, occupancy, stalls, bandwidth and a bounded mechanism explanation",
+      "url": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C12",
+      "phase": 5,
+      "name": "CUDA memory optimization lab",
+      "hours": 15,
+      "allocations": {
+        "2027-04": 15
+      },
+      "prerequisites": [
+        "C11"
+      ],
+      "gates": [
+        5
+      ],
+      "scope": "One-factor tiling/coalescing changes with error, time and confound analysis",
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C13",
+      "phase": 5,
+      "name": "Streams, async execution and CUDA Graphs",
+      "hours": 15,
+      "allocations": {
+        "2027-04": 15
+      },
+      "prerequisites": [
+        "C12"
+      ],
+      "gates": [
+        5
+      ],
+      "scope": "Sequential/concurrent references, overlap and startup amortization",
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C14",
+      "phase": 11,
+      "name": "PyTorch and deep-learning systems bridge",
+      "hours": 20,
+      "allocations": {
+        "2027-03": 5,
+        "2027-04": 15
+      },
+      "prerequisites": [
+        "C02",
+        "C08"
+      ],
+      "gates": [
+        11
+      ],
+      "scope": "Tensors/layout, autograd, loss/optimizer, train/eval and a tested small model",
+      "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C15",
+      "phase": 9,
+      "name": "LLVM + selected Cornell CS6120 compiler/runtime prototype",
+      "hours": 40,
+      "allocations": {
+        "2027-05": 40
+      },
+      "prerequisites": [
+        "C13",
+        "C14"
+      ],
+      "gates": [
+        9
+      ],
+      "scope": "Representation, one safe transform, CPU code generation and explicit runtime dispatch",
+      "url": "https://www.cs.cornell.edu/courses/cs6120/2023fa/self-guided/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C16",
+      "phase": 9,
+      "name": "Triton kernel programming",
+      "hours": 25,
+      "allocations": {
+        "2027-05": 25
+      },
+      "prerequisites": [
+        "C15",
+        "C09"
+      ],
+      "gates": [
+        9
+      ],
+      "scope": "Reduction/softmax or matmul; inspect lowering and compare CUDA/library baseline",
+      "url": "https://triton-lang.org/main/getting-started/tutorials/index.html",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C17",
+      "phase": 9,
+      "name": "PyTorch compiler / torch.compile",
+      "hours": 20,
+      "allocations": {
+        "2027-06": 20
+      },
+      "prerequisites": [
+        "C16",
+        "C14"
+      ],
+      "gates": [
+        9
+      ],
+      "scope": "Graph capture/breaks, generated code, shapes, correctness and compile/runtime split",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C18",
+      "phase": 5,
+      "name": "PyTorch custom CUDA extension",
+      "hours": 12,
+      "allocations": {
+        "2027-06": 12
+      },
+      "prerequisites": [
+        "C14",
+        "C13"
+      ],
+      "gates": [
+        5,
+        9
+      ],
+      "scope": "Native operator integration, correctness and actual dispatch-path evidence",
+      "url": "https://docs.pytorch.org/tutorials/advanced/cpp_extension.html",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C19",
+      "phase": 6,
+      "name": "Berkeley CS267 — selected advanced HPC",
+      "hours": 30,
+      "allocations": {
+        "2027-06": 30
+      },
+      "prerequisites": [
+        "C06",
+        "C13"
+      ],
+      "gates": [
+        6
+      ],
+      "scope": "Strong/weak scaling, sparse/solver workload and communication budget",
+      "url": "https://sites.google.com/lbl.gov/cs267-spr2025",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C20",
+      "phase": 7,
+      "name": "AMD AI Academy — selected ecosystem orientation",
+      "hours": 5,
+      "allocations": {
+        "2027-07": 5
+      },
+      "prerequisites": [
+        "C09",
+        "C13",
+        "C17"
+      ],
+      "gates": [
+        7
+      ],
+      "scope": "ROCm/HIP architecture and supported execution-path map",
+      "url": "https://developer.amd.com/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C21",
+      "phase": 7,
+      "name": "HIP / ROCm programming",
+      "hours": 15,
+      "allocations": {
+        "2027-07": 15
+      },
+      "prerequisites": [
+        "C20"
+      ],
+      "gates": [
+        7
+      ],
+      "scope": "Port the existing reduction, tiled matmul and one additional workload",
+      "url": "https://rocm.docs.amd.com/projects/HIP/en/latest/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C22",
+      "phase": 7,
+      "name": "CUDA-to-HIP comparison and ROCm profiling",
+      "hours": 15,
+      "allocations": {
+        "2027-07": 15
+      },
+      "prerequisites": [
+        "C21"
+      ],
+      "gates": [
+        7
+      ],
+      "scope": "Actual AMD versus NVIDIA evidence; portability effort and unsupported paths",
+      "url": "https://rocm.docs.amd.com/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C23",
+      "phase": 8,
+      "name": "JAX fundamentals and TPU architecture",
+      "hours": 15,
+      "allocations": {
+        "2027-07": 15
+      },
+      "prerequisites": [
+        "C17",
+        "C02"
+      ],
+      "gates": [
+        8
+      ],
+      "scope": "Pure array semantics, transformations, lowering and device-specific behaviour",
+      "url": "https://docs.jax.dev/en/latest/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C24",
+      "phase": 8,
+      "name": "JAX on TPU / sharding and scaling",
+      "hours": 15,
+      "allocations": {
+        "2027-07": 15
+      },
+      "prerequisites": [
+        "C23"
+      ],
+      "gates": [
+        8
+      ],
+      "scope": "Actual TPU execution and sharding; distinguish compilation from service time",
+      "url": "https://cloud.google.com/tpu/docs",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C25",
+      "phase": 10,
+      "name": "NCCL + distributed PyTorch systems",
+      "hours": 30,
+      "allocations": {
+        "2027-08": 30
+      },
+      "prerequisites": [
+        "C19",
+        "C14",
+        "CP2"
+      ],
+      "gates": [
+        10
+      ],
+      "scope": "Collectives, topology, DDP/FSDP concepts and measured/scoped scaling",
+      "url": "https://docs.nvidia.com/deeplearning/nccl/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C26",
+      "phase": 11,
+      "name": "CS336 — selected language-model systems",
+      "hours": 60,
+      "allocations": {
+        "2027-08": 35,
+        "2027-09": 25
+      },
+      "prerequisites": [
+        "C25",
+        "C14",
+        "C16"
+      ],
+      "gates": [
+        11
+      ],
+      "scope": "Small transformer/training/profile; not all university assignments",
+      "url": "https://cs336.stanford.edu/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C27",
+      "phase": 11,
+      "name": "Full Stack Deep Learning — selected integration",
+      "hours": 20,
+      "allocations": {
+        "2027-09": 20
+      },
+      "prerequisites": [
+        "C26"
+      ],
+      "gates": [
+        11,
+        15
+      ],
+      "scope": "Testing, deployment and monitoring of the same small model; reuse platform labs",
+      "url": "https://fullstackdeeplearning.com/course/2022/",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C28",
+      "phase": 13,
+      "name": "Hardware–software co-design and platform economics case",
+      "hours": 15,
+      "allocations": {
+        "2027-09": 15
+      },
+      "prerequisites": [
+        "C25",
+        "C22",
+        "C24"
+      ],
+      "gates": [
+        12,
+        16
+      ],
+      "scope": "HBM/chiplet/interconnect/power/cooling constraints and a decision-reversal analysis",
+      "url": "https://www.coursera.org/specializations/semiconductor-packaging",
+      "status": "QUEUED"
+    },
+    {
+      "id": "C29",
+      "phase": 12,
+      "name": "Heterogeneous AI Compute Platform Capstone",
+      "hours": 60,
+      "allocations": {
+        "2027-10": 60
+      },
+      "prerequisites": [
+        "C27",
+        "C28"
+      ],
+      "gates": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "scope": "Integrate A/B/C, reproduce, challenge the recommendation and review all gates",
+      "url": "—",
+      "status": "QUEUED"
+    }
+  ],
+  "platform": [
+    {
+      "id": "CP1",
+      "name": "Linux Systems Engineering",
+      "hours": 25,
+      "allocations": {
+        "2026-12": 12,
+        "2027-01": 13
+      },
+      "gates": [
+        13
+      ],
+      "scope": "Processes, memory, build/runtime/driver diagnosis and fault recovery"
+    },
+    {
+      "id": "CP2",
+      "name": "Networking for Accelerated Compute",
+      "hours": 25,
+      "allocations": {
+        "2027-01": 5,
+        "2027-02": 10,
+        "2027-03": 10
+      },
+      "gates": [
+        6,
+        10,
+        13
+      ],
+      "scope": "TCP/IP, DNS/TLS/MTU, latency/bandwidth and PCIe/NIC/NUMA topology"
+    },
+    {
+      "id": "CP3",
+      "name": "Containers + NVIDIA GPU Runtime",
+      "hours": 15,
+      "allocations": {
+        "2027-03": 5,
+        "2027-04": 10
+      },
+      "gates": [
+        13
+      ],
+      "scope": "Reproducible container, compatibility manifest and induced runtime fault"
+    },
+    {
+      "id": "CP4",
+      "name": "Kubernetes + GPU Scheduling",
+      "hours": 40,
+      "allocations": {
+        "2027-04": 6,
+        "2027-05": 12,
+        "2027-06": 11,
+        "2027-07": 11
+      },
+      "gates": [
+        14
+      ],
+      "scope": "Cluster basics then actual GPU scheduling, admission, queues and resource reconciliation"
+    },
+    {
+      "id": "CP5",
+      "name": "Observability + SRE for Compute",
+      "hours": 25,
+      "allocations": {
+        "2027-06": 5,
+        "2027-07": 7,
+        "2027-08": 7,
+        "2027-09": 6
+      },
+      "gates": [
+        15
+      ],
+      "scope": "Metrics/trace joins, service objectives, induced incident and recovery"
+    },
+    {
+      "id": "CP6",
+      "name": "Inference Serving Engineering",
+      "hours": 30,
+      "allocations": {
+        "2027-08": 9,
+        "2027-09": 10,
+        "2027-10": 11
+      },
+      "gates": [
+        15
+      ],
+      "scope": "Small verified model, batching/KV cache, load tests, request conservation and SLOs"
+    },
+    {
+      "id": "CP7",
+      "name": "Infrastructure Automation + Security",
+      "hours": 20,
+      "allocations": {
+        "2027-04": 2,
+        "2027-05": 4,
+        "2027-06": 4,
+        "2027-07": 2,
+        "2027-08": 3,
+        "2027-09": 3,
+        "2027-10": 2
+      },
+      "gates": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "scope": "Container security first; IaC, RBAC/delegation and deployment after platform prerequisites"
+    },
+    {
+      "id": "CP8",
+      "name": "Compute Capacity Engineering + FinOps",
+      "hours": 20,
+      "allocations": {
+        "2026-12": 2,
+        "2027-01": 1,
+        "2027-02": 3,
+        "2027-03": 1,
+        "2027-04": 1,
+        "2027-05": 2,
+        "2027-06": 1,
+        "2027-07": 1,
+        "2027-08": 2,
+        "2027-09": 2,
+        "2027-10": 4
+      },
+      "gates": [
+        16
+      ],
+      "scope": "Progressive cost ledger, FOCUS data, placement, forecast, unit value and sensitivity"
+    }
+  ],
+  "credential_continuation": [
+    {
+      "id": "FV1",
+      "name": "FinOps Certified Engineer / Practitioner",
+      "hours": "20–30",
+      "window": "Nov–Dec 2027",
+      "status": "QUEUED"
+    },
+    {
+      "id": "FV2",
+      "name": "FinOps Certified FOCUS Analyst",
+      "hours": "10–15",
+      "window": "Jan 2028",
+      "status": "QUEUED"
+    },
+    {
+      "id": "FV3",
+      "name": "FinOps Certified: AI Value",
+      "hours": "10–15",
+      "window": "Feb 2028",
+      "status": "QUEUED"
+    },
+    {
+      "id": "FV4",
+      "name": "FinOps Certified: Technology Value",
+      "hours": "20–30",
+      "window": "Mar–Apr 2028",
+      "status": "QUEUED"
+    },
+    {
+      "id": "FV5",
+      "name": "FinOps Certified Professional",
+      "hours": "Variable",
+      "window": "May 2028 onward",
+      "status": "ELIGIBILITY-GATED"
+    }
+  ],
+  "months": [
+    {
+      "month": "2026-12",
+      "core_hours": 55,
+      "platform_hours": 14,
+      "core_focus": "Architecture and numerical reference",
+      "platform_focus": "Linux host baseline; start cost ledger",
+      "milestone": "Finish remaining architecture diagnostics; retain G1 PASS"
+    },
+    {
+      "month": "2027-01",
+      "core_hours": 60,
+      "platform_hours": 19,
+      "core_focus": "CPU performance, selected numerics and CS149 entry",
+      "platform_focus": "Linux diagnosis and networking",
+      "milestone": "Serial baseline and initial parallel decomposition"
+    },
+    {
+      "month": "2027-02",
+      "core_hours": 48,
+      "platform_hours": 13,
+      "core_focus": "CS149 closure, HPC/OpenMP/MPI and CUDA primer",
+      "platform_focus": "Networking and cost assumptions",
+      "milestone": "G2/G3 review, then CUDA entry"
+    },
+    {
+      "month": "2027-03",
+      "core_hours": 65,
+      "platform_hours": 16,
+      "core_focus": "CUDA kernels, Systems trace and PyTorch entry",
+      "platform_focus": "Networking and container baseline",
+      "milestone": "G4 review; first end-to-end CPU/GPU comparison"
+    },
+    {
+      "month": "2027-04",
+      "core_hours": 60,
+      "platform_hours": 19,
+      "core_focus": "GPU performance, streams/graphs and PyTorch bridge",
+      "platform_focus": "Container diagnosis; cluster basics and security",
+      "milestone": "Project A case; initial G5 review"
+    },
+    {
+      "month": "2027-05",
+      "core_hours": 65,
+      "platform_hours": 18,
+      "core_focus": "Compiler/runtime prototype and Triton",
+      "platform_focus": "Kubernetes and reproducible deployment",
+      "milestone": "Project B source-to-IR-to-executable evidence"
+    },
+    {
+      "month": "2027-06",
+      "core_hours": 62,
+      "platform_hours": 21,
+      "core_focus": "torch.compile, custom extension and advanced HPC",
+      "platform_focus": "Scheduling, initial observability and automation",
+      "milestone": "G5/G6/G9 review; compare compiler/runtime overhead"
+    },
+    {
+      "month": "2027-07",
+      "core_hours": 65,
+      "platform_hours": 21,
+      "core_focus": "AMD/HIP and JAX/TPU portability",
+      "platform_focus": "GPU platform, observability and access ledger",
+      "milestone": "G7/G8/G14 review on supported real hardware"
+    },
+    {
+      "month": "2027-08",
+      "core_hours": 65,
+      "platform_hours": 21,
+      "core_focus": "NCCL/distributed systems and CS336 entry",
+      "platform_focus": "Serving baseline, SRE and automation",
+      "milestone": "G10 review; small-model workload contract"
+    },
+    {
+      "month": "2027-09",
+      "core_hours": 60,
+      "platform_hours": 21,
+      "core_focus": "CS336/FSDL and co-design/economics case",
+      "platform_focus": "Serving/SRE, FOCUS and cost evidence",
+      "milestone": "G11/G15 review; capstone specification and decision model"
+    },
+    {
+      "month": "2027-10",
+      "core_hours": 60,
+      "platform_hours": 17,
+      "core_focus": "Integrated capstone, reproduction and final review",
+      "platform_focus": "Service reliability, authority and CP8 closure",
+      "milestone": "G12/G13/G16 and all 16 gates reviewed; incomplete stays incomplete"
+    }
+  ],
+  "weekly_reporting_plan": [
+    {
+      "week": 0,
+      "window": "2026-10-08–2026-10-11",
+      "focus": "Existing evidence and scientific scope",
+      "artifact": "Programme record + Gate 1 dossier",
+      "angle": "Dispatch: following execution",
+      "visual": "Existing architecture SVG"
+    },
+    {
+      "week": 1,
+      "window": "2026-10-12–2026-10-18",
+      "focus": "Git and reproducible Python",
+      "artifact": "Pin a tiny engineering fixture, dependencies and reproduction command",
+      "angle": "Field note: Why the experiment starts before the benchmark",
+      "visual": "Reproduction map"
+    },
+    {
+      "week": 2,
+      "window": "2026-10-19–2026-10-25",
+      "focus": "C/C++ build and linking",
+      "artifact": "Compile a reference operation; record compiler/flags and errors",
+      "angle": "Field note: A result has a toolchain",
+      "visual": "Build pipeline diagram"
+    },
+    {
+      "week": 3,
+      "window": "2026-10-26–2026-11-01",
+      "focus": "Linux and host processes",
+      "artifact": "Record verified host path and process/file-system observations",
+      "angle": "Field note: The machine beneath the model",
+      "visual": "Host responsibility map"
+    },
+    {
+      "week": 4,
+      "window": "2026-11-02–2026-11-08",
+      "focus": "Linear algebra and conditioning",
+      "artifact": "Worked reference problem; label as numerical exercise",
+      "angle": "Flagship candidate: When a precise answer is unstable",
+      "visual": "Conditioning diagram"
+    },
+    {
+      "week": 5,
+      "window": "2026-11-09–2026-11-15",
+      "focus": "Foundation diagnostic and gap inventory",
+      "artifact": "F1–F7 readiness evidence inventory; no PASS assumed",
+      "angle": "Field note: Readiness before ambition",
+      "visual": "Gap/dependency matrix"
+    },
+    {
+      "week": 6,
+      "window": "2026-11-16–2026-11-22",
+      "focus": "C/C++, Python, mathematics and tooling remediation",
+      "artifact": "One reproducible fixture addressing the largest diagnostic gaps",
+      "angle": "Field note: A prerequisite is an observable capability",
+      "visual": "Build/debug or numerical diagram"
+    },
+    {
+      "week": 7,
+      "window": "2026-11-23–2026-11-29",
+      "focus": "Foundation reassessment and capacity decision",
+      "artifact": "Retest failed checks; estimate remaining work before 30 November",
+      "angle": "Field note: A calendar cannot certify competence",
+      "visual": "Readiness matrix"
+    },
+    {
+      "week": 8,
+      "window": "2026-11-30–2026-12-06",
+      "focus": "1 December planned admission checkpoint",
+      "artifact": "Record actual admission or deferred core forecast; retain historical G1",
+      "angle": "Field note: The right to begin",
+      "visual": "Prerequisite map"
+    },
+    {
+      "week": 9,
+      "window": "2026-12-07–2026-12-13",
+      "focus": "Princeton architecture and existing locality evidence",
+      "artifact": "Reuse Gate 1 results; explain dependency/locality without relabelling dates",
+      "angle": "Field note: What the machine makes us pay",
+      "visual": "Existing measured locality plot"
+    },
+    {
+      "week": 10,
+      "window": "2026-12-14–2026-12-20",
+      "focus": "ISA, assembly, memory and architecture diagnostics",
+      "artifact": "Inspect one instruction path; MIT 6.004 only for assessed gaps",
+      "angle": "Field note: An abstraction has a physical cost",
+      "visual": "Instruction/memory diagram"
+    },
+    {
+      "week": 11,
+      "window": "2026-12-21–2026-12-27",
+      "focus": "Numerical reference and conditioning",
+      "artifact": "SCI-02 reference/tolerance fixture using selected CS205A",
+      "angle": "Field note: A precise result can still be wrong",
+      "visual": "Error/conditioning visual"
+    },
+    {
+      "week": 12,
+      "window": "2026-12-28–2027-01-03",
+      "focus": "Architecture closure and numerical reference review",
+      "artifact": "Review remaining P1 exit criteria; prepare serial performance contract",
+      "angle": "Field note: Prediction before parallelism",
+      "visual": "Mechanism/reference matrix"
+    },
+    {
+      "week": 13,
+      "window": "2027-01-04–2027-01-10",
+      "focus": "MIT 6.172 selected CPU performance",
+      "artifact": "C baseline, compiler flags and timing controls for Project A",
+      "angle": "Field note: The CPU baseline must be credible",
+      "visual": "Baseline/time distribution"
+    },
+    {
+      "week": 14,
+      "window": "2027-01-11–2027-01-17",
+      "focus": "Cache/layout, roofline and numerical solver",
+      "artifact": "One-factor CPU change; separate model ceilings from observations",
+      "angle": "Field note: Arithmetic needs a supply line",
+      "visual": "Roofline or memory-traffic diagram"
+    },
+    {
+      "week": 15,
+      "window": "2027-01-18–2027-01-24",
+      "focus": "CS149 parallel decomposition and SIMD",
+      "artifact": "Serial/parallel reference and work/span reasoning",
+      "angle": "Field note: More workers are not more progress",
+      "visual": "Task/dependency diagram"
+    },
+    {
+      "week": 16,
+      "window": "2027-01-25–2027-01-31",
+      "focus": "Threads, scheduling and synchronization",
+      "artifact": "Admitted SCI-03 fixture; record races, contention and correctness",
+      "angle": "Field note: Parallelism changes responsibility",
+      "visual": "Scaling/coordination visual"
+    },
+    {
+      "week": 17,
+      "window": "2027-02-01–2027-02-07",
+      "focus": "CS149 scaling closure",
+      "artifact": "Evaluate worker/problem-size matrix; G2 review when ready",
+      "angle": "Field note: Where added workers stop helping",
+      "visual": "Measured scaling curve"
+    },
+    {
+      "week": 18,
+      "window": "2027-02-08–2027-02-14",
+      "focus": "HPC/OpenMP foundations",
+      "artifact": "C05 shared-memory experiment and performance model",
+      "angle": "Field note: A model must survive measurement",
+      "visual": "Compute/communication model"
+    },
+    {
+      "week": 19,
+      "window": "2027-02-15–2027-02-21",
+      "focus": "MPI communication and scaling",
+      "artifact": "C06 admitted collective/nonblocking comparison; G3 review",
+      "angle": "Field note: Communication is part of the algorithm",
+      "visual": "MPI scaling plot or scope diagram"
+    },
+    {
+      "week": 20,
+      "window": "2027-02-22–2027-02-28",
+      "focus": "CUDA primer and supported-platform admission",
+      "artifact": "Gate 0 manifest, first correct kernel and numerical reference",
+      "angle": "Field note: Moving work changes its proof",
+      "visual": "Host/device map"
+    },
+    {
+      "week": 21,
+      "window": "2027-03-01–2027-03-07",
+      "focus": "Modern CUDA C++ and execution model",
+      "artifact": "C08 vector/reduction reference with memory ownership and error handling",
+      "angle": "Field note: A thread is a hardware promise",
+      "visual": "Thread/block execution diagram"
+    },
+    {
+      "week": 22,
+      "window": "2027-03-08–2027-03-14",
+      "focus": "CUDA reduction, scan and matrix kernels",
+      "artifact": "C09 edge-size and tolerance checks; naive CPU/GPU paths",
+      "angle": "Field note: Correctness precedes tuning",
+      "visual": "Kernel/data-flow diagram"
+    },
+    {
+      "week": 23,
+      "window": "2027-03-15–2027-03-21",
+      "focus": "CPU/GPU library comparison and transfer costs",
+      "artifact": "Project A library controls; end-to-end versus resident-data timing",
+      "angle": "Field note: The transfer can outweigh the acceleration",
+      "visual": "Measured latency/size curve"
+    },
+    {
+      "week": 24,
+      "window": "2027-03-22–2027-03-28",
+      "focus": "Nsight Systems and PyTorch bridge entry",
+      "artifact": "Timeline and instrument-overhead record; basic tensor/autograd fixture",
+      "angle": "Field note: A busy device can serve an idle system",
+      "visual": "CPU/GPU timeline"
+    },
+    {
+      "week": 25,
+      "window": "2027-03-29–2027-04-04",
+      "focus": "CUDA baseline review and PyTorch bridge",
+      "artifact": "G4 readiness; tested model/loss/optimizer and train/eval contract",
+      "angle": "Field note: An interface must preserve the task",
+      "visual": "Operator/reference map"
+    },
+    {
+      "week": 26,
+      "window": "2027-04-05–2027-04-11",
+      "focus": "Nsight Compute and roofline diagnosis",
+      "artifact": "C11 counter evidence, sustained ceilings and competing explanations",
+      "angle": "Field note: Occupancy is a clue",
+      "visual": "Counter/roofline comparison"
+    },
+    {
+      "week": 27,
+      "window": "2027-04-12–2027-04-18",
+      "focus": "Memory optimization and container diagnosis",
+      "artifact": "C12 one-factor perturbation; supported CP3 fault/recovery evidence",
+      "angle": "Field note: Feeding arithmetic has a cost",
+      "visual": "Before/after with uncertainty"
+    },
+    {
+      "week": 28,
+      "window": "2027-04-19–2027-04-25",
+      "focus": "Streams, async execution and graphs",
+      "artifact": "C13 sequential/concurrent controls and compilation/startup boundaries",
+      "angle": "Field note: Overlap is a hypothesis",
+      "visual": "Measured overlap timeline"
+    },
+    {
+      "week": 29,
+      "window": "2027-04-26–2027-05-02",
+      "focus": "Project A review and external-access planning",
+      "artifact": "G5 initial review; finish PyTorch bridge; identify July/August hardware route",
+      "angle": "Field note: A result includes its limits",
+      "visual": "Evidence/access matrix"
+    },
+    {
+      "week": 30,
+      "window": "2027-05-03–2027-05-09",
+      "focus": "LLVM front end and program representation",
+      "artifact": "C15 expression/reference/IR artefact; Cornell representation lesson",
+      "angle": "Field note: An abstraction should remain inspectable",
+      "visual": "Source-to-IR map"
+    },
+    {
+      "week": 31,
+      "window": "2027-05-10–2027-05-16",
+      "focus": "One semantics-preserving compiler transformation",
+      "artifact": "C15 local pass with positive/negative tests; SCI-06 admission",
+      "angle": "Field note: Faster wrong code is still wrong",
+      "visual": "Before/after IR and equivalence matrix"
+    },
+    {
+      "week": 32,
+      "window": "2027-05-17–2027-05-23",
+      "focus": "Code generation and miniature runtime",
+      "artifact": "C15 executable CPU path, dispatch and cold/warm timings",
+      "angle": "Field note: Compilation is part of execution cost",
+      "visual": "Compiler/runtime trace"
+    },
+    {
+      "week": 33,
+      "window": "2027-05-24–2027-05-30",
+      "focus": "Triton kernel against CUDA reference",
+      "artifact": "C16 supported reduction/softmax/matmul; inspect generated execution",
+      "angle": "Field note: Less code does not remove the proof",
+      "visual": "Correctness/runtime comparison"
+    },
+    {
+      "week": 34,
+      "window": "2027-05-31–2027-06-06",
+      "focus": "Triton closure and compiler-runtime review",
+      "artifact": "Project B checkpoint; reject unsupported shapes/ops; C17 preparation",
+      "angle": "Field note: An honest abstraction has boundaries",
+      "visual": "Support/lowering diagram"
+    },
+    {
+      "week": 35,
+      "window": "2027-06-07–2027-06-13",
+      "focus": "torch.compile and graph breaks",
+      "artifact": "C17 eager/compiled reference, startup/amortization and actual backend",
+      "angle": "Field note: The same expression can take another path",
+      "visual": "Graph/timing visual"
+    },
+    {
+      "week": 36,
+      "window": "2027-06-14–2027-06-20",
+      "focus": "Custom CUDA extension and dispatch",
+      "artifact": "C18 PyTorch operator integration after bridge; G5/G9 review",
+      "angle": "Field note: The boundary is part of the computation",
+      "visual": "Operator/dispatch trace"
+    },
+    {
+      "week": 37,
+      "window": "2027-06-21–2027-06-27",
+      "focus": "Selected CS267 scaling and communication",
+      "artifact": "C19 compute/communication budget on a reusable solver/workload",
+      "angle": "Field note: A fast kernel can be a slow system",
+      "visual": "Strong/weak scaling curve"
+    },
+    {
+      "week": 38,
+      "window": "2027-06-28–2027-07-04",
+      "focus": "Advanced HPC review and platform observation",
+      "artifact": "G6 review; CP4/CP5 progress; confirm portability access",
+      "angle": "Field note: Evidence must identify its environment",
+      "visual": "Scaling/access/provenance matrix"
+    },
+    {
+      "week": 39,
+      "window": "2027-07-05–2027-07-11",
+      "focus": "AMD orientation and HIP ports",
+      "artifact": "C20/C21 reduction, tiled matmul and third-workload port",
+      "angle": "Field note: Portable source is not portable performance",
+      "visual": "Backend capability map"
+    },
+    {
+      "week": 40,
+      "window": "2027-07-12–2027-07-18",
+      "focus": "ROCm profiling and actual comparator",
+      "artifact": "C22 measured AMD/NVIDIA comparison or explicitly unresolved G7",
+      "angle": "Field note: The hardware must be present in the evidence",
+      "visual": "Measured comparison or limitation map"
+    },
+    {
+      "week": 41,
+      "window": "2027-07-19–2027-07-25",
+      "focus": "JAX semantics, lowering and TPU architecture",
+      "artifact": "C23 reference and compile/runtime split; supported device manifest",
+      "angle": "Field note: Another model of programmable computation",
+      "visual": "Lowering/execution diagram"
+    },
+    {
+      "week": 42,
+      "window": "2027-07-26–2027-08-01",
+      "focus": "TPU sharding and portability review",
+      "artifact": "C24 actual TPU result or unresolved G8; G14 platform review if ready",
+      "angle": "Field note: Scaling needs an actual execution site",
+      "visual": "Sharding/scaling or access diagram"
+    },
+    {
+      "week": 43,
+      "window": "2027-08-02–2027-08-08",
+      "focus": "NCCL and distributed PyTorch foundations",
+      "artifact": "C25 collective/topology contract; DDP/FSDP interpretation",
+      "angle": "Field note: The fabric joins the computation",
+      "visual": "Topology/collective model"
+    },
+    {
+      "week": 44,
+      "window": "2027-08-09–2027-08-15",
+      "focus": "Distributed scaling and failure boundaries",
+      "artifact": "C25 actual physical evidence where available; simulation labelled; G10 review",
+      "angle": "Field note: Coordination is not free",
+      "visual": "Scaling/communication plot"
+    },
+    {
+      "week": 45,
+      "window": "2027-08-16–2027-08-22",
+      "focus": "CS336 entry after prerequisites",
+      "artifact": "C26 small transformer/training/reference fixture",
+      "angle": "Field note: The model is a systems workload",
+      "visual": "Model/operator/memory map"
+    },
+    {
+      "week": 46,
+      "window": "2027-08-23–2027-08-29",
+      "focus": "Transformer workload profiling and serving baseline",
+      "artifact": "C26 measured profile; CP6 small-model Gate 0 and request contract",
+      "angle": "Field note: Tokens have an execution cost",
+      "visual": "Memory/latency distribution"
+    },
+    {
+      "week": 47,
+      "window": "2027-08-30–2027-09-05",
+      "focus": "Model systems review and platform reliability",
+      "artifact": "C26 progress; CP5 incident and CP6 conservation evidence",
+      "angle": "Field note: Useful throughput needs a denominator",
+      "visual": "Request/incident timeline"
+    },
+    {
+      "week": 48,
+      "window": "2027-09-06–2027-09-12",
+      "focus": "CS336 selected systems closure",
+      "artifact": "G11 evidence review; keep unsupported full-course work out of claims",
+      "angle": "Field note: A bounded model can reveal a real bottleneck",
+      "visual": "Profile/error frontier"
+    },
+    {
+      "week": 49,
+      "window": "2027-09-13–2027-09-19",
+      "focus": "FSDL integration, serving and security",
+      "artifact": "C27 tests/deployment/monitoring; CP5/6/7 service case",
+      "angle": "Field note: Deployment changes the engineering question",
+      "visual": "Service/admissibility diagram"
+    },
+    {
+      "week": 50,
+      "window": "2027-09-20–2027-09-26",
+      "focus": "Hardware–software co-design and physical constraints",
+      "artifact": "C28 memory/packaging/interconnect/power/cooling scenario with provenance",
+      "angle": "Field note: A chip is part of a system",
+      "visual": "Constraint/sensitivity map"
+    },
+    {
+      "week": 51,
+      "window": "2027-09-27–2027-10-03",
+      "focus": "Architecture economics and capstone specification",
+      "artifact": "C28/CP8 FOCUS/cost ledger; freeze workload and comparison scope",
+      "angle": "Field note: The better machine depends on the workload",
+      "visual": "Measured/assumed cost boundary"
+    },
+    {
+      "week": 52,
+      "window": "2027-10-04–2027-10-10",
+      "focus": "Capstone integrated reference and backend evidence",
+      "artifact": "C29 reuse A/B; G12/13/14 gaps and actual backend comparison",
+      "angle": "Field note: Which system earns this workload?",
+      "visual": "Evidence/backend frontier"
+    },
+    {
+      "week": 53,
+      "window": "2027-10-11–2027-10-17",
+      "focus": "Capstone reliability, authority and economics",
+      "artifact": "C29 with CP6/7/8; G15/16 review and decision-reversal sensitivity",
+      "angle": "Field note: The fastest admissible path may not be cheapest",
+      "visual": "SLO/cost sensitivity plot"
+    },
+    {
+      "week": 54,
+      "window": "2027-10-18–2027-10-24",
+      "focus": "Independent reproduction and counterexamples",
+      "artifact": "Fresh-checkout rerun; external review if secured; falsify recommendation",
+      "angle": "Field note: A decision should survive a challenge",
+      "visual": "Reproduction/threat matrix"
+    },
+    {
+      "week": 55,
+      "window": "2027-10-25–2027-10-31",
+      "focus": "Final 16-gate review and continuation decision",
+      "artifact": "Report PASS/incomplete accurately; reforecast gaps and open FV1 continuation",
+      "angle": "Field note: What the evidence earns and still owes",
+      "visual": "Final gate/continuation map"
+    }
+  ]
+}

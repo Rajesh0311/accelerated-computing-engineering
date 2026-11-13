@@ -1,6 +1,7 @@
 # ACE Scientific Programme and Public Evidence Roadmap
 
-**Decision date:** 8 October 2026
+**Decision date:** 8 October 2026  
+**Sequence integration revision:** 13 November 2026
 **Status:** LOCKED EXECUTION AND PUBLICATION METHOD; EXPERIMENTS REQUIRE INDIVIDUAL ADMISSION
 **Programme owner:** Rajesh Singh / MetaForgeX AI
 **Professional identity:** Accelerated Compute Platform & AI Infrastructure Efficiency Engineer
@@ -30,11 +31,11 @@ AGI and superintelligence are bounded future research scenarios. Neither their a
 
 ## 2. Curriculum and scheduling control
 
-The 12 core phases, CP1–CP8 platform overlay, existing course choices and 16 evidence gates remain locked. This document deepens experiment scope and makes scientific communication part of the execution loop; it creates no seventeenth gate or additional compulsory course.
+The 12 technical phase IDs, P13 FinOps specialization, CP1–CP8 and 16 gate identities remain. Course selection/order and allocations were revised by the authorized [November review](ACE_SEQUENCE_REVIEW.md). Projects A/B/C reuse the protocol families below; they create no seventeenth gate. The Atlas and schedule data now control resource windows.
 
 Foundation work takes priority until 30 November. Existing Gate 1 evidence remains credited; the Computer Architecture sprint remains ACTIVE until its remaining learning and diagnostic requirements pass.
 
-Use approximately 15 focused core hours per week as the existing planning basis. Reuse analysis, graphs and interpretation already required by the labs for publication. Budget approximately 60–90 minutes to package those artefacts; longer essays may require separately recorded optional time. If packaging displaces required learning, use a short field note rather than adding untracked effort or accelerating the curriculum.
+Use 15 core plus 4–5 platform hours per week. The 665 core and 200 platform allocations include analysis, graphs and short weekly packaging. Keep packaging to approximately 60–90 minutes within those allocations; longer essays require optional time and must not displace required work. If packaging displaces required learning, use a short field note rather than adding untracked effort or accelerating the curriculum.
 
 Only one substantial experiment is active at a time. A controlled experiment may take two to four weeks. An unsupported platform, failed hypothesis, delayed run or correction can produce an honest weekly record. A calendar date cannot force a PASS.
 
@@ -77,6 +78,14 @@ Use small reusable workloads, not a new benchmark for every release.
 Start synthetic. Label synthetic results. Proprietary or person-level data enters only with an appropriate data agreement, consent/legal basis, licensing and de-identification controls. Private-office/financial/healthcare applications remain synthetic reference scenarios until suitable access and validation exist.
 
 Shared workload and attempt IDs connect these fixtures. The platform-neutral harness tests contracts; an external engine such as vLLM or Kueue is a later comparator, not an inference from a mock implementation.
+
+## 4a. Huang–Buck project integration
+
+Project A uses SCI-01–04/06 to connect numerical references, CPU/GPU execution, roofline predictions and profiler explanations. Project B uses SCI-06 to test a small expression/IR/optimization/code-generation/runtime pipeline; a CPU compiler prototype does not replace G9's GPU comparison. Project C uses SCI-12/13 and CP1–CP8 to join actual execution, reliability, physical constraints and economic decisions. Full specifications and stop rules are in the [sequence review](ACE_SEQUENCE_REVIEW.md#5-three-projects-one-experimental-lineage).
+
+Every project asks both how the abstraction maps to hardware and how its measured behaviour changes a system decision. Reuse one workload family and evidence IDs. Do not create three unrelated products or change existing preregistrations. A new transform requires a new admitted protocol; historical results remain unchanged.
+
+Compiler cases include an independent reference, one transformation, rejected unsupported inputs and cold/steady-state timing. Architecture/economics cases distinguish measured power from TDP, include CPU/network/storage and idle costs where applicable, and report sensitivity/decision reversal. An unmeasured manufacturing parameter is an assumption range, not a discovered fact.
 
 ## 5. Experiment coverage registry
 
@@ -251,7 +260,9 @@ Gate 12 cross-accelerator comparisons and Gates 13–16 operational evidence ret
 
 The final review answers: **what implementation would we choose for this workload, what evidence supports the choice, what did it fail, and under which changed assumption would the choice reverse?**
 
-## 15. Immediate release: 8–11 October 2026
+## 15. Historical release plan: 8–11 October 2026
+
+Retained as the original plan; this section does not assert publication or authorize a new release. Current learning windows follow the revised calendar.
 
 Use already committed evidence and this protocol update. No new hardware benchmark is required.
 

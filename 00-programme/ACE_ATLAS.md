@@ -4,9 +4,9 @@
 **Foundation Sprint 0 (replanned):** 7 October–30 November 2026  
 **Formal ACE core start:** 1 December 2026  
 **Target completion:** 31 October 2027  
-**Study intensity:** ~15 focused hours/week core + interleaved platform practice  
+**Study intensity:** 15 core + 4–5 platform hours/week  
 **Programme status:** ACTIVE  
-**Current phase:** Phase 1 — Computer Architecture  
+**Current phase:** Foundation readiness; Phase 1 remains the unfinished technical sprint  
 **Current course:** Princeton Computer Architecture  
 **Evidence gates:** 16  
 
@@ -89,43 +89,50 @@ The professional moat is the ability to connect numerical correctness, low-level
 
 # ACE Core Course Atlas
 
-| # | Phase | Course / Resource | Provider | Priority | Score | Hours | Target Window | Core Focus | Evidence / Outcome | Status | Link |
-|---:|---|---|---|---|---:|---:|---|---|---|---|---|
-| **1** | Architecture | **Computer Architecture** | Princeton / Coursera | CORE | **9.5** | **40** | Dec 2026 | Pipelines, caches, memory hierarchy, branch prediction, OoO, multicore | CPU/cache/memory benchmark | **ACTIVE** | https://www.coursera.org/learn/comparch |
-| **2** | Numerical Computing | **CS205A — Mathematical Methods for Robotics, Vision and Graphics (selected)** | Stanford | SELECTIVE CORE SUPPORT | **9.5** | **20–25** | Dec 2026–Jan 2027 | Floating point, conditioning, LU/QR/SVD, eigenproblems, optimization, iterative solvers, preconditioning | Numerical stability + solver benchmark suite | **SELECTIVE** | https://www.youtube.com/playlist?list=PLQ3UicqQtfNvQ_VzflHYKhAqZiTxOkSwi |
-| **3** | Parallel Computing | **CS149 — Parallel Computing** | Stanford | CORE | **10** | **45** | Dec 2026–Jan 2027 | SIMD/SIMT, decomposition, synchronization, locality, GPU architecture | Parallel scaling benchmark | QUEUED | https://cs149.stanford.edu/ |
-| **4** | HPC | **High-Performance & Parallel Computing** | CU Boulder | CORE | **9.5** | **20** | Jan 2027 | HPC architecture, performance models, parallel workloads | HPC workload analysis | QUEUED | https://www.coursera.org/specializations/high-performance-parallel-computing |
-| **5** | HPC | **Efficient Programming** | CU Boulder | CORE | **9.5** | **10** | Jan 2027 | Bottlenecks, optimization, profiling | CPU optimization experiment | QUEUED | https://www.coursera.org/learn/hpc-efficient-programming |
-| **6** | HPC | **Parallel Computing with MPI** | CU Boulder | CORE | **9.5** | **10** | Jan 2027 | MPI, collectives, nonblocking communication, decomposition | MPI scaling experiment | QUEUED | https://www.coursera.org/learn/advanced-parallel-computing-mpi |
-| **7** | CUDA | **CUDA Introduction / Primer** | NVIDIA | CORE | **9** | **3** | Jan 2027 | Kernels, threads, blocks, grids, host/device model | First CUDA kernel | QUEUED | https://developer.nvidia.com/cuda |
-| **8** | CUDA | **Modern CUDA C++** | NVIDIA DLI | CORE | **10** | **15** | Jan–Feb 2027 | Native CUDA programming | CUDA implementation | QUEUED | https://learn.nvidia.com/ |
-| **9** | CUDA | **CUDA Programming Guide + ACE Labs** | NVIDIA | CORE | **10** | **35** | Feb 2027 | Memory hierarchy, synchronization, occupancy, reductions, matmul | Nontrivial CUDA kernels | QUEUED | https://docs.nvidia.com/cuda/cuda-programming-guide/ |
-| **10** | Profiling | **Nsight Systems** | NVIDIA | CORE | **10** | **10** | Feb 2027 | CPU/GPU timelines, launch overhead, idle time, transfers | Timeline diagnosis | QUEUED | https://docs.nvidia.com/nsight-systems/ |
-| **11** | Profiling | **Nsight Compute** | NVIDIA | CORE | **10** | **15** | Feb 2027 | Kernel metrics, stalls, occupancy, bandwidth | Kernel diagnosis | QUEUED | https://docs.nvidia.com/nsight-compute/ |
-| **12** | GPU Performance | **CUDA Memory Optimization Lab** | NVIDIA + ACE | CORE | **10** | **15** | Feb–Mar 2027 | Coalescing, shared memory, tiling, registers, caches | Before/after optimization | QUEUED | https://docs.nvidia.com/cuda/ |
-| **13** | GPU Performance | **Streams / Async / CUDA Graphs** | NVIDIA | CORE | **9.5** | **15** | Mar 2027 | Latency hiding, overlap, asynchronous execution | Concurrency benchmark | QUEUED | https://docs.nvidia.com/cuda/cuda-programming-guide/ |
-| **14** | GPU + ML | **PyTorch Custom CUDA Extension** | PyTorch | CORE | **9.5** | **12** | Mar 2027 | PyTorch integration with native GPU kernels | Custom accelerated operation | QUEUED | https://docs.pytorch.org/tutorials/advanced/cpp_extension.html |
-| **15** | Advanced HPC | **CS267 — Applications of Parallel Computers** | UC Berkeley | CORE | **10** | **40** | Mar–Apr 2027 | Parallel algorithms, distributed memory, communication, scalability | HPC scalability study | QUEUED | https://sites.google.com/lbl.gov/cs267-spr2025 |
-| **16** | AMD | **AMD AI Academy** | AMD | CORE | **9.5** | **10** | Apr 2027 | ROCm ecosystem and AMD acceleration stack | ROCm architecture map | QUEUED | https://developer.amd.com/ |
-| **17** | AMD | **HIP / ROCm Programming** | AMD | CORE | **10** | **20** | Apr 2027 | Portable accelerator programming | HIP kernels | QUEUED | https://rocm.docs.amd.com/projects/HIP/ |
-| **18** | AMD | **CUDA → HIP Port + ROCm Profiling** | AMD + ACE | CORE | **10** | **20** | Apr 2027 | Cross-vendor portability and profiling | NVIDIA vs AMD analysis | QUEUED | https://rocm.docs.amd.com/ |
-| **19** | TPU | **TPU Architecture + JAX Fundamentals** | Google | CORE | **9.5** | **20** | May 2027 | TPU architecture, JAX, JIT, compiler-first execution | JAX accelerator workload | QUEUED | https://cloud.google.com/tpu |
-| **20** | TPU | **JAX on TPU / Scaling** | Google | CORE | **9.5** | **20** | May 2027 | Meshes, sharding, distributed TPU execution | TPU scaling experiment | QUEUED | https://jax.readthedocs.io/ |
-| **21** | Compilers | **LLVM Compiler Fundamentals** | LLVM | CORE | **9.5** | **25** | May–Jun 2027 | AST, IR, optimization, lowering, JIT | LLVM IR artifact | QUEUED | https://llvm.org/docs/tutorial/ |
-| **22** | Compilers | **Triton Kernel Programming** | Triton | CORE | **10** | **25** | Jun 2027 | Compiler-mediated GPU kernels, fusion, matmul, softmax | Triton vs CUDA benchmark | QUEUED | https://triton-lang.org/main/getting-started/tutorials/ |
-| **23** | Compilers | **PyTorch Compiler / torch.compile** | PyTorch | CORE | **9.5** | **20** | Jun 2027 | TorchDynamo, Inductor, graph capture, generated kernels | Compiler-generated workload analysis | QUEUED | https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html |
-| **24** | Distributed | **NCCL + Distributed GPU Systems** | NVIDIA | CORE | **10** | **25** | Jun–Jul 2027 | Collectives, topology, AllReduce, NVLink, PCIe, multi-GPU | Communication/scaling analysis | QUEUED | https://docs.nvidia.com/deeplearning/nccl/ |
-| **25** | ML Systems | **CS336 — Language Modeling from Scratch** | Stanford | CORE | **10** | **60** | Jul–Aug 2027 | Transformers, training, scaling, evaluation, systems | Transformer profiling study | QUEUED | https://cs336.stanford.edu/ |
-| **26** | ML Systems | **CME 295 — Transformers & LLMs** | Stanford | SELECTIVE | **9** | **15** | Aug 2027 | Training, MoE, quantization, hardware optimization, reasoning | LLM systems synthesis | SELECTIVE | https://cme295.stanford.edu/ |
-| **27** | ML Systems | **Full Stack Deep Learning** | FSDL | CORE | **10** | **35** | Aug–Sep 2027 | Production ML, deployment, observability, infrastructure | Production ML artifact | QUEUED | https://fullstackdeeplearning.com/ |
-| **28** | Self-Improving Systems | **CS329A — Self-Improving AI Agents** | Stanford | SELECTIVE | **9.5** | **15–20** | Sep 2027 | RL, test-time compute, verifiers, memory, long-horizon evaluation, AI optimization | AI-assisted performance-engineering synthesis | SELECTIVE | https://cs329a.stanford.edu/ |
-| **29** | Agent Evaluation | **Writing Evals** | Anthropic | SELECTIVE | **9** | **2–3** | Sep 2027 | Evaluation design, verification, measurable agent performance | Evaluation specification | SELECTIVE | https://www.anthropic.com/learn |
-| **30** | Agent Systems | **Building with Claude API** | Anthropic | SELECTIVE | **9** | **5–8** | As needed | Tool architecture and structured execution | Applied reference | SELECTIVE | https://docs.anthropic.com/ |
-| **31** | Agent Systems | **MCP + MCP Advanced** | Anthropic | SELECTIVE | **9.5** | **6–8** | As needed | Tool/data connectivity and context architecture | MCP implementation | SELECTIVE | https://docs.anthropic.com/ |
-| **32** | Agent Systems | **Effective Agents / Context Engineering** | Anthropic | SELECTIVE | **9** | **6–10** | As needed | Agent loops, delegation, context, tools | Engineering reference | SELECTIVE | https://www.anthropic.com/engineering/building-effective-agents |
-| **33** | Agent Reference | **Microsoft MCP — selected labs** | Microsoft | OPTIONAL | **8** | **4–6** | As needed | Cross-language MCP | Implementation reference | OPTIONAL | https://github.com/microsoft/mcp-for-beginners |
-| **34** | Agent Reference | **Microsoft AI Agents — selected lessons** | Microsoft | OPTIONAL | **7.5** | **5–8** | As needed | Enterprise agent patterns | Microsoft ecosystem familiarity | OPTIONAL | https://github.com/microsoft/ai-agents-for-beginners |
-| **35** | Capstone | **Heterogeneous AI Compute Platform Capstone** | ACE | CORE | **10** | **40+** | Sep–Oct 2027 | Accelerators + platform + observability + economics | Final evidence portfolio | QUEUED | — |
+The 13 November 2026 curriculum revision integrates the Huang–Buck engineering flow and supersedes older course ordering and allocations. The [sequence review](ACE_SEQUENCE_REVIEW.md) records selection decisions, prerequisite checks, project scope and source verification. The planned core runs **1 December 2026–31 October 2027**, subject to foundation admission and actual evidence. The obsolete July 2027 date in the supplied blueprint is not adopted.
+
+The confirmed capacity is **15 core + 4–5 platform hours/week**. [Schedule data](ACE_SCHEDULE.json) assigns **665 core + 200 platform hours** across the calendar, including labs, interpretation and short weekly evidence packaging. Full-course and credential completion is not implied by selected study hours. If prerequisites, hardware access or required work exceed capacity, revise the forecast rather than compress the work.
+
+Historical phase/gate IDs remain stable. Execution is P1 → P2/P3 → P4 → P5 → P9 → P6 → P7 → P8 → P10 → P11 → P12, with P3 CPU performance before parallel work, selected numerics, an early P11 PyTorch bridge, CP1–CP8 and P13 economics interleaved. Foundation readiness is assessed separately from the existing Gate 1 PASS.
+
+All rows are bounded ACE selections. Hours include the assigned experiments and reports. A same-month prerequisite must be completed before its dependent row; allocation within a month is sequential where required. C02 numerical exercises may run alongside architecture after foundation admission. C14 begins with tensor/ML basics before later CUDA-extension work. "Foundation admission" applies to every core row even when only technical dependencies are listed.
+
+| ID | Phase | Selected resource / work package | Hours | Target window | Prerequisites | Required output / scope | Status | Source |
+|---|---:|---|---:|---|---|---|---|---|
+| C01 | P1 | Princeton Computer Architecture; MIT 6.004 gap reference | 40 | Dec 2026 | Foundation admission | CPU mechanisms, ISA/assembly and memory; retain existing evidence and finish diagnostics | ACTIVE | https://www.coursera.org/learn/comparch |
+| C02 | Numerics | CS205A selected numerical foundations | 25 | Dec 2026–Jan 2027 | Foundation admission | Floating point, conditioning, LU/QR/SVD and iterative reference; N1–N4 | QUEUED | https://www.youtube.com/playlist?list=PLQ3UicqQtfNvQ_VzflHYKhAqZiTxOkSwi |
+| C03 | P3 | MIT 6.172 selected CPU performance engineering | 20 | Jan 2027 | C01 | C baseline, compiler/assembly, cache/layout and roofline; replaces duplicate optimization reading | QUEUED | https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/ |
+| C04 | P2 | Stanford CS149 selected parallel computing | 45 | Jan–Feb 2027 | C01, C03 | Decomposition, SIMD, threads, task scheduling, synchronization and scaling | QUEUED | https://gfxcourses.stanford.edu/cs149/fall25/courseinfo |
+| C05 | P3 | CU Boulder HPC foundations — selected | 20 | Feb 2027 | C04 | Performance models, OpenMP and computation/communication reasoning | QUEUED | https://www.coursera.org/specializations/high-performance-parallel-computing |
+| C06 | P3 | CU Boulder MPI — selected | 10 | Feb 2027 | C05 | Collectives, nonblocking operations and a controlled MPI scaling experiment | QUEUED | https://www.coursera.org/learn/advanced-parallel-computing-mpi |
+| C07 | P4 | NVIDIA CUDA primer | 3 | Feb 2027 | C04 | Threads, blocks, grids and a correctness-first host/device example | QUEUED | https://developer.nvidia.com/cuda |
+| C08 | P4 | NVIDIA Modern CUDA C++ | 15 | Mar 2027 | C07 | C++ kernel implementation, memory ownership and launch/error handling | QUEUED | https://learn.nvidia.com/ |
+| C09 | P4 | CUDA Programming Guide + ACE kernels | 35 | Mar 2027 | C08, C02 | Vector, reduction, scan, naive/tiled matmul; library baselines and numerical checks | QUEUED | https://docs.nvidia.com/cuda/cuda-programming-guide/ |
+| C10 | P5 | Nsight Systems | 10 | Mar 2027 | C09 | Host/device timelines, transfer, launch overhead and instrumentation cost | QUEUED | https://docs.nvidia.com/nsight-systems/ |
+| C11 | P5 | Nsight Compute | 15 | Apr 2027 | C10 | Counters, occupancy, stalls, bandwidth and a bounded mechanism explanation | QUEUED | https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html |
+| C12 | P5 | CUDA memory optimization lab | 15 | Apr 2027 | C11 | One-factor tiling/coalescing changes with error, time and confound analysis | QUEUED | https://docs.nvidia.com/cuda/cuda-programming-guide/ |
+| C13 | P5 | Streams, async execution and CUDA Graphs | 15 | Apr 2027 | C12 | Sequential/concurrent references, overlap and startup amortization | QUEUED | https://docs.nvidia.com/cuda/cuda-programming-guide/ |
+| C14 | P11 | PyTorch and deep-learning systems bridge | 20 | Mar–Apr 2027 | C02, C08 | Tensors/layout, autograd, loss/optimizer, train/eval and a tested small model | QUEUED | https://docs.pytorch.org/tutorials/beginner/basics/intro.html |
+| C15 | P9 | LLVM + selected Cornell CS6120 compiler/runtime prototype | 40 | May 2027 | C13, C14 | Representation, one safe transform, CPU code generation and explicit runtime dispatch | QUEUED | https://www.cs.cornell.edu/courses/cs6120/2023fa/self-guided/ |
+| C16 | P9 | Triton kernel programming | 25 | May 2027 | C15, C09 | Reduction/softmax or matmul; inspect lowering and compare CUDA/library baseline | QUEUED | https://triton-lang.org/main/getting-started/tutorials/index.html |
+| C17 | P9 | PyTorch compiler / torch.compile | 20 | Jun 2027 | C16, C14 | Graph capture/breaks, generated code, shapes, correctness and compile/runtime split | QUEUED | https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html |
+| C18 | P5 | PyTorch custom CUDA extension | 12 | Jun 2027 | C14, C13 | Native operator integration, correctness and actual dispatch-path evidence | QUEUED | https://docs.pytorch.org/tutorials/advanced/cpp_extension.html |
+| C19 | P6 | Berkeley CS267 — selected advanced HPC | 30 | Jun 2027 | C06, C13 | Strong/weak scaling, sparse/solver workload and communication budget | QUEUED | https://sites.google.com/lbl.gov/cs267-spr2025 |
+| C20 | P7 | AMD AI Academy — selected ecosystem orientation | 5 | Jul 2027 | C09, C13, C17 | ROCm/HIP architecture and supported execution-path map | QUEUED | https://developer.amd.com/ |
+| C21 | P7 | HIP / ROCm programming | 15 | Jul 2027 | C20 | Port the existing reduction, tiled matmul and one additional workload | QUEUED | https://rocm.docs.amd.com/projects/HIP/en/latest/ |
+| C22 | P7 | CUDA-to-HIP comparison and ROCm profiling | 15 | Jul 2027 | C21 | Actual AMD versus NVIDIA evidence; portability effort and unsupported paths | QUEUED | https://rocm.docs.amd.com/ |
+| C23 | P8 | JAX fundamentals and TPU architecture | 15 | Jul 2027 | C17, C02 | Pure array semantics, transformations, lowering and device-specific behaviour | QUEUED | https://docs.jax.dev/en/latest/ |
+| C24 | P8 | JAX on TPU / sharding and scaling | 15 | Jul 2027 | C23 | Actual TPU execution and sharding; distinguish compilation from service time | QUEUED | https://cloud.google.com/tpu/docs |
+| C25 | P10 | NCCL + distributed PyTorch systems | 30 | Aug 2027 | C19, C14, CP2 | Collectives, topology, DDP/FSDP concepts and measured/scoped scaling | QUEUED | https://docs.nvidia.com/deeplearning/nccl/ |
+| C26 | P11 | CS336 — selected language-model systems | 60 | Aug–Sep 2027 | C25, C14, C16 | Small transformer/training/profile; not all university assignments | QUEUED | https://cs336.stanford.edu/ |
+| C27 | P11 | Full Stack Deep Learning — selected integration | 20 | Sep 2027 | C26 | Testing, deployment and monitoring of the same small model; reuse platform labs | QUEUED | https://fullstackdeeplearning.com/course/2022/ |
+| C28 | P13 | Hardware–software co-design and platform economics case | 15 | Sep 2027 | C25, C22, C24 | HBM/chiplet/interconnect/power/cooling constraints and a decision-reversal analysis | QUEUED | https://www.coursera.org/specializations/semiconductor-packaging |
+| C29 | P12 | Heterogeneous AI Compute Platform Capstone | 60 | Oct 2027 | C27, C28 | Integrate A/B/C, reproduce, challenge the recommendation and review all gates | QUEUED | — |
+
+
+**665 core hours.** MIT 6.004, GPU MODE, MLIR conceptual material and selected MIT distributed-systems readings replace reading inside existing rows, not extra hours. The detailed keep/replace/defer decisions for all old and proposed resource families are in the [sequence review](ACE_SEQUENCE_REVIEW.md). C03 replaces standalone CU Efficient Programming; CME295, CS329A and broad agent/MCP courses have no compulsory core allocation.
+
+Projects A/B/C are one workload/evidence lineage: performance forensics → miniature compiler/runtime → integrated architecture/economics decision. Their scope and stop rules are in the review; they do not add hours to this table.
 
 ---
 
@@ -197,25 +204,36 @@ This lab becomes a bridge to Tensor Cores, mixed precision, quantization and sci
 
 # Compute Platform Engineering Overlay
 
-The ACE accelerated-computing core remains intact.
+The platform work is mandatory and interleaved; its **200 hours** are separate from the 665 core hours. Monthly allocations stay within the confirmed 4–5 hour/week allowance. CP8 starts as a simple cost ledger and reaches a full decision model only after actual workload/platform evidence exists.
 
-Compute Platform Engineering is interleaved with the core programme rather than becoming a separate second syllabus.
+| ID | Module | Hours | Target window | Required scope | Gates | Status |
+|---|---|---:|---|---|---|---|
+| CP1 | Linux Systems Engineering | 25 | Dec 2026–Jan 2027 | Processes, memory, build/runtime/driver diagnosis and fault recovery | G13 | QUEUED |
+| CP2 | Networking for Accelerated Compute | 25 | Jan–Mar 2027 | TCP/IP, DNS/TLS/MTU, latency/bandwidth and PCIe/NIC/NUMA topology | G6, G10, G13 | QUEUED |
+| CP3 | Containers + NVIDIA GPU Runtime | 15 | Mar–Apr 2027 | Reproducible container, compatibility manifest and induced runtime fault | G13 | QUEUED |
+| CP4 | Kubernetes + GPU Scheduling | 40 | Apr–Jul 2027 | Cluster basics then actual GPU scheduling, admission, queues and resource reconciliation | G14 | QUEUED |
+| CP5 | Observability + SRE for Compute | 25 | Jun–Sep 2027 | Metrics/trace joins, service objectives, induced incident and recovery | G15 | QUEUED |
+| CP6 | Inference Serving Engineering | 30 | Aug–Oct 2027 | Small verified model, batching/KV cache, load tests, request conservation and SLOs | G15 | QUEUED |
+| CP7 | Infrastructure Automation + Security | 20 | Apr–Oct 2027 | Container security first; IaC, RBAC/delegation and deployment after platform prerequisites | G13, G14, G15, G16 | QUEUED |
+| CP8 | Compute Capacity Engineering + FinOps | 20 | Dec 2026–Oct 2027 | Progressive cost ledger, FOCUS data, placement, forecast, unit value and sensitivity | G16 | QUEUED |
 
-| ID | Module | Priority | Hours | Target Window | Core Capability | Evidence | Status |
-|---|---|---:|---:|---|---|---|---|
-| **CP1** | **Linux Systems Engineering** | **10/10** | **25–30** | Dec 2026–Jan 2027 | Processes, cgroups, namespaces, systemd, filesystems, kernel, NUMA, logs | Diagnose deliberately broken GPU host | QUEUED |
-| **CP2** | **Networking for Accelerated Compute** | **10/10** | **25–30** | Dec 2026–Feb 2027 | TCP/IP, routing, DNS, TLS, MTU, bandwidth, NIC/GPU topology, RDMA concepts | Network performance + fault diagnosis | QUEUED |
-| **CP3** | **Containers + NVIDIA GPU Runtime** | **10/10** | **15–20** | Feb–Mar 2027 | Docker, containerd, OCI, NVIDIA Container Toolkit, runtime compatibility | Reproducible GPU container environment | QUEUED |
-| **CP4** | **Kubernetes + GPU Scheduling** | **10/10** | **40–50** | Apr–Jun 2027 | Kubernetes, GPU Operator, device plugins, quotas, priorities, Kueue | Operational GPU-aware cluster | QUEUED |
-| **CP5** | **Observability + SRE for Compute** | **10/10** | **25–30** | Jun–Jul 2027 | Prometheus, Grafana, DCGM, SLI/SLO, alerts, incidents, runbooks | Dashboard + induced incident + recovery | QUEUED |
-| **CP6** | **Inference Serving Engineering** | **10/10** | **30–40** | Jul–Sep 2027 | vLLM, TensorRT/TensorRT-LLM, Triton, KV cache, batching, latency/throughput | Serving benchmark | QUEUED |
-| **CP7** | **Infrastructure Automation + Security** | **9/10** | **20–25** | May–Sep 2027 | Terraform/OpenTofu, Helm, GitOps, RBAC, secrets, image/security policy | Reproducible secured deployment | QUEUED |
-| **CP8** | **Compute Capacity Engineering + FinOps** | **10/10** | **20–25** | Jul–Oct 2027 | GPU-hours, utilization, placement, cloud/local/spot/reserved, showback | Placement + cost model | QUEUED |
-| **FV1** | **FinOps Certified Engineer / Practitioner Path** | **10/10** | **20–30** | Aug–Oct 2027 | FinOps framework, engineering persona, allocation, optimization, forecasting, unit economics | FinOps engineering case + official credential | QUEUED |
-| **FV2** | **FinOps Certified FOCUS Analyst** | **10/10** | **10–15** | Sep–Nov 2027 | FOCUS normalization, cost-and-usage data, cross-provider schema | FOCUS-normalized dataset + official credential | QUEUED |
-| **FV3** | **FinOps Certified: AI Value** | **10/10** | **10–15** | Sep–Nov 2027 | AI unit economics, value measurement, AI cost/value trade-offs | AI value case + official credential | QUEUED |
-| **FV4** | **FinOps Certified: Technology Value** | **10/10** | **20–30** | Oct–Dec 2027 | Public cloud, data center, SaaS/licensing, data cloud platforms, technology-value framing | Technology value portfolio + official credential | QUEUED |
-| **FV5** | **FinOps Certified Professional** | **10/10** | **Variable** | Late 2027–2028 | Senior FinOps practice, leadership, business case, community contribution | Professional Contribution + official Professional credential | GATED |
+
+CP1 precedes host fault claims; CP2/CP3 precede operational CP4 work. April CP4 is cluster basics after CP3, with GPU scheduling later. CP5 starts on the existing service/host before its complete SRE case. CP7 starts with container provenance and progresses to RBAC/delegation after cluster competence. CP6 starts after the PyTorch bridge and supported runtime path, then integrates the CS336/FSDL workload. Gate 0 remains mandatory for each actual toolchain/backend. Simulation does not pass a real GPU-cluster or accelerator gate.
+
+## Credential continuation within the same programme
+
+CP8 and C28/C29 produce the core FinOps evidence. Dedicated formal certification preparation is **outside the 865-hour core plan** and begins after core closure by default. This preserves the integrated professional pathway without hiding exam workload in platform hours.
+
+| ID | Credential continuation | Planning hours | Target window | Status |
+|---|---|---|---|---|
+| FV1 | FinOps Certified Engineer / Practitioner | 20–30 | Nov–Dec 2027 | QUEUED |
+| FV2 | FinOps Certified FOCUS Analyst | 10–15 | Jan 2028 | QUEUED |
+| FV3 | FinOps Certified: AI Value | 10–15 | Feb 2028 | QUEUED |
+| FV4 | FinOps Certified: Technology Value | 20–30 | Mar–Apr 2028 | QUEUED |
+| FV5 | FinOps Certified Professional | Variable | May 2028 onward | ELIGIBILITY-GATED |
+
+
+Dates are targets, subject to actual certification eligibility, contribution and capacity. See the formal pathway below and the [sequence review](ACE_SEQUENCE_REVIEW.md).
 
 ---
 
@@ -638,32 +656,37 @@ Coursera Plus is used only for complementary preparation where suitable: cloud e
 - AI value case linking technical optimization to business outcome
 - technology-value recommendation with assumptions and sensitivity analysis
 
-The Professional credential is **eligibility-gated**, so ACE does not force it artificially into the October 2027 core-completion date. The technical and economic competencies are built during ACE; the final Professional credential is completed as soon as official eligibility and contribution requirements are satisfied.
+Dedicated credential study is planned from November 2027 onward (FV1–FV5 above). The [official FinOps eligibility FAQ](https://www.finops.org/training-certification/training-faqs/) was checked on 12 November 2026 and must be rechecked before enrollment. The Professional credential is **eligibility-gated**, so ACE does not force it artificially into the October 2027 core-completion date. The technical and economic competencies are built during ACE; the final Professional credential is completed as soon as official eligibility and contribution requirements are satisfied.
 
 ---
 
 # Programme Timeline
 
-The schedule was revised on 23 September 2026 due to unforeseen circumstances. The [locked baseline](ACE_LOCKED_BASELINE.md#schedule-lock) governs the dates. The formal core runs from 1 December 2026 through 31 October 2027, with integrated capstone work and evidence closure in September–October 2027. Course hours, order, prerequisites and evidence requirements remain unchanged. Target windows permit interleaving only after prerequisites pass; unfinished work moves later rather than being compressed.
+The 13 November 2026 curriculum revision integrates the Huang–Buck engineering flow and supersedes older course ordering and allocations. The [sequence review](ACE_SEQUENCE_REVIEW.md) records selection decisions, prerequisite checks, project scope and source verification. The planned core runs **1 December 2026–31 October 2027**, subject to foundation admission and actual evidence. The obsolete July 2027 date in the supplied blueprint is not adopted.
 
-Earlier architecture study and the recorded Gate 1 pass remain credited. ACTIVE identifies the unfinished technical focus, not an assertion that the formal core has begun. Remaining architecture work is scheduled for December 2026; Foundation Sprint 0 takes priority before core entry.
+The confirmed capacity is **15 core + 4–5 platform hours/week**. [Schedule data](ACE_SCHEDULE.json) assigns **665 core + 200 platform hours** across the calendar, including labs, interpretation and short weekly evidence packaging. Full-course and credential completion is not implied by selected study hours. If prerequisites, hardware access or required work exceed capacity, revise the forecast rather than compress the work.
 
-| Period | Accelerated Computing Core | Numerical / Compute Platform Overlay |
-|---|---|---|
-| **7 Oct–30 Nov 2026** | Foundation Sprint 0 prerequisites | Programming, Linux/tooling, mathematics and numerical foundations |
-| **1 Dec 2026** | Formal core competence gate | Required foundation evidence before entry |
-| **Dec 2026** | Princeton Architecture / CS149 start | CS205A numerics + Linux fundamentals |
-| **Jan 2027** | CS149 + HPC/MPI | CS205A selected solvers + Linux + networking |
-| **Feb 2027** | CUDA Core | Networking + GPU containers |
-| **Mar 2027** | GPU Performance | Containers + DCGM fundamentals |
-| **Apr 2027** | CS267 + AMD | Kubernetes fundamentals |
-| **May 2027** | AMD + TPU/JAX + LLVM | Kubernetes + IaC/security |
-| **Jun 2027** | Triton + torch.compile + NCCL | GPU scheduling + Kueue + observability |
-| **Jul 2027** | NCCL + CS336 | vLLM + observability/SRE |
-| **Aug 2027** | CS336 + CME295 + FSDL; capstone preparation | Serving optimization + FinOps |
-| **Sep 2027** | FSDL + CS329A; capstone integration begins | Platform reliability + inference benchmark |
-| **Oct 2027** | Integrated capstone + final evidence closure | Policy-aware heterogeneous compute platform |
-| **31 Oct 2027** | Target completion | All 16 evidence gates and final engineering test passed |
+Historical phase/gate IDs remain stable. Execution is P1 → P2/P3 → P4 → P5 → P9 → P6 → P7 → P8 → P10 → P11 → P12, with P3 CPU performance before parallel work, selected numerics, an early P11 PyTorch bridge, CP1–CP8 and P13 economics interleaved. Foundation readiness is assessed separately from the existing Gate 1 PASS.
+
+Foundation remains planned through 30 November 2026. The [readiness assessment](ACE_FOUNDATION_READINESS.md) determines actual admission. Architecture study began 18 August and Gate 1 passed 16 September; neither date is moved.
+
+| Month | Core hours | Platform hours | Core focus | Platform focus | Evidence milestone |
+|---|---:|---:|---|---|---|
+| 2026-12 | 55 | 14 | Architecture and numerical reference | Linux host baseline; start cost ledger | Finish remaining architecture diagnostics; retain G1 PASS |
+| 2027-01 | 60 | 19 | CPU performance, selected numerics and CS149 entry | Linux diagnosis and networking | Serial baseline and initial parallel decomposition |
+| 2027-02 | 48 | 13 | CS149 closure, HPC/OpenMP/MPI and CUDA primer | Networking and cost assumptions | G2/G3 review, then CUDA entry |
+| 2027-03 | 65 | 16 | CUDA kernels, Systems trace and PyTorch entry | Networking and container baseline | G4 review; first end-to-end CPU/GPU comparison |
+| 2027-04 | 60 | 19 | GPU performance, streams/graphs and PyTorch bridge | Container diagnosis; cluster basics and security | Project A case; initial G5 review |
+| 2027-05 | 65 | 18 | Compiler/runtime prototype and Triton | Kubernetes and reproducible deployment | Project B source-to-IR-to-executable evidence |
+| 2027-06 | 62 | 21 | torch.compile, custom extension and advanced HPC | Scheduling, initial observability and automation | G5/G6/G9 review; compare compiler/runtime overhead |
+| 2027-07 | 65 | 21 | AMD/HIP and JAX/TPU portability | GPU platform, observability and access ledger | G7/G8/G14 review on supported real hardware |
+| 2027-08 | 65 | 21 | NCCL/distributed systems and CS336 entry | Serving baseline, SRE and automation | G10 review; small-model workload contract |
+| 2027-09 | 60 | 21 | CS336/FSDL and co-design/economics case | Serving/SRE, FOCUS and cost evidence | G11/G15 review; capstone specification and decision model |
+| 2027-10 | 60 | 17 | Integrated capstone, reproduction and final review | Service reliability, authority and CP8 closure | G12/G13/G16 and all 16 gates reviewed; incomplete stays incomplete |
+| **Total** | **665** | **200** | Selected ACE work | Integrated practice | Gates are evidence decisions, not calendar events |
+
+
+The final review is targeted for 31 October 2027. Missing hardware, failed prerequisites or unresolved evidence stays visible and can move completion later. The weekly calendar follows these windows; it does not authorize an experiment.
 
 ---
 
@@ -827,6 +850,8 @@ Planned effort: **~40 hours**
 Current objective: **Computer Architecture → Level 3**
 
 Current Evidence Gate: **Gate 1 — PASSED, with committed memory-locality evidence and synthesis (f97cdc8). The Computer Architecture course/sprint remains ACTIVE until its remaining exit criteria pass.**
+
+Current priority: complete foundation admission before the revised December architecture work.
 
 Immediate learning principle:
 

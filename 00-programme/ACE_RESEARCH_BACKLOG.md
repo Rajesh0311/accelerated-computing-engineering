@@ -1,4 +1,4 @@
-﻿# ACE Research Backlog
+# ACE Research Backlog
 
 **Status:** ACTIVE
 **Created:** 11 September 2026
@@ -379,3 +379,10 @@ Reuse the semantic-equivalence infrastructure instead of creating a duplicate co
 ## Prioritization rule
 
 Foundation first; one active substantial experiment; no execution because a publishing slot needs a result. Catalogue trends as READ/REUSE/TEST/WATCH/REJECT and map them to existing families. The dated calendar is a reporting plan, not permission to bypass Gate 0, prerequisite competence or existing RB-001/RB-002 deferrals.
+
+
+## Sequence integration — 13 November 2026
+
+The [reviewed sequence](ACE_SEQUENCE_REVIEW.md) uses RB-006 and SCI-01–06 for the performance-forensics and miniature-compiler evidence, then SCI-12/13 for the architecture/economics capstone. These are admitted learning experiments in the scheduled rows, not new commercial products or permission to execute every backlog item.
+
+Compiler work is May–June; portability July; distributed/model work August–September; capstone closure October 2027. Existing RB-001/RB-002 specifications, installation deferrals, Gate 0 and C1–C4 remain unchanged. Topology/controller experiments stay optional admitted comparators inside CP4/CP7 capacity; the weekly calendar cannot force them into a full month. Full compiler, distributed-systems and semiconductor courses continue after core when chosen, rather than expanding this backlog into a second syllabus.
