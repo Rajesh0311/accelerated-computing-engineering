@@ -755,6 +755,29 @@ Foundation remains planned for 7 October–30 November 2026; formal core admissi
 
 **Operating loop:** QUESTION → PREREGISTER → BUILD → MEASURE → ADJUDICATE → REPRODUCE → EXPLAIN → VISUALISE → COMMIT → PUBLISH → CORRECT.
 
+## Cross-accelerator learning and ecosystem comparison — 14 November 2026
+
+Build native CUDA depth on the RTX 5070, develop AMD ROCm/HIP as the second hands-on GPU stack, and use Triton plus PyTorch compiler tooling to learn what transfers. JAX/TPU provides a contrasting compiler-first execution model. This specifies the work inside existing packages and evidence gates. The locked dates, prerequisites and 665 core / 200 platform hours govern this sequence.
+
+| Window and existing package | Work and evidence |
+|---|---|
+| February–April — C07–C13, CUDA and Project A | Establish CPU/reference and cuBLAS baselines for reduction and tiled matmul. Use Nsight to explain memory traffic, occupancy and launch/transfer costs. Pin fixtures, shapes, dtypes, numerical tolerances and toolchain metadata so the same workload can move later. |
+| May–June — C16/C17, Triton and torch.compile | Implement one of the same kernels in Triton, compare with native CUDA and a compiled PyTorch formulation where applicable, and inspect lowering. Record compile and steady-state times separately, plus layout, tuning parameters and backend-specific assumptions. |
+| July — C20–C22, ROCm/HIP and G7 | Use AMD AI Academy orientation and the HIP porting guide. Port reduction, tiled matmul and the existing third workload. Check for wavefront-width assumptions, profile with supported ROCm tools, and compare against rocBLAS for matmul. Re-run the shared Triton kernel on AMD where that hardware/compiler combination supports it. Compare both function and tuning effort. An unsupported Triton path is recorded separately from the native HIP comparison. |
+| July — C23/C24, JAX/TPU and G8 | Use JAX and Google Cloud TPU material. Re-express the workload as a JAX operation, inspect StableHLO lowering and demonstrate real device execution and sharding. Separate compilation and transfer from steady-state execution. Use Pallas as a reference if the existing lab needs a lower-level TPU example. |
+| September–October — H01/C28, CP8 and H08/C29 | Reuse one decision sheet for measured paths and desk candidates. Compare correct outputs and the resulting decision, p95 end-to-end latency where applicable, usable throughput, cost per valid outcome and migration effort. Show which workload, price or access change reverses the recommendation. |
+
+**Access and comparability.** Use the local RTX 5070 for suitable CUDA experiments. Before July, use the existing platform preparation to confirm a supported AMD Instinct SKU, ROCm and profiler versions, and a supported TPU runtime with region, quota and pricing. AMD Developer Cloud or a residency are possible access routes. Check entitlement and availability at booking. Validate Gate 0 on each actual backend. Compare identical workloads and tolerances, label different hardware classes and cost boundaries, and distinguish kernel-only from end-to-end measurements. Unavailable hardware leaves G7 or G8 open. For the NSDM extension, use the same fixed near-threshold fixtures and check whether a backend changes a decision or abstention.
+
+**Candidates in the existing H01 review.** Use AWS Trainium/Neuron/NKI as the first workload-specific challenger for a cloud deployment, Intel oneAPI/SYCL or PyTorch XPU when there is a concrete hardware or customer requirement, and Huawei Ascend/CANN as a market-specific candidate when the deployment geography and authorised access make it relevant. Compare target workload, operator coverage, tooling, profiler and library maturity, usable hardware access, migration effort and economics. Promote a candidate to a bounded lab only if an actual target workload, supported hardware access and a plausible measurable advantage justify the time. Keep mandatory evidence work intact and use the existing continuation allowance if the trial cannot fit. Vendor announcements establish a watch signal. They do not establish capacity available to ACE or workload performance.
+
+### Primary learning resources
+
+- [HIP porting guide](https://rocm.docs.amd.com/projects/HIP/en/latest/how-to/hip_porting_guide.html) and [ROCm Compute Profiler](https://rocm.docs.amd.com/projects/rocprofiler-compute/en/latest/).
+- [Triton matrix multiplication](https://triton-lang.org/main/getting-started/tutorials/03-matrix-multiplication.html) and [Triton supported platforms](https://github.com/triton-lang/triton#compatibility).
+- [JAX](https://docs.jax.dev/en/latest/), [Cloud TPU](https://cloud.google.com/tpu/docs) and [StableHLO](https://openxla.org/stablehlo).
+- [AWS Neuron NKI](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/nki/index.html) and [Intel oneAPI DPC++/C++ compiler](https://www.intel.com/content/www/us/en/developer/tools/oneapi/dpc-compiler.html).
+
 ## Hardware-evolution learning sequence — 13 November 2026
 
 Use the [hardware evolution coverage](ACE_HARDWARE_EVOLUTION.md) alongside the existing phases: C23 July introduces H01 specialized-accelerator selection; C26/CP6 September provides H02 low-bit quality/service evidence; CP5/CP8 September integrates H04 edge/modular-site reliability and placement. C28 September apportions its existing 15 hours across accelerator choice, chiplets, facility energy, supply-chain literacy and H07 emerging-architecture triage. C29 October consolidates H08 source/assumption and decision-reversal evidence.
