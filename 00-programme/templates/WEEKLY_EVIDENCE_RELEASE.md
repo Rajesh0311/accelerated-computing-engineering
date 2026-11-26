@@ -38,6 +38,14 @@ Use the current experiment's evidence; these prompts do not require an extra exp
 - Effect on this workload:
 - Decision: REUSE / TEST / WATCH / REJECT / NO MATERIAL CHANGE
 
+## Five-layer dependency review
+
+- Primary layer and cross-layer dependency, or NOT APPLICABLE:
+- Rentier record/source and Overwrite interpretation references, or NOT SUPPLIED:
+- Technical bottleneck versus value-capture hypothesis:
+- Accepted-outcome definition; cost/energy boundary and UNKNOWN inputs:
+- Manual handover: [blank sidecar](FIVE_LAYER_HANDOVER.md); keep completed operational records private.
+
 ## Website entry
 
 - Title / question / evidence label:
