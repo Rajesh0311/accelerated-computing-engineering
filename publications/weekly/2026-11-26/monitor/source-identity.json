@@ -1,0 +1,16 @@
+{
+  "original_complete_calculation_export_sha256": "3dd30f60a20d99366c133f64f4c1678eabfa00f2487c7e7c9be9824f4f253324",
+  "selected_definitions": [
+    "labour_pct",
+    "opp_scored",
+    "neocloud_metrics",
+    "household_status"
+  ],
+  "selected_export_sha256": "c36a0dee8514d9e53a5b8b6531ea2371dca4d2f3e15c2174c5e5cfd113eb3bbe",
+  "original_export_id": "OWHO-2026-11-26-supplement",
+  "source_method_version": "c070",
+  "corrected_c073_source_included": false,
+  "included_helper": "original layerNames constant",
+  "original_chokepoints_sha256": "5f9155bd3f7877f30616a79b21c9a864b60ef9d99418880cc2af09bbde3af816",
+  "published_chokepoints_projection": "31 historical rows; measurement and provenance fields only, business-opening suggestions and book metadata excluded"
+}

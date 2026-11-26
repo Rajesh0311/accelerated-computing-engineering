@@ -1,0 +1,11 @@
+# Thermal policy-interface audit — 25 November 2026
+
+Private synthetic development replay; no protected heldout or capable-agent claim.
+
+Inputs: verified 13 November cooling comparison archive and 15 November access-fault replay. Re-run the frozen 15 November source without edits and compare its two output files with saved results. Inspect the 13 November generator/fitter boundary without re-fitting or retuning its schedules.
+
+New bounded audit: 128 existing 14 November cases carried inside the 15 November package, normal access only for the policy comparison. Fixed pair and early-flag exit share the same public context keys, observation provider, two-attempt maximum and 320 s deadline. First reading is preacquired at 220 s and charged once. A second acquisition is at 320 s. Stop after first only when the observed absolute residual strictly exceeds 0.25 K. Fixed pair always acquires the second reading, even after a first flag. Both use the same binary OR criterion. No invented statistical independence: eight families with repeated noise, public development data.
+
+Success: all 128 decision pairs match; policy context contains no family, plant, seed, truth, oracle or future residual; early-exit traces match the old normal replay exactly; per-trace event charges reconcile and do not exceed common limits. In cases where the first reading already flags, replace the unacquired future with +1000 and -1000 K: decision/resources must remain identical and provider calls zero. This is a functional noninterference check, not process security. The trusted evaluator and script still own all data.
+
+Boundary controls: signed threshold equality, first flag with no remaining attempt, first flag before denied deadline, clear-first attempt/deadline denial, unavailable/nonfinite follow-up, and reject nonfinite initial readings or limits below the preacquired-first contract. Invalid wrapper calls are outside the old replay's documented use; do not label them historical failures. Denied requests cost no attempts; failures charge one attempt and consume simulated time. No new fit, physical, GPU, energy or monetary result. No new adaptive planner. Freeze this protocol and source before executing the audit; run twice into fresh directories and compare files/stdout.

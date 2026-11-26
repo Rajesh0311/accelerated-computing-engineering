@@ -1,0 +1,55 @@
+{
+  "kind": "Synthetic probes of original export; no current-dashboard impact estimate",
+  "node": "v24.22.3",
+  "platform": "linux",
+  "architecture": "x64",
+  "original_source_sha256": "c36a0dee8514d9e53a5b8b6531ea2371dca4d2f3e15c2174c5e5cfd113eb3bbe",
+  "captured_definitions": 4,
+  "selection": "four verbatim definitions; complete export contained 25",
+  "null_months": [
+    {
+      "rent": 5,
+      "fit": 5,
+      "capital": 1,
+      "months_to_cash": null,
+      "speed": 5,
+      "score": 100
+    }
+  ],
+  "null_months_and_capital": [
+    {
+      "rent": 5,
+      "fit": 5,
+      "capital": null,
+      "months_to_cash": null,
+      "speed": 5,
+      "score": 103
+    }
+  ],
+  "null_labour": [
+    {
+      "period": "SYNTHETIC",
+      "date": null,
+      "share": 0
+    }
+  ],
+  "null_cash": [
+    {
+      "ticker": "SYNTHETIC",
+      "exposure": 1,
+      "cash": 0,
+      "exposure_to_ai_rev": 0.3,
+      "interest_pct_rev": 100,
+      "ebitda_cover": 1,
+      "oct_return": null
+    }
+  ],
+  "null_household": [
+    {
+      "act_by_minutes": 0,
+      "status": "Later",
+      "rank": 2,
+      "layer_score": null
+    }
+  ]
+}

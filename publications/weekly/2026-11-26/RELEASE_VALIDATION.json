@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-26",
+  "purpose": "Release packaging reproduction; not a new scientific benchmark",
+  "thermal_price_json_csv_byte_match": true,
+  "thermal_interface_json_csv_byte_match": true,
+  "original_monitor_null_probes": "PASS on selected verbatim functions",
+  "original_concentration_rows": 31,
+  "original_scored_concentration_rows": 27,
+  "reported_c073_repair_independently_verified": false,
+  "new_learner_gate_credit": false,
+  "browser_visual_qa": "NOT EXECUTED: supported browser unavailable",
+  "monitor_recorded_results_parse": "PASS",
+  "packaging_repair": "First selected-function harness lacked the layerNames helper; added original constant and reran successfully. Original function bytes unchanged."
+}

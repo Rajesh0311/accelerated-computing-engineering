@@ -1,0 +1,188 @@
+[
+  {
+    "id": "cp01",
+    "hhi": 1.0,
+    "effective_suppliers": 1.0,
+    "score": 100
+  },
+  {
+    "id": "cp02",
+    "hhi": 0.5387075,
+    "effective_suppliers": 1.8562949281381826,
+    "score": 91
+  },
+  {
+    "id": "cp03",
+    "hhi": 0.41739999999999994,
+    "effective_suppliers": 2.395783421178726,
+    "score": 87
+  },
+  {
+    "id": "cp04",
+    "hhi": 0.6557291666666667,
+    "effective_suppliers": 1.5250198570293882,
+    "score": 94
+  },
+  {
+    "id": "cp05",
+    "hhi": 0,
+    "effective_suppliers": null,
+    "score": null
+  },
+  {
+    "id": "cp06",
+    "hhi": 0.6682000000000001,
+    "effective_suppliers": 1.4965579167913796,
+    "score": 94
+  },
+  {
+    "id": "cp07",
+    "hhi": 0.16045714285714288,
+    "effective_suppliers": 6.232193732193731,
+    "score": 74
+  },
+  {
+    "id": "cp08",
+    "hhi": 0.2842,
+    "effective_suppliers": 3.518648838845883,
+    "score": 82
+  },
+  {
+    "id": "cp09",
+    "hhi": 0.37296416000000004,
+    "effective_suppliers": 2.6812227748639437,
+    "score": 86
+  },
+  {
+    "id": "cp10",
+    "hhi": 0.8317060499999999,
+    "effective_suppliers": 1.2023478727851025,
+    "score": 97
+  },
+  {
+    "id": "cp11",
+    "hhi": 0.5733745199999999,
+    "effective_suppliers": 1.744060758053916,
+    "score": 92
+  },
+  {
+    "id": "cp12",
+    "hhi": 0.45211428571428575,
+    "effective_suppliers": 2.211830131445905,
+    "score": 89
+  },
+  {
+    "id": "cp13",
+    "hhi": 0,
+    "effective_suppliers": null,
+    "score": null
+  },
+  {
+    "id": "cp14",
+    "hhi": 0.31521800000000005,
+    "effective_suppliers": 3.1724076670748493,
+    "score": 83
+  },
+  {
+    "id": "cp15",
+    "hhi": 0.9060819999999999,
+    "effective_suppliers": 1.1036528702700197,
+    "score": 99
+  },
+  {
+    "id": "cp16",
+    "hhi": 0.575,
+    "effective_suppliers": 1.7391304347826089,
+    "score": 92
+  },
+  {
+    "id": "cp17",
+    "hhi": 0.8321500000000001,
+    "effective_suppliers": 1.2017064231208314,
+    "score": 97
+  },
+  {
+    "id": "cp18",
+    "hhi": 0.980158,
+    "effective_suppliers": 1.0202436749993369,
+    "score": 100
+  },
+  {
+    "id": "cp19",
+    "hhi": 0.323334,
+    "effective_suppliers": 3.0927771282945806,
+    "score": 84
+  },
+  {
+    "id": "cp20",
+    "hhi": 0.289926,
+    "effective_suppliers": 3.4491559915288725,
+    "score": 82
+  },
+  {
+    "id": "cp21",
+    "hhi": 0.240156,
+    "effective_suppliers": 4.163960092606472,
+    "score": 79
+  },
+  {
+    "id": "cp22",
+    "hhi": 0.4906,
+    "effective_suppliers": 2.038320423970648,
+    "score": 90
+  },
+  {
+    "id": "cp23",
+    "hhi": 0.733482,
+    "effective_suppliers": 1.3633599733872135,
+    "score": 96
+  },
+  {
+    "id": "cp24",
+    "hhi": 0.26778884444444445,
+    "effective_suppliers": 3.734285504217336,
+    "score": 81
+  },
+  {
+    "id": "cp25",
+    "hhi": 0.28,
+    "effective_suppliers": 3.571428571428571,
+    "score": 82
+  },
+  {
+    "id": "cp26",
+    "hhi": 0.12384,
+    "effective_suppliers": 8.074935400516795,
+    "score": 70
+  },
+  {
+    "id": "cp27",
+    "hhi": 0.00011748120300751879,
+    "effective_suppliers": 8512.0,
+    "score": 0
+  },
+  {
+    "id": "cp28",
+    "hhi": 0.09825057142857144,
+    "effective_suppliers": 10.17805785208083,
+    "score": 66
+  },
+  {
+    "id": "cp30",
+    "hhi": 0,
+    "effective_suppliers": null,
+    "score": null
+  },
+  {
+    "id": "cp31",
+    "hhi": 1.0,
+    "effective_suppliers": 1.0,
+    "score": 100
+  },
+  {
+    "id": "cp32",
+    "hhi": 0,
+    "effective_suppliers": null,
+    "score": null
+  }
+]

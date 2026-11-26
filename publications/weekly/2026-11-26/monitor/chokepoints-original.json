@@ -1,0 +1,833 @@
+[
+  {
+    "id": "cp01",
+    "layer": "EUV lithography",
+    "scope": "Global",
+    "stack": "Chips",
+    "shares": [
+      {
+        "name": "ASML",
+        "pct": 100
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": 0,
+    "bloc": false,
+    "share_basis": "Suppliers of EUV lithography systems (sole manufacturer)",
+    "as_of": "2025-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm",
+    "label": "Verified",
+    "note": "ASML FY2025 annual report states it is the world's only manufacturer of EUV lithography systems. It sold 535 lithography systems of all types in 2025 and recognised revenue on four High-NA EUV systems; a separate low-NA EUV unit count was not read."
+  },
+  {
+    "id": "cp02",
+    "layer": "Foundry (all nodes; advanced nodes more concentrated)",
+    "scope": "Global",
+    "stack": "Chips",
+    "shares": [
+      {
+        "name": "TSMC",
+        "pct": 72.5
+      },
+      {
+        "name": "Samsung Foundry",
+        "pct": 5.9
+      },
+      {
+        "name": "SMIC",
+        "pct": 5.4
+      },
+      {
+        "name": "UMC",
+        "pct": 3.9
+      },
+      {
+        "name": "GlobalFoundries",
+        "pct": 3.2
+      }
+    ],
+    "others_pct": 9.1,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Foundry revenue, Q2 2026",
+    "as_of": "2026-06-30",
+    "source_url": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+    "label": "Verified",
+    "note": "TrendForce top-10 ranking; shares for ranks 6-10 (HuaHong, Tower, VIS, Nexchip, PSMC) not published, so they sit in others with an unknown tail. This is all-node foundry revenue; no source found for a <=5nm/3nm split, where TSMC's share is widely described as higher."
+  },
+  {
+    "id": "cp03",
+    "layer": "HBM memory",
+    "scope": "Global",
+    "stack": "Chips",
+    "shares": [
+      {
+        "name": "SK hynix",
+        "pct": 57
+      },
+      {
+        "name": "Samsung",
+        "pct": 22
+      },
+      {
+        "name": "Micron",
+        "pct": 21
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": 0,
+    "bloc": false,
+    "share_basis": "HBM revenue share, Q3 2025",
+    "as_of": "2025-09-30",
+    "source_url": "https://marklapedus.substack.com/p/sk-hynix-lead-shrinks-in-dram-hbm",
+    "label": "Reported",
+    "note": "Counterpoint Research figures cited by Semiecosystem (24 Dec 2025). Three-supplier market; Chinese CXMT HBM not counted. Samsung's share was rising through 2025."
+  },
+  {
+    "id": "cp04",
+    "layer": "AI accelerators (data-centre GPUs/ASICs)",
+    "scope": "Global",
+    "stack": "Compute",
+    "shares": [
+      {
+        "name": "Nvidia",
+        "pct": 80.5
+      },
+      {
+        "name": "AMD",
+        "pct": 7.0
+      },
+      {
+        "name": "Huawei Ascend",
+        "pct": 4.0
+      }
+    ],
+    "others_pct": 8.5,
+    "others_count_estimate": 6,
+    "bloc": false,
+    "share_basis": "Estimated AI accelerator market share, 2025E (basis mostly revenue)",
+    "as_of": "2025-12-31",
+    "source_url": "https://siliconanalysts.com/analysis/amd-vs-nvidia-ai-gpu-market-share-2026",
+    "label": "Reported",
+    "note": "Ranges given; midpoints used (Nvidia 80-81%, AMD 6-8%, Huawei 3-5%). Source's own table double-counts custom ASICs (Broadcom/Marvell design Google TPU, AWS chips), so the remaining custom silicon (Google TPU, AWS Trainium, Broadcom, Marvell, Microsoft Maia, Meta MTIA) is grouped into others. Source attributes figures to Bloomberg Intelligence, IDC and itself."
+  },
+  {
+    "id": "cp05",
+    "layer": "Accelerator software ecosystem (CUDA)",
+    "scope": "Global",
+    "stack": "Compute",
+    "shares": [],
+    "others_pct": null,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Developer count: Nvidia reports 4.5 million+ CUDA developers (1.8 million in 2020)",
+    "as_of": "2025-08-06",
+    "source_url": "https://www.slashdata.co/post/why-nvidia-dominates-despite-low-developer-program-scores",
+    "label": "Reported",
+    "note": "No comparable count for ROCm, oneAPI or other stacks was found, so no share split is given. Treat as near-monopoly by inference from the accelerator row; the page should not compute 1/HHI from this row."
+  },
+  {
+    "id": "cp06",
+    "layer": "Advanced packaging (CoWoS / 2.5D)",
+    "scope": "Global",
+    "stack": "Chips",
+    "shares": [
+      {
+        "name": "TSMC",
+        "pct": 79
+      },
+      {
+        "name": "ASE + Amkor (combined)",
+        "pct": 21
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": 0,
+    "bloc": true,
+    "share_basis": "Monthly CoWoS-class capacity, 12-inch wafers (TSMC >65k vs ASE+Amkor 17k), projected end-2025",
+    "as_of": "2025-12-31",
+    "source_url": "https://digitimes.com/news/a20240829RS400.html",
+    "label": "Reported",
+    "note": "Shares are calculated from DIGITIMES capacity projections (Aug 2024) covering only these three suppliers. ASE and Amkor are combined in the source (bloc). TrendForce (Aug 2026) puts TSMC at ~70k wpm in 2025 heading to 130-140k by end-2026, with more CoW outsourcing to OSATs."
+  },
+  {
+    "id": "cp07",
+    "layer": "Hyperscale cloud (IaaS/PaaS)",
+    "scope": "Global",
+    "stack": "Cloud and models",
+    "shares": [
+      {
+        "name": "AWS",
+        "pct": 28
+      },
+      {
+        "name": "Microsoft",
+        "pct": 20
+      },
+      {
+        "name": "Google Cloud",
+        "pct": 15
+      }
+    ],
+    "others_pct": 37,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Cloud infrastructure services revenue (IaaS, PaaS, hosted private cloud), Q2 2026",
+    "as_of": "2026-06-30",
+    "source_url": "https://shattered.io/aws-falls-28-percent-google-cloud-record-15-2026/",
+    "label": "Reported",
+    "note": "Synergy Research Group figures as reported; total market $143.4B. Others (37%) derived from the stated 63% top-three total and include Alibaba, Oracle and many smaller clouds, so the effective supplier count is understated if others is treated as one block."
+  },
+  {
+    "id": "cp08",
+    "layer": "Frontier model labs (enterprise LLM API)",
+    "scope": "Global",
+    "stack": "Cloud and models",
+    "shares": [
+      {
+        "name": "Anthropic",
+        "pct": 40
+      },
+      {
+        "name": "OpenAI",
+        "pct": 27
+      },
+      {
+        "name": "Google",
+        "pct": 21
+      }
+    ],
+    "others_pct": 12,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Enterprise LLM API market share / usage, 2025",
+    "as_of": "2025-12-09",
+    "source_url": "https://markets.financialcontent.com/dowtheoryletters/article/gnwcq-2025-12-9-menlo-ventures-2025-state-of-generative-ai-report-enterprise-investment-hit-37b-in-2025-tripling-in-one-year",
+    "label": "Verified",
+    "note": "Menlo Ventures 2025 State of Generative AI report (press release). Others implied from the stated 88% top-three total (Meta Llama, DeepSeek, Mistral and others). Survey of ~500 US enterprise decision-makers; US-centric."
+  },
+  {
+    "id": "cp09",
+    "layer": "AI assistant / chatbot consumer share",
+    "scope": "Global",
+    "stack": "Platforms",
+    "shares": [
+      {
+        "name": "ChatGPT",
+        "pct": 51.58
+      },
+      {
+        "name": "Google Gemini",
+        "pct": 28.86
+      },
+      {
+        "name": "Perplexity",
+        "pct": 15.04
+      },
+      {
+        "name": "Claude",
+        "pct": 2.3
+      },
+      {
+        "name": "Microsoft Copilot",
+        "pct": 2.18
+      }
+    ],
+    "others_pct": 0.04,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Share of website referrals from AI chatbots (StatCounter), October 2026",
+    "as_of": "2026-10-31",
+    "source_url": "https://gs.statcounter.com/ai-chatbot-market-share",
+    "label": "Verified",
+    "note": "StatCounter live page, October 2026 (checked 1 Nov 2026). ChatGPT has fallen fast from 76.85% in April 2026 as Gemini grew, so this layer is concentrated but contested."
+  },
+  {
+    "id": "cp10",
+    "layer": "Web search",
+    "scope": "Global",
+    "stack": "Platforms",
+    "shares": [
+      {
+        "name": "Google",
+        "pct": 91.05
+      },
+      {
+        "name": "Bing",
+        "pct": 4.8
+      },
+      {
+        "name": "Yahoo!",
+        "pct": 1.18
+      },
+      {
+        "name": "Yandex",
+        "pct": 1.14
+      },
+      {
+        "name": "DuckDuckGo",
+        "pct": 0.64
+      },
+      {
+        "name": "Baidu",
+        "pct": 0.42
+      }
+    ],
+    "others_pct": 0.8,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Share of page views referred by search engines (StatCounter), October 2026",
+    "as_of": "2026-10-31",
+    "source_url": "https://gs.statcounter.com/search-engine-market-share",
+    "label": "Verified",
+    "note": "Added layer. StatCounter measures referrals, not queries."
+  },
+  {
+    "id": "cp11",
+    "layer": "Mobile OS / app stores",
+    "scope": "Global",
+    "stack": "Platforms",
+    "shares": [
+      {
+        "name": "Android (Google Play)",
+        "pct": 69.17
+      },
+      {
+        "name": "iOS (App Store)",
+        "pct": 30.81
+      }
+    ],
+    "others_pct": 0.02,
+    "others_count_estimate": 2,
+    "bloc": false,
+    "share_basis": "Mobile OS share of web usage (StatCounter), September 2026; proxy for app-store reach",
+    "as_of": "2026-09-30",
+    "source_url": "https://gs.statcounter.com/os-market-share/mobile/worldwide",
+    "label": "Verified",
+    "note": "OS share used as a proxy for app-store gatekeeping. Android includes Chinese stores outside Google Play, so Google's own store share is lower than 69%."
+  },
+  {
+    "id": "cp12",
+    "layer": "Gas turbines for power",
+    "scope": "Global",
+    "stack": "Energy",
+    "shares": [
+      {
+        "name": "GE Vernova + Siemens Energy + Mitsubishi Heavy (combined)",
+        "pct": 66
+      }
+    ],
+    "others_pct": 34,
+    "others_count_estimate": null,
+    "bloc": true,
+    "share_basis": "Share of global gas turbine manufacturing capacity, 2026",
+    "as_of": "2026-09-30",
+    "source_url": "https://about.bnef.com/insights/industry-and-buildings/global-gas-turbine-manufacturing-outlook-crunch-for-now/",
+    "label": "Verified",
+    "note": "BNEF gives only the big-three combined share (~66%, rising to ~70% by 2030); individual splits not published (bloc). Global Energy Monitor (Aug 2024) similarly finds the three supply about two-thirds of turbines for plants under construction; in Asia GE 38%, Mitsubishi 17%, Siemens 16%."
+  },
+  {
+    "id": "cp13",
+    "layer": "Large power transformers (lead times and prices)",
+    "scope": "Global",
+    "stack": "Energy",
+    "shares": [],
+    "others_pct": null,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Not found: no free source gives manufacturer shares; row carries lead-time and price data only",
+    "as_of": "2026-05-12",
+    "source_url": "https://www.powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis",
+    "label": "Reported",
+    "note": "Companion to cp13 (do not double count in scores). Wood Mackenzie Q2 2025 survey via POWER (2 Jan 2026): power transformers about 128 weeks, generator step-up (GSU) about 144 weeks; prices since 2019 up 77% (power) and 45% (GSU). Wood Mackenzie (14 Aug 2025, Verified): 30% supply deficit for power transformers in 2025, demand up 116% since 2019, imports about 80% of US supply. ESS News (12 May 2026) cites PwC: up to four years for high-capacity units, prices up about 80% in five years. New plants announced: Hitachi Energy over $1bn in the US, Siemens Energy Charlotte (start early 2027), Prolec GE over $300m, HD Hyundai Electric +30% US output. Siemens Energy plans about 50% more transformer and GIS capacity by 2030 (Utility Dive, Aug 2026). NREL and NIAC figures were not read. Smil's point in Power Density: transformer yards and lines, not just plants, take land and time."
+  },
+  {
+    "id": "cp14",
+    "layer": "Orbital launch",
+    "scope": "Global",
+    "stack": "Space",
+    "shares": [
+      {
+        "name": "SpaceX",
+        "pct": 50.8
+      },
+      {
+        "name": "CASC (China)",
+        "pct": 20.9
+      },
+      {
+        "name": "Rocket Lab",
+        "pct": 5.5
+      },
+      {
+        "name": "Roscosmos",
+        "pct": 5.2
+      }
+    ],
+    "others_pct": 17.6,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Share of orbital launches, 2025 (325 launches)",
+    "as_of": "2025-12-31",
+    "source_url": "https://satellitetoday.com/launch/2026/04/10/brycetech-report-shows-spacex-accounted-for-50-of-launches-in-2025/",
+    "label": "Reported",
+    "note": "BryceTech data via Via Satellite; shares calculated from launch counts. SpaceX launched 85% of all satellites in 2025; no mass-to-orbit split found (mass share likely higher than launch share)."
+  },
+  {
+    "id": "cp15",
+    "layer": "Satellite broadband",
+    "scope": "Global",
+    "stack": "Space",
+    "shares": [
+      {
+        "name": "Starlink",
+        "pct": 95.1
+      },
+      {
+        "name": "HughesNet (inferred)",
+        "pct": 4.0
+      },
+      {
+        "name": "Viasat (US only)",
+        "pct": 0.9
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Consumer satellite broadband subscribers, mid-2026",
+    "as_of": "2026-06-30",
+    "source_url": "https://driveteslacanada.ca/?p=119596",
+    "label": "Estimate",
+    "note": "No published market-share source found. Shares are an estimate derived from Starlink's reported 12M+ users (Q2 2026) against the much smaller HughesNet and Viasat subscriber bases. Starlink 12M+ users (Q2 2026, SpaceX via Drive Tesla). Viasat 115k US fixed broadband (basenor, Q2 2026). HughesNet ~0.5M is an inference from 'over 1.5M' minus 'nearly 1M lost' and the company has filed for bankruptcy. Shares are among these three only; OneWeb/Kuiper/Chinese consumer counts not found."
+  },
+  {
+    "id": "cp16",
+    "layer": "Undersea cables (international bandwidth)",
+    "scope": "Global",
+    "stack": "Connectivity",
+    "shares": [
+      {
+        "name": "Content and cloud providers (Google, Meta, Microsoft, Amazon and others)",
+        "pct": 75
+      }
+    ],
+    "others_pct": 25,
+    "others_count_estimate": null,
+    "bloc": true,
+    "share_basis": "Share of used international bandwidth, end-2024",
+    "as_of": "2024-12-31",
+    "source_url": "https://resources.telegeography.com/used-international-bandwidth-reaches-new-heights",
+    "label": "Verified",
+    "note": "TeleGeography says 'almost three-quarters'; 75 used. A bloc of several firms, not one; at least 80% on trans-Atlantic, trans-Pacific and intra-Asia routes. Individual firm shares not published."
+  },
+  {
+    "id": "cp17",
+    "layer": "Rare-earth refining",
+    "scope": "Global",
+    "stack": "Materials",
+    "shares": [
+      {
+        "name": "China",
+        "pct": 91
+      }
+    ],
+    "others_pct": 9,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Share of global refined rare-earth output by country, 2024",
+    "as_of": "2024-12-31",
+    "source_url": "https://www.iea.org/reports/rare-earth-elements/executive-summary",
+    "label": "Verified",
+    "note": "IEA. Country share, not firm share; China's output is itself concentrated in a few state groups. China also made 94% of sintered permanent magnets in 2024."
+  },
+  {
+    "id": "cp18",
+    "layer": "Gallium (and germanium)",
+    "scope": "Global",
+    "stack": "Materials",
+    "shares": [
+      {
+        "name": "China",
+        "pct": 99.0
+      },
+      {
+        "name": "Russia",
+        "pct": 0.7
+      },
+      {
+        "name": "Japan",
+        "pct": 0.3
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": 0,
+    "bloc": false,
+    "share_basis": "Primary low-purity gallium production by country, 2025 estimate (900 of 909 t)",
+    "as_of": "2025-12-31",
+    "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
+    "label": "Verified",
+    "note": "USGS MCS 2026. Germanium: USGS says China remained the leading producer and exporter in 2025 but gives no share because most producers do not report output."
+  },
+  {
+    "id": "cp19",
+    "layer": "Mobile network operators",
+    "scope": "South Africa",
+    "stack": "Connectivity",
+    "shares": [
+      {
+        "name": "Vodacom",
+        "pct": 42.1
+      },
+      {
+        "name": "MTN",
+        "pct": 32.6
+      },
+      {
+        "name": "Telkom",
+        "pct": 18.9
+      },
+      {
+        "name": "Cell C",
+        "pct": 6.4
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": 0,
+    "bloc": false,
+    "share_basis": "Mobile subscribers (operator-reported, 2024)",
+    "as_of": "2024-12-31",
+    "source_url": "https://www.operatorwatch.com/2025/04/how-south-africas-mobile-operators-are.html",
+    "label": "Reported",
+    "note": "Shares calculated from subscriber counts reported at different dates (Vodacom Dec 2024, MTN Sep 2024, Cell C May 2024, Telkom undated). Sum 120.3M vs ICASA's 117.3M total (Sep 2025). Cell C's subscribers largely ride MTN/Vodacom networks; MVNOs counted inside hosts. ICASA report gives no operator shares."
+  },
+  {
+    "id": "cp20",
+    "layer": "Fixed broadband / fibre wholesale",
+    "scope": "South Africa",
+    "stack": "Connectivity",
+    "shares": [
+      {
+        "name": "Maziv (Vumatel + Herotel)",
+        "pct": 46.6
+      },
+      {
+        "name": "Openserve (Telkom)",
+        "pct": 23.6
+      },
+      {
+        "name": "MetroFibre",
+        "pct": 8.0
+      },
+      {
+        "name": "Frogfoot",
+        "pct": 6.4
+      },
+      {
+        "name": "Octotel",
+        "pct": 5.9
+      },
+      {
+        "name": "Fibertime",
+        "pct": 3.9
+      },
+      {
+        "name": "Zoom Fibre",
+        "pct": 3.0
+      },
+      {
+        "name": "Vodacom Fibre",
+        "pct": 2.6
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Homes passed by fibre network operators (2025-2026)",
+    "as_of": "2026-03-31",
+    "source_url": "https://fastestfibre.co.za/insights/state-of-fibre-internet-south-africa-2026/",
+    "label": "Reported",
+    "note": "Shares calculated among the eight listed operators only; dates vary (Jun 2025 to Jun 2026). Herotel combined with Vumatel because both sit in Maziv. Many smaller FNOs exist, so true concentration is a little lower. ICASA: 3.0M FTTH/B subscriptions (Sep 2025)."
+  },
+  {
+    "id": "cp21",
+    "layer": "Retail banking",
+    "scope": "South Africa",
+    "stack": "Finance",
+    "shares": [
+      {
+        "name": "Capitec",
+        "pct": 37.2
+      },
+      {
+        "name": "Absa",
+        "pct": 18.9
+      },
+      {
+        "name": "Standard Bank",
+        "pct": 17.5
+      },
+      {
+        "name": "FNB (FirstRand)",
+        "pct": 14.9
+      },
+      {
+        "name": "Nedbank",
+        "pct": 11.5
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Retail customers, share of the big five's combined total (2025-2026)",
+    "as_of": "2026-06-30",
+    "source_url": "https://businesstech.co.za/news/banking/876479/battle-of-the-banks-2026-capitec-vs-fnb-vs-standard-bank-vs-absa-vs-nedbank/",
+    "label": "Reported",
+    "note": "Shares calculated from customer counts; exclude Discovery Bank, TymeBank, African Bank etc. and ignore multi-banking, so not national shares. Deposit shares not found (Codera: Capitec ~10% of household deposits, 2024). SARB FSR 2025: six largest banks hold >90% of banking assets; banking HHI above 0.18."
+  },
+  {
+    "id": "cp22",
+    "layer": "Card schemes / payment rails",
+    "scope": "South Africa",
+    "stack": "Finance",
+    "shares": [
+      {
+        "name": "Visa",
+        "pct": 51
+      },
+      {
+        "name": "Mastercard",
+        "pct": 48
+      }
+    ],
+    "others_pct": 1,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Share of card holders by scheme (2021)",
+    "as_of": "2021-04-26",
+    "source_url": "https://www.theasianbanker.com/updates-and-articles/central-bank-proposes-domestic-card-scheme-for-south-africans",
+    "label": "Reported",
+    "note": "Old (2021) data; no newer split found. Interbank clearing runs mainly through PayInc (ex-BankservAfrica), now 50% owned by the SARB and the rest by banks (Engineering News, Nov 2025); no volume share found."
+  },
+  {
+    "id": "cp23",
+    "layer": "Electricity generation",
+    "scope": "South Africa",
+    "stack": "Energy",
+    "shares": [
+      {
+        "name": "Eskom fleet",
+        "pct": 85.1
+      },
+      {
+        "name": "Renewable IPPs (combined)",
+        "pct": 8.2
+      },
+      {
+        "name": "Imports (mainly Cahora Bassa)",
+        "pct": 4.6
+      }
+    ],
+    "others_pct": 2.1,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Share of 2024 system load (217.8 TWh) by source",
+    "as_of": "2024-12-31",
+    "source_url": "https://www.csir.co.za/sites/default/files/2025-11/UtilityStatisticsReportJan2025Final.pdf",
+    "label": "Verified (derived)",
+    "note": "Derived by adding Eskom-owned sources in the CSIR 2024 statistics (coal 81.7% plus Eskom nuclear, gas and pumped storage); CSIR gives no single Eskom total. CSIR utility statistics; Eskom vs IPP split derived from technology totals (coal, nuclear, hydro, pumped storage net of pump load = Eskom). Renewable IPPs are dozens of projects, grouped. Others = diesel/gas (0.8%) and demand response (1.2%). Excludes ~5.8 GW private rooftop solar (about 2.3 TWh in Q1 2024)."
+  },
+  {
+    "id": "cp24",
+    "layer": "Data-centre colocation",
+    "scope": "South Africa",
+    "stack": "Cloud and models",
+    "shares": [
+      {
+        "name": "Top 5 combined (Teraco, BCX, Equinix, NTT, Vantage)",
+        "pct": 48.86
+      }
+    ],
+    "others_pct": 51.14,
+    "others_count_estimate": 9,
+    "bloc": true,
+    "share_basis": "Colocation market share (Mordor Intelligence), c.2023-2024; market ~435 MW in 2024",
+    "as_of": "2024-02-29",
+    "source_url": "https://www.itweb.co.za/article/teraco-takes-data-centre-fight-to-african-frontier/xA9PO7NEr6ovo4J8",
+    "label": "Reported",
+    "note": "Only a top-five combined share was found (bloc). Teraco (Digital Realty) is widely named the largest operator; its 28.9% share is for Africa, not SA. ResearchAndMarkets (Jan 2026) lists 14 major operators and 55 facilities; Johannesburg holds over 70% of capacity."
+  },
+  {
+    "id": "cp25",
+    "layer": "Hyperscale cloud regions in SA",
+    "scope": "South Africa",
+    "stack": "Cloud and models",
+    "shares": [
+      {
+        "name": "Microsoft Azure",
+        "pct": 40.0
+      },
+      {
+        "name": "AWS",
+        "pct": 20.0
+      },
+      {
+        "name": "Google Cloud",
+        "pct": 20.0
+      },
+      {
+        "name": "Oracle",
+        "pct": 20.0
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Count of public hyperscale cloud regions located in SA (5)",
+    "as_of": "2026-11-01",
+    "source_url": "https://losclouds.com/regions/geography/africa",
+    "label": "Reported",
+    "note": "Region counts, not revenue. Azure: South Africa North and West (West may be reserve-access only). AWS af-south-1 Cape Town; Google africa-south1 Johannesburg; Oracle Johannesburg (DCD). Huawei Cloud is also reported to have a Johannesburg region but was not verified here."
+  },
+  {
+    "id": "cp26",
+    "layer": "Grocery retail (formal)",
+    "scope": "South Africa",
+    "stack": "Retail",
+    "shares": [
+      {
+        "name": "Shoprite",
+        "pct": 26
+      },
+      {
+        "name": "Pick n Pay",
+        "pct": 16
+      },
+      {
+        "name": "Woolworths Foods",
+        "pct": 6
+      }
+    ],
+    "others_pct": 52,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Share of formal grocery market (~R628bn), 2021",
+    "as_of": "2021-12-31",
+    "source_url": "https://www.ghostmail.co.za/south-african-grocery-market-share/",
+    "label": "Reported",
+    "note": "Old data. Pick n Pay 16% from its 2022 AFS; Shoprite ~26% is an analyst estimate (Chris Gilmour); Woolworths ~6% on Pick n Pay's basis. Spar share not given (it sits in others, so the top four's share is understated). Informal trade is roughly 40% of all grocery sales (rough estimate). Shoprite has gained share since; no current split found."
+  },
+  {
+    "id": "cp27",
+    "layer": "Local services (electrical/solar installers)",
+    "scope": "South Africa",
+    "stack": "Local services",
+    "shares": [],
+    "others_pct": 100,
+    "others_count_estimate": 8512,
+    "bloc": false,
+    "share_basis": "Persons registered under the Electrical Installation Regulations since 1 Jan 2015",
+    "as_of": "2023-04-11",
+    "source_url": "https://pmg.org.za/committee-question/21730/",
+    "label": "Verified",
+    "note": "Minister of Employment and Labour reply to NW844: 8,512 registered (2,814 single-phase testers, 5,387 installation electricians, 311 master installation electricians). These are persons, not firms. No Electrical Contracting Board or CIPC firm count was found. No firm has a material share, so effective number of suppliers is very large."
+  },
+  {
+    "id": "cp28",
+    "layer": "Ownership of large AI compute clusters (by power)",
+    "scope": "Global",
+    "stack": "Compute",
+    "shares": [
+      {
+        "name": "xAI",
+        "pct": 21.8
+      },
+      {
+        "name": "Meta",
+        "pct": 12.1
+      },
+      {
+        "name": "US Department of Energy",
+        "pct": 8.6
+      },
+      {
+        "name": "Google",
+        "pct": 5.4
+      },
+      {
+        "name": "Tesla",
+        "pct": 5.2
+      },
+      {
+        "name": "CoreWeave",
+        "pct": 3.7
+      },
+      {
+        "name": "Microsoft",
+        "pct": 3.6
+      },
+      {
+        "name": "Amazon",
+        "pct": 2.3
+      }
+    ],
+    "others_pct": 37.3,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Share of the power (MW) of existing GPU clusters with more than 1,000 GPUs, by owner; 206 of 236 existing clusters report power (1,977 MW in total); joint ownership split equally; 16.6% has an undisclosed owner",
+    "as_of": "2026-03-13",
+    "source_url": "https://epoch.ai/data/gpu-clusters",
+    "label": "Verified (derived)",
+    "note": "Computed by Claude from the Epoch AI GPU Clusters dataset (CC BY 4.0) as held in the World Monitor open-source repository. Epoch has deprecated this dataset (last update 13 Mar 2026) and says it covers only an estimated 10-20% of global GPU cluster performance, so read it as the visible top of the market. Chinese systems are anonymised in the source."
+  },
+  {
+    "id": "cp30",
+    "layer": "HV switchgear and circuit breakers",
+    "scope": "Global",
+    "stack": "Energy",
+    "shares": [],
+    "others_pct": null,
+    "others_count_estimate": null,
+    "bloc": false,
+    "share_basis": "Not found: no supplier shares; lead-time and price data only",
+    "as_of": "2026-01-02",
+    "source_url": "https://www.powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis",
+    "label": "Reported",
+    "note": "Wood Mackenzie Q2 2025 via POWER: switchgear lead time about 44 weeks (much shorter than transformers); circuit breakers up 47% and medium-voltage switchgear up 50% since 2021. Siemens Energy Grid Technologies backlog EUR51bn at 30 Jun 2026, grid orders up 28% year on year, mostly transformers (Utility Dive, 10 Aug 2026). Less binding than transformers on lead time, but prices have risen similarly."
+  },
+  {
+    "id": "cp31",
+    "layer": "Transmission grid connection",
+    "scope": "South Africa",
+    "stack": "Energy",
+    "shares": [
+      {
+        "name": "NTCSA (Eskom subsidiary)",
+        "pct": 100
+      }
+    ],
+    "others_pct": 0,
+    "others_count_estimate": 0,
+    "bloc": false,
+    "share_basis": "Ownership and operation of the national transmission grid (33,367 km); ITP private lines not yet awarded",
+    "as_of": "2026-10-02",
+    "source_url": "https://www.sanews.gov.za/node/84692",
+    "label": "Reported",
+    "note": "Build rate: 74 km built 2023/24 and 293 km 2024/25, against about 1,500 km a year needed and 14,500 km planned by 2034 (Engineering News, 10 Oct 2025). GCCA 2025 (Eskom, Nov 2023, via Cliffe Dekker Hofmeyr): Western and Northern Cape capacity depleted, 19.94 GW left in other provinces, upgrades about R235bn and 14,000 km. A GCCA-2025 curtailment update is dated 31 Oct 2025 (NTCSA site); no GCCA 2026 MW figures were found. NERSA finalised Grid Capacity Allocation Rules in Nov 2025. ITP Phase I (SAnews, 2 Oct 2026): about 1,164 km, seven pre-qualified bidders, credit guarantee vehicle registered 12 Aug 2026, final RFP targeted Q2 2027. So no private line is yet built; the monopoly holds at least to 2028."
+  },
+  {
+    "id": "cp32",
+    "layer": "Wheeling and private electricity trading",
+    "scope": "South Africa",
+    "stack": "Energy",
+    "shares": [],
+    "others_pct": null,
+    "others_count_estimate": 14,
+    "bloc": false,
+    "share_basis": "Count of NERSA-licensed private traders ('over 14'), Feb 2026; no volume shares published",
+    "as_of": "2026-09-28",
+    "source_url": "https://launchbaseafrica.com/2026/02/17/the-electron-gold-rush-south-africas-energy-trading-market-enters-a-big-bang-phase/",
+    "label": "Reported",
+    "note": "Named traders include NOA Group (600 MW fleet, Netcare wheeling deal), Discovery Green (offtakers Glencore, Sasol, Implats), Green Electron Market, BluEnergy (licensed Feb 2026), Investec. Eskom's court challenge to five trader licences is stayed, not withdrawn (Mining Weekly, 26 Jun 2026). Trading rules still draft (Version 03); comment deadline extended to 28 Sep 2026 with no final date given (SolarQuarter, 31 Aug 2026). Eskom contracted Enerweb for a virtual wheeling platform; Vodacom first at scale (Daily Maverick, 15 Dec 2025). No wheeling volume (GWh) figure was found. Eskom still sells most power; no share figure seen."
+  }
+]
