@@ -395,3 +395,10 @@ Compiler work is May–June; portability July; distributed/model work August–S
 Question: when does a specialized or emerging architecture offer a defensible advantage for a specified workload, including software support, quality, total system cost/energy and operational access? Core September C28 permits one introductory four-technology comparison card. Post-core March/June/September/December 2028 reviews each consume 2 hours inside continuation, replacing general trend reading.
 
 Admission requires a primary source with a reproducible/task-matched baseline, complete measurement boundary, stated maturity and access, and a bounded effort proposal that replaces existing elective work or receives a capacity revision. Distinguish optical interconnect/computation; analog converter/noise/drift costs; event encoding and task fit; quantum data-loading/error-correction/readout/classical costs. No promised production dates or universal superiority. Use WATCH/REUSE/scoped TEST decisions; preserve existing Gate 0 and all backlog deferrals. No installation, hardware booking or full extra course follows from this entry.
+
+## Janus sidecar — capability, portability and value capture (27 November 2026)
+
+**Status:** J1 QUEUED / J2 WATCH / J3 DEFERRED; no execution admitted.
+**Mapping:** existing SCI-12/13, optional SCI-14; no new protocol family or curriculum work package.
+
+The [Janus protocol](ACE_JANUS_DEPENDENCY_PROTOCOL.md) specifies native-state, round-trip, portable-state and cold-start controls for a current workload. First validate a rights-cleared portable-state contract; admit a second execution path only when prerequisites and access permit. Measure quality and migration effort separately; successful switching is counterevidence to strong dependency claims. The existing research and learning separation, one-active-substantial-experiment rule, platform gates and budget remain intact. Cost pass-through and synthetic recommendation audits are later candidates, not current demonstrated capabilities.

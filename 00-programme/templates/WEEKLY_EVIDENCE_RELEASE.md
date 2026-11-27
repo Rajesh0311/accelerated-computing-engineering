@@ -43,6 +43,8 @@ Use the current experiment's evidence; these prompts do not require an extra exp
 - Primary layer and cross-layer dependency, or NOT APPLICABLE:
 - Rentier record/source and Overwrite interpretation references, or NOT SUPPLIED:
 - Technical bottleneck versus value-capture hypothesis:
+- Janus review: capability gained versus dependency created; switch/round-trip result or NOT RUN:
+- Material access, fees, interoperability or ranking change; counterevidence or NO MATERIAL CHANGE:
 - Accepted-outcome definition; cost/energy boundary and UNKNOWN inputs:
 - Manual handover: [blank sidecar](FIVE_LAYER_HANDOVER.md); keep completed operational records private.
 

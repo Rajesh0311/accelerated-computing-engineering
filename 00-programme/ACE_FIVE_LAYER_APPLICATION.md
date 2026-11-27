@@ -85,3 +85,7 @@ Current priority judgement: ACE most immediately needs reproducible execution an
 - Defer work if the reference, prerequisites, permissions, measurement boundary or corrected source is unavailable.
 - Reject an optimization if it violates the registered decision contract, provenance or task quality; retain a sound null experiment as evidence.
 - Stop expanding the layer dashboard if its collection cost exceeds its demonstrated contribution to a real decision.
+
+## Janus extension — 27 November 2026
+
+Use the [Janus dependency protocol](ACE_JANUS_DEPENDENCY_PROTOCOL.md) to ask separately what capability improves and who controls access, state and switching. Queue the portability/round-trip comparison within SCI-12/13; treat pricing pass-through as an accounting question and behavioural dependence as a separate, unproven hypothesis. No extra course, gate credit or active experiment is added.
